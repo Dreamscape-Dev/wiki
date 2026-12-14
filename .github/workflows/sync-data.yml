@@ -1,0 +1,35 @@
+name: Sync game data
+
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-data
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: sync
+        name: Fetch newer game data
+        run: node scripts/sync-data.mjs
+      - name: Commit it as Dreamscape
+        if: steps.sync.outputs.changed == 'true'
+        run: |
+          git config user.name "Dreamscape"
+          git config user.email "280190639+Dreamscape-Dev@users.noreply.github.com"
+          git add games/*/data
+          git commit -m "Update game data: ${{ steps.sync.outputs.summary }}"
+          git pull --rebase
+          git push

@@ -1,0 +1,10 @@
+tag: Starburst
+summary: |
+  Ores that pass a Starburst item burst into stars when they're **destroyed**. It's only a look.
+sections:
+  - title: How it works
+    text: |
+      An ore that passed the item bursts into a shower of stars if it's destroyed later. Sold ores don't burst.
+
+      It doesn't change the ore's value.
+related: [Shape, Sparkling]

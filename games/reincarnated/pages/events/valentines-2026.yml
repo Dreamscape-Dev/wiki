@@ -1,0 +1,28 @@
+title: Valentine's Day
+dates: { start: 2026-02-13, end: 2026-03-13 }
+summary: |
+  For Valentine's Day, a new Sacred joined the boxes and a pair of Limited Reincarnations rolled for a month.
+sections:
+  - title: What it brought
+    text: |
+      From Feb 13 to Mar 13, 2026:
+      - [[item:275]] was the Sacred in the boxes. It took the place of [[item:210]].
+      - [[item:263]] and [[item:265]] rolled from Reincarnating. They were called Limited Reincarnations then, and they're [[tier:106]] items now. Each has its own shiny.
+    table:
+      columns: [Limited Reincarnation, Shiny]
+      rows:
+        - ["[[item:263]]", "[[item:264]]"]
+        - ["[[item:265]]", "[[item:266]]"]
+  - title: Sacred Day
+    text: |
+      Sacred Day began on Feb 20, 2026, at 21:00 UTC. For 24 hours, every Sacred, Collectible and Limited Reincarnation was obtainable again.
+  - title: What's left now
+    text: |
+      Valentine's items stopped being obtainable on Mar 13, 2026, when the [[event:st-patricks-2026|St. Patrick's Event]] began.
+      - The Limited Reincarnations and their shinies no longer roll. Any you have stay yours.
+      - [[item:275]] isn't in the boxes. A [[box:Sacred]] can give it if you haven't collected it yet.
+      - A [[event:winter-2026/gift-storm|Wishing Star]] can grant any of these items.
+  - title: Valentine's items
+    text: |
+      Every item from Valentine's Day.
+    show: { items: [275, 263, 264, 265, 266] }

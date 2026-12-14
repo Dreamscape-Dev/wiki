@@ -1,0 +1,26 @@
+box: Basic
+intro: |
+  The Basic Box is the cheapest box, at 25 Cosmite. Most rolls pay cash or a Cosmite item, with a small chance at a Divine or Sacred item.
+howToGet: |
+  - Buy one for 25 Cosmite in the **Boxes** menu.
+  - Copper, Silver, Gold, Platinum and Diamond Crates can hold one.
+  - During the [[event:winter-2026|Winter Event]], Gift Storms in Santa's Workshop can give one.
+sections:
+  - title: Drop rates
+    text: |
+      A box first rolls one of these, then gives an item from it. Every item in a roll is as likely as the others.
+    table:
+      columns: [Roll, Chance, What you get]
+      rows:
+        - ["Shop", "60%", "Cash worth a shop item near your money, not the item"]
+        - ["Cosmite", "39.5%", "A <tier>5</tier> item"]
+        - ["Divine", "0.25%", "One of the <tier>23</tier> items on offer, which change every 3 days"]
+        - ["Sacred", "0.25%", "The season's <tier>15</tier> item"]
+    callout:
+      title: Divine membership
+      text: |
+        With the **Divine** membership from the Premium shop, the Divine and Sacred rolls are 1.5 times as likely: 0.375% each.
+  - title: Winter 2026
+    text: |
+      Since Dec 4, 2026, the Sacred roll gives [[item:210]].
+    show: { items: [210] }

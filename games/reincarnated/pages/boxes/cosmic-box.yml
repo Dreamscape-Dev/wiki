@@ -1,0 +1,27 @@
+box: Cosmic
+intro: |
+  The Cosmic Box costs 50 Cosmite. It adds a Collectible roll to what a Basic Box gives, and has better odds at Divine and Sacred items.
+howToGet: |
+  - Buy one for 50 Cosmite in the **Boxes** menu.
+  - Gold, Platinum and Diamond Crates can hold one, and so can Angler Chests.
+  - During the [[event:winter-2026|Winter Event]], Gift Storms in Santa's Workshop can give one.
+sections:
+  - title: Drop rates
+    text: |
+      A box first rolls one of these, then gives an item from it. Every item in a roll is as likely as the others.
+    table:
+      columns: [Roll, Chance, What you get]
+      rows:
+        - ["Shop", "50%", "Cash worth a shop item near your money, not the item"]
+        - ["Cosmite", "39.2%", "A <tier>5</tier> item"]
+        - ["Collectible", "10%", "One of the season's <tier>14</tier> items"]
+        - ["Divine", "0.4%", "One of the <tier>23</tier> items on offer, which change every 3 days"]
+        - ["Sacred", "0.4%", "The season's <tier>15</tier> item"]
+    callout:
+      title: Divine membership
+      text: |
+        With the **Divine** membership from the Premium shop, the Divine and Sacred rolls are 1.5 times as likely: 0.6% each.
+  - title: Winter 2026
+    text: |
+      Since Dec 4, 2026, the Collectible roll gives [[item:212]], [[item:223]] or [[item:224]], and the Sacred roll gives [[item:210]].
+    show: { items: [212, 223, 224, 210] }

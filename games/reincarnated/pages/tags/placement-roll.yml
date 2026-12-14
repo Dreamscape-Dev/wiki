@@ -1,0 +1,22 @@
+tag: Placement Roll
+summary: |
+  An item with Placement Roll rolls one outcome each time you place it, and keeps it until you pick it up. Every ore it upgrades gets that outcome.
+sections:
+  - title: How it works
+    text: |
+      When you place the item, the server picks one of its outcomes at random. Each outcome is as likely as the others. The item's look shows which one you got.
+
+      - The roll is saved with your base, so it's still there when you come back.
+      - Picking the item up and placing it again rolls again.
+      - Loading a blueprint rolls again too.
+  - title: On Bobbin' Apples
+    text: |
+      [[item:607]] is a x2 upgrader. On top of that, every ore it upgrades gets what its apples rolled. Each color is a 1 in 4 chance.
+    table:
+      columns: [Apple, What every ore gets]
+      rows:
+        - ["Red", "x4, and set on [[tag:Fire]]: sell it or put it out within 5s, or it's destroyed"]
+        - ["Orange", "A 50% chance to be [[tag:Duplicate Ore|duplicated]]: the copy appears at the beam"]
+        - ["Yellow", "[[tag:Empower|Empowered]]: x5 over 10s"]
+        - ["Green", "x3"]
+related: [Random Application, Fire, Empower, Duplicate Ore]

@@ -1,0 +1,27 @@
+tag: Axis of Time
+summary: |
+  A switch between two ways to bend time. Fast Forward finishes the ore's timed effects at once. Reversal sends the ore back to pass your upgraders again.
+sections:
+  - title: Switching modes
+    text: |
+      [[item:612]] has a prompt on its belt that flips it between **Fast Forward** and **Reversal**. It starts on Fast Forward.
+  - title: Fast Forward
+    text: |
+      Every timed upgrade on the ore finishes right away:
+
+      - [[tag:Empower]] and [[tag:Shadowflame]] pay their full multiplier now.
+      - A [[tag:Delayed Multiply]] that's still waiting lands now.
+      - A [[tag:Growth]] ore is done growing, so Fire no longer destroys it on the spot.
+      - A [[tag:Ramping Multiplier Until Upgrade]] is complete, and the Axis of Time's own upgrade pays all of it.
+      - An [[tag:Overload]] ends without destroying the ore. The ore keeps what the Overload has paid so far, and loses its Overloaded effect tags.
+
+      Harmful timers, like Fire, Poison and Weaken, are left as they are.
+  - title: Reversal
+    text: |
+      3 seconds after the ore passes, it's put back where it met the item, moving the way it was. So it passes every upgrader in between again.
+
+      Use Limits still count: an upgrader that has used up its limit on the ore won't upgrade it again. Until the ore is sent back, no new effect can land on it.
+  - title: The shiny
+    text: |
+      [[item:613]] has the same switch. Its Reversal sends ores back after 5 seconds, and its Fast Forward pays an Overload's whole multiplier before ending it.
+related: [Empower, Delayed Multiply, Overload, Growth, Shadowflame]

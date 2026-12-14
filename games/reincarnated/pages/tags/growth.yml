@@ -1,0 +1,23 @@
+tag: Growth
+summary: |
+  Ores are Empowered and grow in value over a few seconds, but a growing ore that catches Fire is destroyed.
+sections:
+  - title: How it works
+    text: |
+      [[item:549]] Empowers ores: they gain **x2** over **10s**, a little at a time. They also get **+10 Empowered** effect tags.
+
+      For those 10 seconds the ore is still growing. If **Fire** lands on it in that time, it's **destroyed** at once.
+
+      Fire that something stops from landing doesn't count, so a Freeze or a Hungry Pyre on the ore keeps it safe.
+  - title: Selling early
+    text: |
+      The x2 builds up over the full 10 seconds. Sell the ore sooner and you get only part of it.
+lists:
+  - title: Keeping Fire off
+    text: These stop Fire from landing on the ore while they last.
+    items:
+      - { item: 441, note: "Freezes the ore for 5s, blocking up to 3 Fires" }
+      - { item: 422, note: "Freezes the ore for 10s, blocking 1 Fire" }
+      - { item: 582, note: "Eats 1 Fire within 10s" }
+      - { item: 164, note: "Eats incoming Fire for 60s" }
+related: [Empower, Fire, Freeze, Hungry Pyre]

@@ -1,0 +1,15 @@
+tag: Rollback
+summary: |
+  Ores with Rollback can be copied as they're upgraded. Every upgrade has a chance to make a second ore, with everything the first one has.
+sections:
+  - title: How it works
+    text: |
+      [[item:437]] drops ores with Rollback. Each time one of them is upgraded, it has a **15%** chance to make a copy of itself.
+
+      - The copy appears just above the ore, with the ore's value and everything else it had so far.
+      - A copy can't make copies of its own.
+      - No copy is made while you're at your ore limit.
+  - title: Use Limits
+    text: |
+      Only an upgrade that goes through gets a roll. An upgrader whose **Use Limit** turns the ore away gives it no roll.
+related: [Duplicate Ore, Glitch]

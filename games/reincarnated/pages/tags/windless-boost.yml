@@ -1,0 +1,19 @@
+tag: Windless Boost
+summary: |
+  Windless Boost pays a big multiplier to ores that no [[tag:Tailwind]] has boosted. For an ore that's boosted right now, it eases the Tailwind penalty instead.
+sections:
+  - title: How it works
+    text: |
+      An ore that has never been boosted by [[item:447]] or its shiny gets the engine's full multiplier: **x5** on [[item:522]], **x25** on [[item:614]].
+
+      An ore that was boosted earlier, and isn't anymore, gets nothing extra.
+  - title: Boosted ores
+    text: |
+      An ore that reaches the engine while a Tailwind boost is still on doesn't get the multiplier. Instead, the engine eases that boost's penalty: the ore keeps **65%** of its long upgrades with [[item:522]], or **70%** with [[item:614]], instead of 60%.
+
+      This only helps the boost the ore has when it reaches the engine. A new Tailwind hit after the engine brings the full penalty back.
+  - title: Good to know
+    text: |
+      - All four engines share one **Use Limit** of 1: an ore upgraded by one engine can't be upgraded by another.
+      - The shinies, [[item:523]] and [[item:615]], multiply the engine's bonus by your shiny bonus.
+related: [Tailwind]

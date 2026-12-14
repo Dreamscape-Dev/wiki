@@ -1,0 +1,31 @@
+tag: Sender
+summary: |
+  A Sender teleports ores to a matching [[tag:Receiver]]. With no Receiver placed, it sells them instead.
+sections:
+  - title: How it works
+    text: |
+      A Sender takes in ores like a processor does. If you have its Receiver placed, the ore appears there and carries on the way the Receiver faces. With more than one placed, each ore goes to one of them at random.
+
+      With no matching Receiver placed, the Sender sells the ore at its own multiplier.
+  - title: Pairs
+    text: |
+      Each Sender only sends to its own Receiver.
+    table:
+      columns: [Sender, Receiver]
+      rows:
+        - ["[[item:55]]", "[[item:54]]"]
+        - ["[[item:57]]", "[[item:56]]"]
+        - ["[[item:59]]", "[[item:58]]"]
+        - ["[[item:61]]", "[[item:60]]"]
+        - ["[[item:63]]", "[[item:62]]"]
+        - ["[[item:65]]", "[[item:64]]"]
+        - ["[[item:106]]", "[[item:107]]"]
+        - ["[[item:108]]", "[[item:109]]"]
+        - ["[[item:320]]", "[[item:321]]"]
+        - ["[[item:381]]", "[[item:383]]"]
+        - ["[[item:382]]", "[[item:384]]"]
+        - ["[[item:590]]", "[[item:591]]"]
+  - title: Receivers that upgrade
+    text: |
+      The shop's colored Receivers are plain conveyors. The others also upgrade the ores that arrive, and have an **Upgrade Limit**. See [[tag:Receiver]].
+related: [Receiver]

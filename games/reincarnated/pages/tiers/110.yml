@@ -1,0 +1,16 @@
+tier: 110
+intro: |
+  Event Evolutions are evolutions of Event Reincarnation items.
+howToGet: |
+  Craft them at **Carl's Garage**, like any Evolution:
+  - [[item:570]] from 3 [[item:564]]
+  - [[item:572]] from 5 [[item:566]]
+  - [[item:574]] from 3 [[item:568]]
+  - [[item:605]] from 10 [[item:603]]
+
+  Those Event Reincarnation items only roll during their own events, so the rest of the time you need copies you already have.
+sections:
+  - title: Ascending
+    text: |
+      When you ascend, they go into escrow and come back at Life 10.
+related: [111, 106, 8]

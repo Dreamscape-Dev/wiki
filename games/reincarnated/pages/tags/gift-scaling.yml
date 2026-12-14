@@ -1,0 +1,23 @@
+tag: Gift Scaling
+summary: |
+  Ores gain a bonus that grows with the total Robux you've spent on gifts for other players, up to x4.
+sections:
+  - title: How it works
+    text: |
+      [[item:271]] multiplies ores by its own x3, then by a bonus based on how many Robux you've spent on gifts in total. Every gift you buy for another player counts.
+
+      The bonus grows fast at first, then slower: each time your total grows tenfold, it goes up by about x1. It stops at x4.
+    table:
+      columns: [Robux gifted, Bonus]
+      rows:
+        - ["0", "x1"]
+        - ["90", "x2"]
+        - ["990", "x3"]
+        - ["2,500", "about x3.4"]
+        - ["9,990 or more", "x4"]
+  - title: Getting it
+    text: |
+      Gift of Generosity is the reward for the 2,500 Robux gifting milestone in the Premium menu. If you have it, your bonus is already at least about x3.4.
+
+      Its Index card shows your current bonus.
+related: [Robux Scaling, Knock Scaling, Wish Scaling]

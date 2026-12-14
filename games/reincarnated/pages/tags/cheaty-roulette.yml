@@ -1,0 +1,19 @@
+tag: Cheaty Roulette
+summary: |
+  A big upgrade with a catch: now and then, an ore is Weakened and loses most of its value.
+sections:
+  - title: How it works
+    text: |
+      [[item:150]] multiplies every ore by x10. Each ore also has a **10%** chance to be **Weakened**: it then loses value bit by bit, down to x0.25 of its value over 10 seconds. Sold sooner, it loses less.
+
+      A Weakened ore also gets 10 **Weakened** effect tags.
+  - title: Making the most of it
+    text: |
+      [[item:551]] eats Weaken, along with the other harmful effects, and pays x3 for it. Or lean into it: [[item:518]] pays x5 for an ore that's still Weakened.
+lists:
+  - title: Items that react to Weaken
+    items:
+      - { item: 518, note: "x5 for ore with Weaken active" }
+      - { item: 551, note: "Removes Weaken and pays x3" }
+      - { item: 497, note: "Its ores pay x1.3 each time they're Weakened" }
+related: [Weaken, Chance, Effect Reaction, Blood Consumption]

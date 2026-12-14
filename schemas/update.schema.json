@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "update.schema.json",
+  "title": "Update: pages/updates/<slug>.yml",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["update"],
+  "properties": {
+    "update": { "$ref": "parts.schema.json#/$defs/slug" },
+    "notes": { "$ref": "parts.schema.json#/$defs/marks" },
+    "sections": { "$ref": "parts.schema.json#/$defs/sections" }
+  }
+}

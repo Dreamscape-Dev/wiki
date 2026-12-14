@@ -1,0 +1,20 @@
+tag: Ramping Multiplier Until Upgrade
+summary: |
+  An item with this tag charges up the ore it upgrades. The longer the ore waits before its next upgrade or its sale, the more it pays.
+sections:
+  - title: How it works
+    text: |
+      The item starts a timer on the ore. When the ore is next upgraded by any item, or sold, it gets an extra multiplier that grows with the time it waited. Then the timer is gone.
+
+      On [[item:301]] the extra grows to **x12** over **5s**. An ore upgraded again after 2.5s gets about x3.46. After 5s or more, it's the full x12.
+
+      [[item:301]] and [[item:366]] are x1 on their own: all of their value comes from the wait.
+    callout:
+      title: Give it time
+      text: |
+        The full multiplier needs 5 seconds between this item and the ore's next upgrade. A long stretch of conveyor after it does that.
+  - title: Shinies
+    text: |
+      [[item:367]], the shiny of [[item:366]], grows to more with your shiny bonus.
+column: { label: Full after, param: 2, suffix: s }
+related: [Ramping Multiplier]

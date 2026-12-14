@@ -1,0 +1,10 @@
+tag: Unique Fish Scaling
+summary: |
+  Unique Fish Scaling grows with the number of different catches you've landed at the ice fishing hole, up to **x3** at all 27.
+sections:
+  - title: How it works
+    text: |
+      [[item:672]] counts the different kinds of catch you've landed at least once. Each new kind adds about **+7.4%**, up to **x3** once you've caught all **27**.
+
+      Catching more of a kind you already have doesn't add anything. The fishing items you reel in don't count, but the Cookie Tin does.
+related: [Fish Scaling, Wish Scaling, Skill Scaling]

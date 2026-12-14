@@ -1,0 +1,19 @@
+tag: Compression
+summary: |
+  Squeezes ores smaller without making them any lighter, so they get denser.
+sections:
+  - title: How it works
+    text: |
+      The item shrinks the ore on every side and raises its density to match, so the ore weighs the same as before.
+
+      - [[item:183]] shrinks ores to 70% on each side, about a third of their volume. They become about 2.9 times as dense.
+      - [[item:651]] halves the ore's volume, so it becomes twice as dense. Then it copies the ore: you get two half-size ores with the same value. See [[tag:Duplicate Ore]].
+  - title: Why density matters
+    text: |
+      [[tag:Density Reaction]] items pay more for denser ores, up to x3 at density 5.
+lists:
+  - title: Items that pay for density
+    items:
+      - { item: 181, note: "Up to x3 at density 5" }
+      - { item: 221, note: "Up to x3 at density 5" }
+related: [Density Change, Density Reaction, Duplicate Ore]

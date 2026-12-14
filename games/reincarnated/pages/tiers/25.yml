@@ -1,0 +1,14 @@
+tier: 25
+intro: |
+  Challenge items are rewards for finishing a challenge. [[item:290]] is the prize for the Overlord challenge.
+howToGet: |
+  Start **Overlord** from its card in the **Progression** menu. During the run you can only place shop items, and blueprints and boxes are turned off. Reincarnate to finish it and get [[item:290]].
+
+  The trophy on the Overlord card opens a leaderboard of the fastest runs.
+
+  [[guide:challenges|Read the Milestones and challenges guide]]
+sections:
+  - title: Ascending
+    text: |
+      When you ascend, Challenge items go into escrow and come back at Life 10.
+related: [99, 1]

@@ -1,0 +1,10 @@
+tag: Wish Scaling
+summary: |
+  Wish Scaling grows with the Gift Storm gifts you've opened, up to **x10** at 1,000 gifts.
+sections:
+  - title: How it works
+    text: |
+      [[item:647]] multiplies ores by a bonus on top of its own multiplier. Every gift you open in a Gift Storm adds **+0.9%**, up to **x10** at 1,000 gifts.
+
+      The item's Index card shows your bonus now.
+related: [Unique Fish Scaling, Skill Scaling, Stuffing Scaling]

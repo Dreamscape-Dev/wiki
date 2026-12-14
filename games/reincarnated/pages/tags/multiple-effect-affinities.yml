@@ -1,0 +1,24 @@
+tag: Multiple Effect Affinities
+summary: |
+  Ores from these droppers react to several effects. Each time one of those effects is put on the ore, its value is multiplied, up or down.
+sections:
+  - title: How it works
+    text: |
+      The dropper gives each of its ores a list of effects. Every time one of them is put on the ore, the ore's value is multiplied by that effect's number, for as long as the ore lives.
+
+      - Above x1, the ore gains value. Below x1, it loses some.
+      - It counts each time the effect is put on, not how long the effect lasts.
+      - It counts even when something blocks the effect, like a Freeze blocking Fire.
+    table:
+      columns: [Dropper, Poison, Fire, Overload, Weaken, Empower]
+      rows:
+        - ["[[item:184]]", "x0.8", "x0.9", "", "", ""]
+        - ["[[item:185]]", "x0.85", "x0.95", "", "", ""]
+        - ["[[item:242]]", "x0.8", "x0.9", "", "x1.1", "x1.1"]
+        - ["[[item:243]]", "x0.9", "x0.95", "", "x1.1", "x1.1"]
+        - ["[[item:497]]", "x1.3", "x1.3", "x1.3", "x1.3", ""]
+        - ["[[item:498]]", "x1.3", "x1.3", "x1.3", "x1.3", ""]
+  - title: Overcharge
+    text: |
+      The Thronium and Seraphium droppers also list **Overcharge**. No item puts Overcharge on ores right now, so that part never does anything.
+related: [Effect Affinity, Poison, Fire, Overload, Weaken, Empower]

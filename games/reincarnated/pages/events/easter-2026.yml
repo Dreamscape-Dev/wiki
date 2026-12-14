@@ -1,0 +1,46 @@
+title: Easter Event
+dates: { start: 2026-04-03, end: 2026-05-15 }
+summary: |
+  An egg hunt. Ten eggs were hidden around the game, behind a quiz, minigames and an obby, and each one gave you an item. Easter Island rolled as the event's reincarnation.
+sections:
+  - title: The egg hunt
+    text: |
+      The egg button on the right of the screen opened the egg index, where you kept track of the eggs you'd found. Each egg gave you its item once.
+    table:
+      columns: [Egg, How you got it, Prize]
+      rows:
+        - ["Egg Egg", "No challenge and no secrets. It was simply waiting to be claimed.", "[[item:374]]"]
+        - ["Conegg", "It hid under one of the traffic cones on the map, so you kicked cones over to find it.", "[[item:368]]"]
+        - ["Thinker Egg", "The prize for answering a trivia quiz about the game.", "[[item:369]]"]
+        - ["Peeper Egg", "It appeared now and then in public servers with at least 2 players.", "[[item:372]]"]
+        - ["Cat Egg", "The prize for reaching the end of the obby beyond the map's teleporter.", "[[item:370]]"]
+        - ["Vengeful Egg", "The prize for recovering all five of the geese's lost eggs.", "A hidden item"]
+        - ["Invader Egg", "The prize for beating the alien shooter minigame in the arcade machine on the map.", "[[item:375]]"]
+        - ["Gurt Egg", "The prize for clearing all 5 levels of the Gurt minigame.", "[[item:371]]"]
+        - ["Faberge Egg", "The prize for finding every other egg except the Developer Egg.", "[[item:373]]"]
+        - ["Developer Egg", "It only appeared when a developer dropped one into a server. The first player to touch it claimed it.", "[[item:376]]"]
+  - title: Easter Island
+    text: |
+      [[item:379]] rolled from Reincarnating while the event ran. It's an [[tier:106]] item, and [[item:380]] is its shiny.
+  - title: Spring boxes
+    text: |
+      From Mar 13 to May 16, 2026, [[item:334]] was the Sacred in the boxes. It arrived with the [[event:st-patricks-2026|St. Patrick's Event]] and left the day after the egg hunt ended.
+  - title: Timeline
+    text: |
+      The key dates of the event.
+    table:
+      columns: [Date, What happened]
+      rows:
+        - ["Apr 3, 2026", "The Easter Event began, and the St. Patrick's market closed."]
+        - ["May 15, 2026", "The Easter Event ended, and the [[event:retro-2026|Retro Event]] began."]
+        - ["May 16, 2026", "Blooming Basket left the boxes, and summer items took its place."]
+  - title: What's left now
+    text: |
+      The egg hunt is over, and its eggs can't be found anymore.
+      - [[item:379]] and its shiny no longer roll. Any you have stay yours.
+      - [[item:334]] isn't in the boxes. A [[box:Sacred]] can give it if you haven't collected it yet.
+      - A [[event:winter-2026/gift-storm|Wishing Star]] can grant any of the items listed below.
+  - title: Easter items
+    text: |
+      The egg prizes, Easter Island and its shiny, and Blooming Basket.
+    show: { items: [374, 368, 369, 372, 370, 375, 371, 373, 376, 379, 380, 334] }

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "item.schema.json",
+  "title": "Item page: pages/items/<id>.yml",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["item"],
+  "properties": {
+    "item": { "$ref": "parts.schema.json#/$defs/itemId" },
+    "overview": { "$ref": "parts.schema.json#/$defs/marks" },
+    "callout": { "$ref": "parts.schema.json#/$defs/callout" },
+    "appearance": { "$ref": "parts.schema.json#/$defs/marks" },
+    "trivia": { "$ref": "parts.schema.json#/$defs/markList" },
+    "seeAlso": { "$ref": "parts.schema.json#/$defs/markList" }
+  }
+}

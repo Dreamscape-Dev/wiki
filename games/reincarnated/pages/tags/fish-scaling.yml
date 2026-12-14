@@ -1,0 +1,21 @@
+tag: Fish Scaling
+summary: |
+  Gets stronger the more fish you've caught at the Ice Fishing hole.
+sections:
+  - title: How it works
+    text: |
+      [[item:670]] multiplies ores by a bonus that grows with every fish you catch: x1 with none, rising evenly to **x5** at **10,000** fish. It stays at x5 after that.
+
+      This is on top of the item's own value. Fish you caught before you had the item count too.
+    table:
+      columns: [Fish caught, Bonus]
+      rows:
+        - ["0", "x1"]
+        - ["2,500", "x2"]
+        - ["5,000", "x3"]
+        - ["7,500", "x4"]
+        - ["10,000 or more", "x5"]
+  - title: Catching fish
+    text: |
+      See [[event:winter-2026/ice-fishing]] for where to fish and how.
+related: [Flawless Scaling, Dedicated, Collection Reaction]

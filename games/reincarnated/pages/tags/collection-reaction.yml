@@ -1,0 +1,23 @@
+tag: Collection Reaction
+summary: |
+  Pays more the more of the Collection you've filled in, up to x10 for all of it.
+sections:
+  - title: How it works
+    text: |
+      [[item:486]] multiplies ores by up to **x10**, scaled by the share of the Collection you've collected. At 50% collected, it pays x5.
+
+      Below 10% collected, it pays less than x1, so it lowers the ore's value.
+
+      This is on top of the processor's own value.
+    table:
+      columns: [Collected, Multiplier]
+      rows:
+        - ["5%", "x0.5"]
+        - ["10%", "x1"]
+        - ["25%", "x2.5"]
+        - ["50%", "x5"]
+        - ["100%", "x10"]
+  - title: What counts
+    text: |
+      The share counts the items the Collection menu lists, except Exclusive items. Some Exclusives can't be gotten anymore, so they're left out.
+related: [Dedicated, Fish Scaling, Flawless Scaling]

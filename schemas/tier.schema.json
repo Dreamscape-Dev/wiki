@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tier.schema.json",
+  "title": "Tier page: pages/tiers/<id>.yml",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["tier"],
+  "properties": {
+    "tier": { "$ref": "parts.schema.json#/$defs/tierId" },
+    "intro": { "$ref": "parts.schema.json#/$defs/marks" },
+    "howToGet": { "$ref": "parts.schema.json#/$defs/marks" },
+    "sections": { "$ref": "parts.schema.json#/$defs/sections" },
+    "related": { "type": "array", "minItems": 1, "items": { "$ref": "parts.schema.json#/$defs/tierId" } }
+  }
+}

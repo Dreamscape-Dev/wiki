@@ -1,0 +1,21 @@
+tag: Cauldron Brew
+summary: |
+  Ingredients turn up around the item. Walk into them to stir them into the brew, and the item pays more for each one.
+sections:
+  - title: How it works
+    text: |
+      Every 30 seconds, an ingredient appears on an empty spot of your base near the item, as long as fewer than 3 are lying around. Walk into one to stir it in.
+
+      Each ingredient in the brew adds to the item's multiplier, up to 10 of them. A minute after your last stir, the brew loses an ingredient, then another every minute after that. Keep stirring to keep it strong.
+    table:
+      columns: [Item, Each ingredient, With 10]
+      rows:
+        - ["[[item:543]]", "+0.2", "x3"]
+        - ["[[item:669]]", "+0.4", "x5"]
+  - title: Good to know
+    text: |
+      - The multiplier is on top of the item's own value.
+      - Only you can see the ingredients and stir them in.
+      - The brew isn't saved. Picking the item up throws it away.
+      - [[item:669]] brews with a cookie, a glass of milk and a bowl of dough.
+related: [Flawless Scaling]

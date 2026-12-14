@@ -1,0 +1,16 @@
+tag: Glitch
+summary: |
+  Glitchy ores can be thrown back to an upgrader they already passed. Each upgrader they reach has a 10% chance to send them back for another go.
+sections:
+  - title: How it works
+    text: |
+      [[item:437]] and its shiny [[item:438]] drop glitchy ores.
+
+      The first time a glitchy ore reaches an upgrader, it rolls once. On a hit, the ore is thrown back onto the belt just before the upgrader it passed before this one, and rides through that upgrader again.
+
+      - The first upgrader an ore reaches has nowhere to send it back to.
+      - Each upgrader rolls only once for each ore, so an ore can't bounce back and forth forever.
+  - title: Does it pay twice?
+    text: |
+      Riding back through an upgrader pays again only if that upgrader's **Use Limit** allows another use. An upgrader with a Use Limit of 1 gives nothing the second time.
+related: [Rollback]

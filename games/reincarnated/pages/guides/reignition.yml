@@ -1,0 +1,49 @@
+title: Reignition
+category: Progression
+order: 4
+intro: |
+  Reignition adds a <tier>19</tier> item to your reincarnation rolls for 250 lives. It keeps burning after you win it, so one reignition can pay out more than once.
+sections:
+  - title: Unlocking it
+    text: |
+      Buy **Unlock Reignition** on the Reignition page of Upgrades. It needs 1 ascension.
+  - title: Reigniting an item
+    text: |
+      Press the fire button on the Reincarnate card to open the **Hearth**. Pick an item and press **Reignite**. It costs Reincarnites: rarer items, and ones that need more ascensions, cost more. Each item needs a number of ascensions before you can reignite it.
+
+      One item burns at a time.
+    show: { tier: 19 }
+  - title: While it burns
+    text: |
+      Every life uses one of its lives, skipped ones too. Its odds show in the Hearth before you pay.
+
+      Winning it doesn't stop it, so you can win it more than once. It can come out shiny, like any other roll. It's never one of the three choices: it rolls first, and if you win it there's no choice that life.
+
+      A <tier>19</tier> item may only roll from a certain life. Until you reach it, the reignition waits and loses no lives. It waits again after an ascension resets your lives.
+  - title: Stoke and Extinguish
+    text: |
+      Pick a burning item to see two buttons:
+
+      - **Stoke** pays the usual price again and stacks another batch of lives on top, with no cap.
+      - **Extinguish** ends it early, with nothing back.
+
+      The bar on its slot shows the batch burning now, and the label shows your full total.
+  - title: Reignition upgrades
+    text: |
+      The rest of the Reignition page makes reigniting cheaper, luckier and longer. Each upgrade has 5 levels.
+    table:
+      columns: [Upgrade, Per level, At max]
+      rows:
+        - ["Reignition Discount", "8% cheaper", "40% cheaper"]
+        - ["Reignited Luck", "10% more common", "50% more common"]
+        - ["Reignition Lives", "+50 lives", "500 lives"]
+    callout:
+      title: Lives are set when you buy
+      text: |
+        Reignition Lives only counts for items you reignite after you buy it.
+  - title: Keeping and rerolling
+    text: |
+      <tier>19</tier> and <tier>20</tier> items are kept through reincarnation and ascension.
+
+      <tier>19</tier> items can't be rerolled. A <tier>20</tier> item can, for 500 Reincarnites: it rolls into the shiny of another Reignited item you've collected. It needs at least three of those to roll from.
+related: [reincarnating, ascension, shinies, crafting]

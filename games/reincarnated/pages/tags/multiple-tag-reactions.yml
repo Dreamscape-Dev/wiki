@@ -1,0 +1,36 @@
+tag: Multiple Tag Reactions
+summary: |
+  The item pays more for ores that have already been through certain other upgraders. Each one counts once.
+sections:
+  - title: How it works
+    text: |
+      The item checks which upgraders the ore has been through. For each one on its list, the ore gets an extra x2.
+
+      - [[item:480]] and its shiny check for Dynamic Dubstep and Surround Sound, for up to x4.
+      - [[item:488]] checks for six: Squidsea Symphony, Dynamic Dubstep, Surround Sound, Boldest Brashiest Thrasher, Kittyraver and Vantablack Volume, for up to x64.
+
+      Upgraders that share a Use Limit count as one, so any of them will do. Each counts once, however many times the ore went through it.
+lists:
+  - title: Upgraders that count
+    text: Each one counts as the name in its note.
+    items:
+      - { item: 171, note: "Squidsea Symphony" }
+      - { item: 213, note: "Dynamic Dubstep" }
+      - { item: 214, note: "Dynamic Dubstep" }
+      - { item: 244, note: "Dynamic Dubstep" }
+      - { item: 245, note: "Dynamic Dubstep" }
+      - { item: 566, note: "Dynamic Dubstep" }
+      - { item: 567, note: "Dynamic Dubstep" }
+      - { item: 572, note: "Dynamic Dubstep" }
+      - { item: 573, note: "Dynamic Dubstep" }
+      - { item: 387, note: "Surround Sound" }
+      - { item: 388, note: "Surround Sound" }
+      - { item: 576, note: "Surround Sound" }
+      - { item: 577, note: "Surround Sound" }
+      - { item: 344, note: "Boldest Brashiest Thrasher" }
+      - { item: 345, note: "Boldest Brashiest Thrasher" }
+      - { item: 246, note: "Kittyraver" }
+      - { item: 247, note: "Kittyraver" }
+      - { item: 480, note: "Vantablack Volume" }
+      - { item: 481, note: "Vantablack Volume" }
+related: [Tag Reaction, Tag Count Reaction]

@@ -1,0 +1,42 @@
+tag: Fire
+summary: |
+  Items with **Fire** set ores alight. A burning ore is **destroyed** after a few seconds, so it has to reach a processor first. Each item's Index card says how long.
+
+  Fires can be put out in time: the [[item:11]] does it with its [[tag:Cleanse]]. Burning ores also gain **Fired** effect tags, which some items react to.
+sections:
+  - title: How it works
+    text: |
+      When an ore passes an item with Fire, it starts to burn. The item's number is how many seconds it burns. When the time runs out, the ore is destroyed.
+
+      Every Fire keeps its own time. A second Fire doesn't reset or extend the first, and the first one to run out destroys the ore.
+
+      A dropper with Fire sets its ores alight as they drop.
+  - title: Fired effect tags
+    text: |
+      Each Fire gives the ore **Fired** effect tags: 1 for every 2 seconds it burns, rounded down. A 5 second Fire gives 2. The tags stay after the fire is out.
+
+      The ore gets them even when the Fire doesn't take, like on a frozen ore. [[tag:Effect Tag Count Reaction]] items pay more for every effect tag on the ore.
+  - title: Saving a burning ore
+    text: |
+      - A [[tag:Cleanse]] puts the fire out. It works every time the ore passes, even after the item has used up its Use Limit on that ore.
+      - [[item:551]] eats Fire with its [[tag:Blood Consumption]] and pays x3 for it.
+      - A [[tag:Hungry Pyre]] puts out the fire on the ore, and eats the next ones before they land.
+      - An ore with a Destroy immunity survives when its fire runs out, and the fire is gone. See [[tag:Effect Immunity]].
+  - title: Stopping Fire before it lands
+    text: |
+      A [[tag:Freeze]] shields the ore from new fires for a few seconds. It doesn't put out a fire that's already burning.
+
+      Watch out for [[tag:Growth]]: a growing ore that catches Fire is destroyed at once.
+column: { label: Burns, param: 1, suffix: s }
+lists:
+  - title: Putting fires out
+    text: A **Cleanse** safely removes Fire before the ore is destroyed. Each item's Index card lists what it cleanses.
+    items:
+      - { item: 11, note: "Shop Upgrader · x1.25 · Cleanse" }
+      - { item: 80, note: "Reincarnation · x1.5 · Cleanse" }
+  - title: Items that react to Fire
+    text: Some items pay more, or less, for ore that is burning.
+    items:
+      - { item: 104, note: "x2 more for ore with Fire active" }
+      - { item: 501, note: "Tarnish: −25% the first time Fire tries to apply" }
+related: [Cleanse, Effect Reaction, Effect Affinity, Poison, Overload]

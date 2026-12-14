@@ -1,0 +1,11 @@
+tag: Material
+summary: |
+  Changes what the ore is made of, like Neon or Foil. It only changes the look: no item reads an ore's material.
+sections:
+  - title: How it works
+    text: |
+      [[item:445]] and its shiny turn ores to **Neon**. [[item:501]] and its shiny turn them to **Foil**.
+
+      The ore keeps the new material until something else changes it. A Freeze turns an ore to Ice for a while, then back to the material it had.
+column: { label: Material, param: 1 }
+related: [Color, Shape, Transparency, Freeze]

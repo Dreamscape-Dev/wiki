@@ -1,0 +1,13 @@
+tier: 108
+intro: |
+  Secret Reincarnation items are the rarest reincarnation rolls in the game, far rarer than any Reincarnation item. Getting one plays its own cutscene.
+howToGet: |
+  They're in your reincarnation rolls, but only once the **Fate's Favour** upgrades in the Upgrade tree let rarer items through. [[item:186]] needs Fate's Favour I. The other three also need Fate's Favour II, which you can buy after your first ascension. [[item:612]] only rolls once you've ascended 3 times.
+sections:
+  - title: Crafting
+    text: |
+      Three [[item:186]] evolve into [[item:454]] at Carl's Garage.
+  - title: Keeping them
+    text: |
+      They stay when you reincarnate and when you ascend.
+related: [109, 6, 8]

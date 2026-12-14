@@ -1,0 +1,11 @@
+box: Sacred
+intro: |
+  The Sacred Box always gives a <tier>15</tier> item, and never one you've collected before. Once you've collected every Sacred item, it can give any of them.
+howToGet: |
+  Sacred Boxes aren't sold in the game right now. They have come with Robux offers in the Premium shop, most recently the Ethereal Bundle in the Black Friday sale of November 2026.
+
+  If you have any, open them from the **Boxes** menu like any other box.
+sections:
+  - title: How it picks
+    text: |
+      It picks evenly from the Sacred items you haven't collected yet, so it's the surest way to fill out your Sacred collection. An item counts as collected once you've owned it, even if you no longer do.

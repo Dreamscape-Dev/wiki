@@ -1,0 +1,21 @@
+tag: Delay
+summary: |
+  Something happens to the ore a few seconds after it passes. On both items with Delay, the ore is destroyed.
+sections:
+  - title: How it works
+    text: |
+      [[item:584]] and [[item:648]] upgrade the ore right away, then destroy it **5 seconds** later. Sell the ore before the time runs out to keep it.
+
+      Every pass starts its own timer.
+  - title: Saving the ore
+    text: |
+      A Destroy immunity turns the destroy away and uses up one of its charges. See [[tag:Effect Immunity]].
+
+      A [[tag:Cleanse]] doesn't stop it.
+lists:
+  - title: Saving the ore
+    items:
+      - { item: 236, note: "Turns away 3 destroys" }
+      - { item: 237, note: "Turns away 4 destroys" }
+      - { item: 443, note: "Turns away 1 destroy, but the ore loses 75% of its value" }
+related: [Delayed Multiply, Destroy Chance, Effect Immunity]

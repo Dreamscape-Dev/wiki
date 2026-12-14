@@ -1,0 +1,30 @@
+tag: Sacrifice
+summary: |
+  Sacrifice gambles with your ore. After a few seconds, the ore either gets a big multiplier or is **destroyed**.
+sections:
+  - title: How it works
+    text: |
+      A Sacrifice has three numbers: the reward, the wait, and the chance to win. The wait starts when the item drops or upgrades the ore.
+
+      When the wait is over, the ore rolls once. If it wins, it's multiplied by the reward. If it loses, it's destroyed.
+    table:
+      columns: [Item, Wait, Chance to win, Reward]
+      rows:
+        - ["[[item:252]]", "10s", "50%", "x20"]
+        - ["[[item:303]]", "2s", "80%", "x4"]
+  - title: Selling before the roll
+    text: |
+      An ore sold before its wait is over never rolls. It's sold at the value it has, with no reward and no risk.
+  - title: Shinies
+    text: |
+      [[item:253]], the shiny of [[item:252]], has a bigger reward: your shiny bonus multiplies it.
+column: { label: Rolls after, param: 2, suffix: s }
+lists:
+  - title: Saving the losers
+    text: |
+      A loss is a destroy like any other, so protection can save the ore. A saved ore doesn't get the reward.
+    items:
+      - { item: 592, note: "A 50% chance to shrug off the destroy, up to 3 times per ore" }
+      - { item: 236, note: "Blocks 3 destroys" }
+      - { item: 237, note: "Blocks 4 destroys" }
+related: [Delay, Chance, Rougher Times]

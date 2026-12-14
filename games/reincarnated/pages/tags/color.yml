@@ -1,0 +1,17 @@
+tag: Color
+summary: |
+  Paints the ore a new color. It's only a look: the ore's value doesn't change.
+sections:
+  - title: How it works
+    text: |
+      When an ore passes an item with Color, it takes on that item's color. It keeps the color until something else recolors it.
+
+      Color changes nothing else, and no item pays more or less for an ore's color.
+    table:
+      columns: [Item, Color]
+      rows:
+        - ["[[item:259]]", "Gray"]
+        - ["[[item:260]]", "Red"]
+        - ["[[item:430]]", "Pink"]
+        - ["[[item:501]]", "Gold"]
+related: [Material, Transparency]

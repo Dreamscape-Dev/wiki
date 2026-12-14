@@ -1,0 +1,3 @@
+# The home page. The rest of it comes from game.yml and the game data.
+spotlight: 501            # Midas' Touch
+guides: [placing-items, upgraders, reincarnating, shinies]

@@ -1,0 +1,26 @@
+tier: 23
+intro: |
+  Divine items are rare box items that stay in the boxes all year. A few of them are on offer at a time.
+howToGet: |
+  Basic, Cosmic and Solar Boxes have a small **Divine** roll. It gives one of the Divine items on offer, each as likely as the others.
+
+  The **Divine** membership in the Premium shop makes Divine rolls 1.5 times as likely.
+
+  [[guide:boxes|Read the Boxes guide]]
+sections:
+  - title: Which ones are on offer
+    text: |
+      The Divine items on offer change every 3 days, at 00:00 UTC. They're split into four sets that take turns in this order, so each set comes back every 12 days. **Loot Table** in the Boxes menu shows which set is on offer now.
+
+      For example, set 1 was on offer from Dec 9 to Dec 11, 2026 (UTC).
+    table:
+      columns: [Set, Divine items]
+      rows:
+        - ["1", "[[item:150]], [[item:490]]"]
+        - ["2", "[[item:151]], [[item:493]]"]
+        - ["3", "[[item:435]], [[item:518]]"]
+        - ["4", "[[item:436]]"]
+  - title: Ascending
+    text: |
+      When you ascend, Divine items go into escrow and come back at Life 10.
+related: [15, 14]

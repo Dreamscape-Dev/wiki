@@ -1,0 +1,10 @@
+tag: Directional
+summary: |
+  A conveyor with a button that flips which way it runs.
+sections:
+  - title: How it works
+    text: |
+      The [[item:14]] has a button. Use its prompt to flip the belt's direction, and ores on the belt are carried the other way.
+
+      The button is green one way and red the other.
+related: [Gate, Ore Stopper, Ore Filter]

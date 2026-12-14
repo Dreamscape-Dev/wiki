@@ -1,0 +1,14 @@
+tier: 7
+intro: |
+  Shiny Reincarnation items are the shiny versions of Reincarnation items. Every Reincarnation item has one, with its own name and look and a x1.1 shiny bonus.
+howToGet: |
+  Buy **Unlock Shinies** in the Upgrade tree first. After that, every reincarnation has a 1 in 1,000 chance to give the shiny of the item it rolls. **Shiny Chance** on the **Stats** menu shows your odds right now, with every boost counted.
+
+  Rerolling a shiny can also give one.
+
+  [[guide:shinies|Read the Shinies guide]]
+sections:
+  - title: Ascending
+    text: |
+      When you ascend, your Shiny Reincarnation items go into escrow. Each one comes back when you get its original again.
+related: [6, 9, 107]

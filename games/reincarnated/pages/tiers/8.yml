@@ -1,0 +1,12 @@
+tier: 8
+intro: |
+  Evolutions are stronger versions of Reincarnation items. You craft one from several copies of the item it evolves from.
+howToGet: |
+  Craft them at **Carl's Garage**. Most recipes take several copies of one Reincarnation item: 3 [[item:140]] make a [[item:215]]. Each recipe shows how many you can craft.
+
+  [[guide:crafting|Read the Crafting guide]]
+sections:
+  - title: Keeping them
+    text: |
+      They stay when you reincarnate. When you ascend they are lost, after being salvaged for you.
+related: [9, 6, 10]

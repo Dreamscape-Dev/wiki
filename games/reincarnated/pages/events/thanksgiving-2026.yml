@@ -1,0 +1,76 @@
+title: Thanksgiving Event
+event: thanksgiving-2026
+dates: { start: 2026-11-21, end: 2026-11-30 }
+summary: |
+  The Giant Turkey crash-landed on the hill west of the Town. You made stuffing by processing ores, then fed it to the turkey for global milestones and your own rewards, or kept it for a sale bonus.
+currencies:
+  - name: Stuffing
+    text: |
+      Made by processing ores and stored in your altar. You fed it to the Giant Turkey or kept it for a sale bonus.
+sections:
+  - title: Making stuffing
+    text: |
+      Some of the ores you processed came out **stuffed**. A stuffed ore sold for x2 and put 1 stuffing in your altar.
+
+      Your altar stood beside your base and held up to 500 stuffing.
+  - title: Feed or keep
+    text: |
+      At your altar, or in the Thanksgiving menu, you chose what to do with your stuffing.
+
+      - **Feed** gave it all to the Giant Turkey. It counted toward the global milestones and your own Stuffer Rewards.
+      - **Keep** gave you +0.5% sale value per stuffing, up to +50% for 100 stuffing. The bonus faded away over 10 minutes.
+
+      For the event's last day, the stuffing you fed counted double toward the global milestones.
+  - title: Global milestones
+    text: |
+      Every server fed the same Giant Turkey, and its milestones were for everyone. You claimed their rewards in the Thanksgiving menu once you reached Reincarnation 10. A leaderboard showed who had fed the turkey the most.
+
+      All three milestones were reached. After 10M, every 1M more stuffing fed gave every server x2 [[guide:shinies|Shiny Luck]] for 2 hours.
+    table:
+      columns: [Stuffing fed, Reward]
+      rows:
+        - ["2M", "[[item:599]] and 50 Cosmite"]
+        - ["5M", "x2 Shiny Luck in every server for 2 days, and the Limited Reins unlocked"]
+        - ["10M", "[[item:600]] and a Random Shiny"]
+  - title: Stuffer Rewards
+    text: |
+      Your own rewards for the stuffing you fed, claimed in order from the Rewards tab of the Thanksgiving menu.
+    table:
+      columns: [You fed, Rewards]
+      rows:
+        - ["50", "[[item:608]], 3 Basic Boxes, 10 Cosmite"]
+        - ["200", "25 Reincarnites, 2 Cosmic Boxes"]
+        - ["500", "[[item:607]], 5 Cosmic Boxes, 25 Cosmite"]
+        - ["1,000", "75 Reincarnites, 3 Solar Boxes"]
+        - ["2,500", "[[item:609]], 5 Solar Boxes, 50 Cosmite"]
+        - ["5,000", "15 Cosmic Boxes, 5 Solar Boxes, 150 Cosmite"]
+  - title: Limited Reins
+    text: |
+      The second milestone unlocked three Limited Reins. Two of them rolled from Reincarnating, and the third came from evolving 10 Gravy Irradiators. Each had a cranberry shiny.
+    table:
+      columns: [Limited Rein, Shiny]
+      rows:
+        - ["[[item:601]]", "[[item:602]]"]
+        - ["[[item:603]]", "[[item:604]]"]
+        - ["[[item:605]]", "[[item:606]]"]
+  - title: Timeline
+    text: |
+      The key dates of the event.
+    table:
+      columns: [Date, What happened]
+      rows:
+        - ["Nov 21, 2026", "The Thanksgiving Update released at 2 PM CST, and the event began."]
+        - ["Nov 30, 2026", "The Black Friday sale ended at 8 PM CST, and the event ended with it. No stuffing was made after that."]
+        - ["Dec 4, 2026", "The Winter Update released. Milestone rewards could be claimed until then."]
+  - title: What's left now
+    text: |
+      Stuffing stopped when the Black Friday sale ended on Nov 30, 2026. You could claim milestone rewards until the Winter Update on Dec 4, 2026. The Thanksgiving menu, the altars and the Giant Turkey are gone now.
+
+      - The event's end didn't take any items away.
+      - The Limited Reins no longer roll.
+      - 10 Gravy Irradiators still evolve into a Gravy Eviscerator at [[guide:crafting|Crafting]].
+      - Gravy Train still grows with the stuffing you fed during the event.
+  - title: Event items
+    text: |
+      Every item that came from the Thanksgiving Event.
+    show: { event: thanksgiving-2026 }

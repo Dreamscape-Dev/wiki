@@ -1,0 +1,29 @@
+title: Processors
+category: Items
+order: 4
+intro: |
+  A processor sells every ore that drops into it, and multiplies its value first.
+sections:
+  - title: How processors work
+    text: |
+      End every line in a processor. When an ore drops into one, its value is multiplied by the processor's **Upgrade** and added to your money. The [[item:3]] gives x1, and the [[item:68]] gives x2.
+
+      Each ore is sold once, by whichever processor it reaches. Ore that falls onto your floor or off your base is lost and earns nothing.
+  - title: Processor Buff
+    text: |
+      The **Processor Buff** upgrade raises every processor's multiplier, up to x1.1. It's on the Item Upgrades page of the Upgrade tree. A processor's Index card shows its Upgrade with the buff already included.
+  - title: Heights
+    text: |
+      A processor only catches ore at its own height. The [[item:75]] sells ore off a raised conveyor, and the [[item:88]] off a soaring one. See [[guide:conveyors]].
+  - title: Teleporter senders
+    text: |
+      Teleporter senders count as processors. Ore that drops into one comes out of a receiver of the same color instead of being sold. A basic sender with no receiver of its color just sells the ore at x1.
+  - title: Shop processors
+    text: |
+      The shop sells processors from the [[item:3]] at $50 all the way up, and each one sells back for its full price. Search **furnace** or **processor** in your inventory to list every processor you have.
+    show:
+      tier: 2
+  - title: Other processors
+    text: |
+      Reincarnation items, crafted items, boxes and events have processors too, and many of them carry item tags. The Index card explains each one.
+related: [droppers, upgraders, conveyors, money]

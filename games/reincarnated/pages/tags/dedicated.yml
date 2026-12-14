@@ -1,0 +1,18 @@
+tag: Dedicated
+summary: |
+  Gets stronger the longer you've played Reincarnated, up to its full multiplier at 30 days of playtime.
+sections:
+  - title: How it works
+    text: |
+      [[item:581]] multiplies ores by a bonus that grows with your total playtime. It rises fastest at the start, reaches **x4** at 30 days of playtime, and stays there. A day here means 24 hours of play, not a calendar day.
+
+      This is on top of the item's own value.
+    table:
+      columns: [Playtime, Bonus]
+      rows:
+        - ["1 day", "x1.55"]
+        - ["3 days", "x1.95"]
+        - ["7 days", "x2.45"]
+        - ["15 days", "x3.12"]
+        - ["30 days or more", "x4"]
+related: [Fish Scaling, Flawless Scaling, Collection Reaction]

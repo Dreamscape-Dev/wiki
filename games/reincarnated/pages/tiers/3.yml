@@ -1,0 +1,8 @@
+tier: 3
+intro: |
+  Shop Upgraders are the upgraders you buy with Money. Ores that pass through one go up in value.
+howToGet: |
+  Buy them in the shop, inside your Inventory. Placing one spends the Money, and picking it back up sells it for a full refund.
+
+  Reincarnating takes away every shop item and resets your Money.
+related: [1, 2, 4]

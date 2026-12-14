@@ -1,0 +1,32 @@
+tag: Density Reaction
+summary: |
+  Pays more for denser ores, up to a cap.
+sections:
+  - title: How it works
+    text: |
+      The item multiplies the ore by an amount that grows with its density, up to **x3** at density 5. Every ore starts at density 1, which already gets about x1.25.
+
+      This is on top of the item's own value.
+    table:
+      columns: [Density, Multiplier]
+      rows:
+        - ["1", "x1.25"]
+        - ["2", "x1.55"]
+        - ["3", "x1.93"]
+        - ["4", "x2.41"]
+        - ["5 or more", "x3"]
+  - title: Raising density
+    text: |
+      [[tag:Density Change]] items multiply an ore's density. [[tag:Compression]] squeezes an ore smaller without making it lighter, which makes it denser.
+lists:
+  - title: Making ores denser
+    items:
+      - { item: 173, note: "x2 density" }
+      - { item: 174, note: "x2 density" }
+      - { item: 501, note: "x1.5 density" }
+      - { item: 183, note: "About x2.9 density" }
+      - { item: 651, note: "x2 density" }
+  - title: Making ores less dense
+    items:
+      - { item: 284, note: "x0.85 density" }
+related: [Density Change, Compression]

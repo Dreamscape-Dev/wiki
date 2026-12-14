@@ -1,0 +1,10 @@
+tier: 20
+intro: |
+  Shiny Reignited items are the shiny versions of Reignited items, with a x1.2 shiny bonus.
+howToGet: |
+  A reignited item you win can come out shiny, the same as any reincarnation roll.
+sections:
+  - title: Keeping them
+    text: |
+      They stay when you reincarnate and when you ascend.
+related: [19, 7]

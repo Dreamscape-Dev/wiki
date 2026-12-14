@@ -1,0 +1,11 @@
+tag: Shape
+summary: |
+  Items with Shape change what your ores look like: a pancake, a star, a toilet and more. It's only a look.
+sections:
+  - title: How it works
+    text: |
+      A dropper with Shape drops ores in that shape. An upgrader with Shape reshapes the ores it upgrades.
+
+      The shape doesn't change the ore's value. Only the item's own multiplier and its other effects do.
+column: { label: Shape, param: 1 }
+related: [Plasma, Sparkling, Starburst, Scale]

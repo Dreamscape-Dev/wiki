@@ -1,0 +1,12 @@
+tier: 6
+intro: |
+  Reincarnation items are the reward for starting a new life: every reincarnation pays one. Each one starts rolling at its own life.
+howToGet: |
+  Each life rolls one Reincarnation item. **Loot Table** on the Reincarnate card shows everything you can roll right now, with its odds. More join as your life count goes up, and up to your 10th life you only get items you don't have yet.
+
+  From your 11th life, three items roll and you **Keep** one; the other two are gone. You can't reincarnate again until you pick. Turn off **Reincarnation Choices** in Settings to get one at random instead. Skipped lives never offer a choice.
+
+  They stay when you reincarnate. When you ascend they are lost, after being salvaged for you.
+
+  [[guide:reincarnating|Read the Reincarnating guide]]
+related: [7, 106, 10]

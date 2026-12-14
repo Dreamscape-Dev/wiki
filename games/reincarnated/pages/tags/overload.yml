@@ -1,0 +1,34 @@
+tag: Overload
+summary: |
+  Overloaded ores gain value over a few seconds, then they're destroyed. Sell them before the time runs out.
+sections:
+  - title: How it works
+    text: |
+      An Overload item gives the ore a multiplier that builds up over a set time. When the time runs out, the ore is **destroyed**.
+
+      On [[item:342]], ores gain x7 over 10 seconds. The multiplier builds a little at a time, so an ore sold halfway through gets about x2.6.
+
+      Each Overload also gives the ore **Overloaded** effect tags, one for each second it lasts.
+  - title: More than one Overload
+    text: |
+      An ore can carry several Overloads at once. They all build up together, and each runs out on its own timer. The first one to run out destroys the ore.
+  - title: Using it
+    text: |
+      Put Overload items near the end of your setup, close to your processor, so ores are sold before the time runs out.
+column: { label: Lasts, param: 2, suffix: s }
+lists:
+  - title: Saving an Overloaded ore
+    text: These keep an Overloaded ore alive.
+    items:
+      - { item: 551, note: "Takes Overload, Poison, Fire and Weaken off early, then x3. The ore keeps what it gained so far" }
+      - { item: 236, note: "Blocks up to 3 destroys" }
+      - { item: 237, note: "Blocks up to 4 destroys" }
+      - { item: 443, note: "Blocks 1 destroy, but the ore loses 75% of its value" }
+      - { item: 592, note: "50% chance to shrug off each destroy, up to 3 times" }
+      - { item: 491, note: "If the ore is marked, it's sold for an extra x10 instead" }
+  - title: Items that react to Overload
+    items:
+      - { item: 346, note: "x2 while the ore is Overloaded" }
+      - { item: 497, note: "Its ores gain x1.3 each time they're Overloaded" }
+      - { item: 238, note: "Pays more the more effect tags the ore has, Overloaded tags included" }
+related: [Empower, Growth, Fire, Poison, Blood Consumption, Effect Immunity, Rougher Times, Marked for Death]

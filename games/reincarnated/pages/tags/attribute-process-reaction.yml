@@ -1,0 +1,21 @@
+tag: Attribute Process Reaction
+summary: |
+  Pays when the ore is sold, for each Destroy immunity charge it still has left.
+sections:
+  - title: How it works
+    text: |
+      [[item:236]] and [[item:237]] give ores a Destroy immunity: charges that each save the ore from being destroyed once. See [[tag:Effect Immunity]].
+
+      They also pay when the ore is sold, at any processor. Each charge the ore still has adds about +0.67 to that bonus. A used charge adds nothing, and an ore with no charges left gets no bonus.
+    table:
+      columns: [Charges left, Divine Protection, Astral Protection]
+      rows:
+        - ["4", "-", "x3.67"]
+        - ["3", "x3", "x3"]
+        - ["2", "x2.33", "x2.33"]
+        - ["1", "x1.67", "x1.67"]
+        - ["0", "x1", "x1"]
+  - title: Charges from other items
+    text: |
+      Destroy immunity charges from other items, like [[item:443]], count too. The bonus has no cap, so extra charges pay more than the table shows.
+related: [Effect Immunity, Effect Affinity]

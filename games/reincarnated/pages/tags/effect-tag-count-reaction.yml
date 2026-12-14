@@ -1,0 +1,35 @@
+tag: Effect Tag Count Reaction
+summary: |
+  Pays more the more effect tags an ore has collected, up to a cap.
+sections:
+  - title: How it works
+    text: |
+      Effects leave **effect tags** on the ore, and the tags stay after the effect ends. An item with Effect Tag Count Reaction adds up every effect tag on the ore and pays more for each one, up to its cap.
+
+      - [[item:238]] pays +4% per tag, up to x5 at 100 tags.
+      - [[item:239]] pays about +4.2% per tag, up to x6 at 120 tags.
+
+      Both are processors, so they pay when they sell the ore. This is on top of their own value.
+  - title: Where tags come from
+    text: |
+      Each effect gives its tags when it's applied, even if it's blocked or removed later. A Fire turned away by a Freeze still gives Fired tags, and a [[tag:Cleanse]] doesn't take tags away.
+
+      [[tag:Axis of Time]] is the exception: its Fast Forward takes away Overloaded tags when it ends an Overload.
+    table:
+      columns: [Effect, Tags]
+      rows:
+        - ["[[tag:Empower]]", "1 per second it lasts"]
+        - ["[[tag:Weaken]]", "1 per second it lasts"]
+        - ["[[tag:Poison]]", "1 per second it lasts"]
+        - ["[[tag:Overload]]", "1 per second it lasts"]
+        - ["[[tag:Fire]]", "1 per 2 seconds it burns, rounded down"]
+        - ["[[tag:Freeze]]", "1 per second it lasts, up to 10"]
+column: { label: Full at, param: 2, suffix: " tags" }
+lists:
+  - title: Big sources of tags
+    items:
+      - { item: 184, note: "Its ores drop with 30 Empowered tags" }
+      - { item: 242, note: "Its ores drop with 30 Empowered tags" }
+      - { item: 293, note: "30 Empowered tags" }
+      - { item: 422, note: "10 Frozen tags" }
+related: [Fire, Empower, Freeze, Poison, Overload, Weaken]

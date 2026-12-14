@@ -1,0 +1,10 @@
+tag: Random Multiplier
+summary: |
+  An item with Random Multiplier gives each ore a random multiplier between two numbers. Every ore rolls its own.
+sections:
+  - title: How it works
+    text: |
+      Each time the item upgrades an ore, it picks a number between its lowest and highest, and multiplies the ore by it. Every number in between is as likely as any other, so on average you get the middle.
+
+      On [[item:426]] it's **x1** to **x2**, on top of the item's own multiplier. Some items can roll below x1: [[item:427]] rolls **x0.75** to **x3**, so an unlucky ore loses value.
+related: [Random Application, Placement Roll]

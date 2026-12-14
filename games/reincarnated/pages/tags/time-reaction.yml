@@ -1,0 +1,20 @@
+tag: Time Reaction
+summary: |
+  Time Reaction items get stronger as the in-game night goes on. They're at their best at midnight and give nothing extra at noon.
+sections:
+  - title: How it works
+    text: |
+      The game has its own clock, and a full day lasts **30 minutes**. Midnight comes on the hour and at half past, and noon at a quarter past and a quarter to.
+
+      The item's bonus is x1 at noon and grows to its full size at midnight. At 6:00 AM and 6:00 PM it's halfway there, on a multiplying scale.
+    table:
+      columns: [Item, At midnight, At 6:00, At noon]
+      rows:
+        - ["[[item:46]]", "x2", "x1.41", "x1"]
+        - ["[[item:91]]", "x1.5", "x1.22", "x1"]
+        - ["[[item:391]]", "x5", "x2.24", "x1"]
+        - ["[[item:545]]", "x3", "x1.73", "x1"]
+    callout:
+      title: Index cards
+      text: |
+        The Index cards of [[item:91]] and [[item:391]] name a different best time. In the game, they peak at midnight like the others.

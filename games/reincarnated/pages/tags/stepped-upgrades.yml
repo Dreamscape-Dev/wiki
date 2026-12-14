@@ -1,0 +1,23 @@
+tag: Stepped Upgrades
+summary: |
+  An item with Stepped Upgrades boosts the ore's next few upgrades, each one a step more than the last.
+sections:
+  - title: How it works
+    text: |
+      After an ore passes the item, its next upgrades from other items are boosted. The first gets the starting boost, and each one after gets one step more, until the count runs out.
+    table:
+      columns: [Item, Boosts, In all]
+      rows:
+        - ["[[item:470]]", "x1.2, x1.4, x1.6, x1.8, x2", "x9.68"]
+        - ["[[item:482]]", "x1.2, x1.4, x1.6, x1.8, x2", "x9.68"]
+        - ["[[item:468]]", "x1.5, x1.4, x1.3, x1.2, x1.1", "x3.60"]
+        - ["[[item:664]]", "x1.1, x1.15, x1.2, x1.25, x1.3", "x2.47"]
+        - ["[[item:500]]", "x1.05, then +0.05 each, up to x2 on the 20th", "x3,198"]
+  - title: Good to know
+    text: |
+      - Selling the ore isn't an upgrade, so a processor doesn't get a boost.
+      - Passing the item again starts its steps over.
+      - [[item:500]] only counts upgrades that multiply. An x1 upgrade doesn't use up a step.
+      - An upgrade only counts if it gets past the other item's **Use Limit**.
+column: { label: Upgrades, param: 3 }
+related: [Smartypants, Pass Scaling]

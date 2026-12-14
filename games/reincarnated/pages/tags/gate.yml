@@ -1,0 +1,18 @@
+tag: Gate
+summary: |
+  A gate across the belt that you open and close with a button. While it's closed, ores stop against it and wait.
+sections:
+  - title: How it works
+    text: |
+      The [[item:15]] has a button beside its gate. Use the button's prompt to flip the gate.
+
+      - **Open** (green): ores ride straight through.
+      - **Closed** (red): the gate is a wall across the belt. Ores stop against it and rest there.
+
+      A new gate starts open. When you open it again, the ores resting behind it carry on.
+  - title: Using it
+    text: |
+      A gate pauses part of your line without withdrawing anything. Close it to keep ores away from the items past it, and open it when you're ready.
+
+      Ores resting behind a closed gate still count toward your ore limit.
+related: [Ore Stopper, Lap Counter, Ore Filter]

@@ -1,0 +1,26 @@
+tag: Effect Affinity
+summary: |
+  An ore with an affinity is worth more, or less, each time a certain effect tries to land on it. It pays even when the effect is blocked.
+sections:
+  - title: How it works
+    text: |
+      An ore that passes an item with Effect Affinity gains an affinity for one effect: Fire, Poison, Freeze or Destroy. From then on, each time that effect tries to land on the ore, the ore's value is multiplied.
+
+      - Some affinities pay every time.
+      - Others pay a set number of times, then they're used up.
+
+      An affinity never stops the effect. A Fire still burns unless something else blocks it.
+  - title: Blocked effects still pay
+    text: |
+      The affinity pays when the effect tries to land, whether it lands or not. A frozen ore that passes a Fire item still pays its Fire affinity, and the Freeze still keeps it from burning.
+
+      [[tag:Hungry Pyre]] works this way too: it blocks the next Fires and pays for each one.
+  - title: More than one affinity
+    text: |
+      Affinities for the same effect from different items all count:
+
+      - Every affinity with no limit pays every time.
+      - Of the ones with a limit, only the strongest pays, then uses up one of its times.
+
+      For example, an ore with both [[item:657]] (x2, once) and [[item:501]] (x0.75, once) pays x2 for its first Fire and x0.75 for its second.
+related: [Effect Immunity, Hungry Pyre, Multiple Effect Affinities, Fire, Freeze]

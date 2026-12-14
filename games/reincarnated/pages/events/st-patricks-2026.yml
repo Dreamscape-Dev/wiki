@@ -1,0 +1,47 @@
+title: St. Patrick's Event
+dates: { start: 2026-03-13, end: 2026-03-27 }
+summary: |
+  A live event opened St. Patrick's on Mar 13, 2026. For two weeks you earned Lucky Clovers and spent them in the clover market on new items. The spring map replaced the winter map the same day.
+currencies:
+  - name: Lucky Clovers
+    text: |
+      Earned by reincarnating, ascending and collecting crates, and from the Daily Gift, where the Better Gifts gamepass doubled them. You could also trade other currencies and boxes for clovers. You spent them in the clover market.
+sections:
+  - title: The live event
+    text: |
+      At 21:00 UTC on Mar 13, 2026, a short cinematic opened the event. Everyone in game with a base selected got [[item:333]]. See [[guide:live-events]].
+  - title: The clover market
+    text: |
+      The cauldron button on the right of the screen opened the market, which sold these items for Lucky Clovers. Buying the Lep-Porter gave you both its Sender and its Receiver.
+
+      [[item:327]] boosts the market's other items and [[item:333]]: each gives +25% value to ores the castle has upgraded.
+    table:
+      columns: [Item, Lucky Clovers]
+      rows:
+        - ["[[item:322]]", "2,250"]
+        - ["[[item:318]]", "5,000"]
+        - ["[[item:319]]", "6,750"]
+        - ["[[item:323]]", "8,500"]
+        - ["[[item:320]] and [[item:321]]", "12,500"]
+        - ["[[item:326]]", "20,000"]
+        - ["[[item:328]]", "25,000"]
+        - ["[[item:327]]", "30,000"]
+  - title: Timeline
+    text: |
+      The key dates of the event.
+    table:
+      columns: [Date, What happened]
+      rows:
+        - ["Mar 13, 2026", "The live event opened the St. Patrick's Event. The spring map replaced the winter map, and [[item:334]] became the Sacred in the boxes."]
+        - ["Mar 26, 2026", "Clover rates doubled for the rest of the event."]
+        - ["Mar 27, 2026", "The event ended, and you could no longer earn clovers. The market added trades to turn leftover clovers into Cosmite, boxes and Reincarnites."]
+        - ["Apr 3, 2026", "The market closed, and the [[event:easter-2026|Easter Event]] began."]
+  - title: What's left now
+    text: |
+      The clover market closed on Apr 3, 2026, so Lucky Clovers have nothing left to buy.
+      - A [[event:winter-2026/gift-storm|Wishing Star]] can grant any of these items.
+      - [[item:328]] is a Sacred, so a [[box:Sacred]] can also give it if you haven't collected it yet.
+  - title: St. Patrick's items
+    text: |
+      Every St. Patrick's item. [[item:324]] and [[item:325]] came with the same update.
+    show: { items: [318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 333] }

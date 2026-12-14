@@ -1,0 +1,14 @@
+tag: Tag Count Reaction
+summary: |
+  An item with Tag Count Reaction pays more the more upgrades an ore has had. It reaches its full multiplier at a set number of upgrades.
+sections:
+  - title: How it works
+    text: |
+      The item counts every upgrade the ore has had so far, from any item. An upgrader doesn't count its own. The multiplier grows evenly with the count, from x1 up to its full size at the cap.
+
+      On [[item:308]] it's up to **x6** at **60** upgrades. An ore with 30 upgrades gets x3.5.
+  - title: The Watches
+    text: |
+      [[item:234]] and [[item:235]] also have [[tag:Tag Death Chance]]. The same upgrades that raise their reward raise the chance they destroy the ore.
+column: { label: Full at, param: 2, suffix: " upgrades" }
+related: [Tag Death Chance, Tag Reaction, Effect Tag Count Reaction]

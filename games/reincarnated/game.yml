@@ -1,0 +1,48 @@
+# Reincarnated's wiki settings. docs/PAGES.md explains the page files under pages/.
+name: Reincarnated
+order: 1
+placeId: 126642046443487
+community: https://discord.gg/reincarnate
+
+# The home page's hero.
+tagline: Every item, every life.
+lede: Stats, item tags and guides for Reincarnated. Players write the pages, and the numbers come straight from the game, so they are never out of date.
+description: The Reincarnated wiki. Every item's stats and effects from the game, with guides written by players.
+searchExamples: [Monoblast, Fire, Reincarnating, Shinies]
+
+# The home page's Browse cards. "to" is a list (items?type=Dropper, tags, boxes)
+# or a page (guide:reincarnating). "icon" is an item id, or box:<id>.
+browseIntro: Droppers make ore, upgraders raise its value and processors sell it. Start anywhere.
+browse:
+  - title: Droppers
+    text: Every ore starts in one. Compare the value and delay of each.
+    to: items?type=Dropper
+    icon: 121
+  - title: Upgraders
+    text: Raise an ore's value as it passes through, up to each one's Use Limit.
+    to: items?type=Upgrader
+    icon: 259
+  - title: Processors
+    text: Sell every ore that drops in, and multiply its value first.
+    to: items?type=Processor
+    icon: 104
+  - title: Item tags
+    text: Fire, Overload and more. What each tag does and which items have it.
+    to: tags
+    icon: 173
+  - title: Reincarnating
+    text: Start a new life with a fresh base and a new item.
+    to: guide:reincarnating
+    icon: 40
+  - title: Shinies
+    text: Rarer versions of items, with their own name and look. Stronger, too.
+    to: guide:shinies
+    icon: 260
+  - title: Boxes
+    text: What each box holds right now, with the chance of every item.
+    to: boxes
+    icon: box:Solar
+  - title: Crafting
+    text: Turn items you have into stronger ones at Carl's Garage.
+    to: guide:crafting
+    icon: 215

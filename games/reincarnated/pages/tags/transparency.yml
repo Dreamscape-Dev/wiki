@@ -1,0 +1,15 @@
+tag: Transparency
+summary: |
+  Items with Transparency make ores see-through. It changes how the ore looks, and some items react to it.
+sections:
+  - title: How it works
+    text: |
+      An ore that passes the item is set to its transparency. [[item:206]] makes ores half see-through, and [[item:456]] makes them invisible.
+
+      It sets the transparency rather than adding to it: an ore that passes both ends up as see-through as the last one made it.
+column: { label: Transparency, param: 1 }
+lists:
+  - title: Items that react to it
+    items:
+      - { item: 593, note: "The more see-through the ore, the bigger its Empower: up to x10 for an invisible ore" }
+related: [Skeletal Imbuement, Scale, Shape]

@@ -1,0 +1,25 @@
+tag: Effect Reaction
+summary: |
+  Pays more for ores that have a certain effect on them right now, like Fire or Weaken.
+sections:
+  - title: How it works
+    text: |
+      When an ore passes an item with Effect Reaction, the item checks whether the ore has its effect right now. If it does, the ore's value is multiplied. If not, nothing extra happens.
+
+      Only an effect that's still running counts. Effect tags don't, and neither does a Fire that was put out.
+  - title: Its own effect doesn't count
+    text: |
+      [[item:585]] and [[item:586]] set ores on Fire and also react to Fire. They check for Fire before they add their own, so the ore has to be burning already when it arrives.
+  - title: Placing it
+    text: |
+      Put the reaction after the item that starts the effect, and before anything that removes it, like a [[tag:Cleanse]] or [[item:551]].
+
+      Most Fire reactions are processors. They pay when they sell the ore, so the ore has to reach them before its fire runs out.
+lists:
+  - title: Setting off a Weaken reaction
+    text: "[[item:518]] pays x5 for ore that's still Weakened. These items Weaken ores."
+    items:
+      - { item: 436, note: "Weakens ores to x0.5 over 10s" }
+      - { item: 659, note: "Weakens ores to x0.9 over 10s" }
+      - { item: 150, note: "10% chance to Weaken ores to x0.25 over 10s" }
+related: [Multiple Effect Reactions, Effect Affinity, Fire, Weaken, Cleanse]

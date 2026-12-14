@@ -1,0 +1,57 @@
+title: "Santa's Minigames"
+intro: |
+  Three minigames wait at the arcade machine next to Santa in [[event:winter-2026/workshop|Santa's Workshop]]. They're free, and you can play them as often as you like. Win one flawlessly for its prize, then keep winning it flawlessly to make the prize stronger.
+sections:
+  - title: "Playing"
+    text: |
+      Walk up to the arcade machine beside Santa and use its **Play** prompt. Then pick a game from its three cards.
+      - Each card shows your best score: the share of the game's goal you reached in your best run.
+      - Each card's corner shows the game's prize, with a tick once you've won it. Hover over the prize, or tap it, to see what a flawless run takes.
+      - Playing costs nothing.
+  - title: "Snowball Fight"
+    text: |
+      Snowmen pop up from three snow forts across a field and throw snowballs at you. Click or tap to throw back.
+      - Hit a snowman to knock it out. One you hit before it throws never throws.
+      - Hit its snowball out of the air before it reaches you. Each one bursts into 2 small ones, and you have to hit those too.
+      - A snowball that reaches you ends the run.
+      - Knock out 15 snowmen within 90 seconds to win. The snowmen come faster as the run goes on.
+
+      **Flawless:** hit 15 snowmen in a row without letting one get away. A snowman gets away when it sinks back into its fort without being hit.
+  - title: "Cookie Shuffle"
+    text: |
+      A cookie drops into one of three gifts, the gifts are shuffled, and you pick the one with the cookie.
+      - There are 5 rounds. Each one has more moves, and faster ones.
+      - From round 3, some moves are feints: two gifts start to swap, then go back. From round 4, all three gifts can turn at once.
+      - The three gifts in a round look the same, so follow the moves.
+      - A wrong pick, or no pick within 12 seconds, ends the run.
+
+      **Flawless:** find the cookie in all 5 rounds. That's also the only way to win.
+  - title: "Toy Sorting"
+    text: |
+      Toys drop onto the floor between two mats. Drag each one onto its own mat: Louies to one, Robots to the other.
+      - Sort 20 Louies and 20 Robots within 45 seconds to win.
+      - A toy dragged over the wrong mat is pushed back, with no penalty.
+      - Decoys drop too, and they blink red. Grabbing one stuns you for a moment and costs one of your 3 lives. Losing all 3 ends the run.
+
+      **Flawless:** sort 20 of each without grabbing a red one.
+  - title: "The prizes"
+    text: |
+      Your first flawless win of a game gives you its prize. Each prize is won once, and only while the event runs.
+    table:
+      columns: ["Game", "Prize", "What it does"]
+      rows:
+        - ["Snowball Fight", "[[item:665]]", "Two beams. The bottom one is x3 and [[tag:Freeze|freezes]] the ore for 5 seconds, shielding it from Fire once. The top one is x5. An ore that passes through both gets an extra x2 on the second beam: x30 in all."]
+        - ["Cookie Shuffle", "[[item:666]]", "x1.3."]
+        - ["Toy Sorting", "[[item:664]]", "No multiplier of its own. [[tag:Stepped Upgrades]]: the ore's next 5 upgrades are boosted x1.1, x1.15, x1.2, x1.25 and x1.3."]
+    show: { items: [665, 666, 664] }
+  - title: "Flawless runs"
+    text: |
+      Once you've won a game's prize, every flawless run of that game makes the prize 10% stronger, up to x1.5 after 5 runs. This is the prize's [[tag:Flawless Scaling]].
+      - Each game counts its own runs. Runs from before you won its prize don't count.
+      - The results card shows **Flawless Runs +1** after each one that counts.
+      - The prize's Index page shows your bonus and how many runs you've counted.
+      - On The Snow Fort, the bonus applies to both beams.
+      - [[item:669]], one of the Ice Fishing items, also counts your flawless Cookie Shuffle runs, once you've won Smallest Portable Ever. See [[event:winter-2026/ice-fishing]].
+
+      All three prizes are in the Collection Challenge. See [[event:winter-2026/collection-challenge]].
+related: [workshop, collection-challenge, ice-fishing]

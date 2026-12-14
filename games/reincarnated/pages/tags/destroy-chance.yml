@@ -1,0 +1,24 @@
+tag: Destroy Chance
+summary: |
+  A strong upgrade with a risk: each ore has a chance to be destroyed on the spot.
+sections:
+  - title: How it works
+    text: |
+      Each time an ore passes, the item rolls for it. On a hit, the ore is destroyed. Otherwise it just gets the upgrade.
+    table:
+      columns: [Item, Upgrade, Chance to destroy]
+      rows:
+        - ["[[item:426]]", "x3", "15%"]
+        - ["[[item:470]]", "x10", "10%"]
+        - ["[[item:482]]", "x5", "10%. It also sets the ore on Fire for 5s."]
+        - ["[[item:552]]", "x2", "10%"]
+  - title: Saving the ore
+    text: |
+      A Destroy immunity turns the destroy away and uses up one of its charges. See [[tag:Effect Immunity]].
+lists:
+  - title: Saving the ore
+    items:
+      - { item: 236, note: "Turns away 3 destroys" }
+      - { item: 237, note: "Turns away 4 destroys" }
+      - { item: 443, note: "Turns away 1 destroy, but the ore loses 75% of its value" }
+related: [Chance, Effect Immunity, Delay]

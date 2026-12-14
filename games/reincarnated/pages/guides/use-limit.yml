@@ -1,0 +1,47 @@
+title: Use Limit
+category: Items
+order: 3
+intro: |
+  An upgrader can only upgrade the same ore so many times. That's its **Use Limit**, shown on its Index card.
+sections:
+  - title: How it works
+    text: |
+      Once an ore has been upgraded as many times as an upgrader's Use Limit, it passes through that upgrader untouched.
+
+      The count is kept on the ore, not on the upgrader, so copies of the same upgrader share it:
+
+      - The [[item:11]] has a Use Limit of 1. A second Ore Wash does nothing to an ore the first one washed.
+      - The [[item:2]] has a Use Limit of 4. Four in a row add $8 to an ore, and a fifth does nothing.
+  - title: Tag Name
+    text: |
+      Upgraders with the same **Tag Name** share a count too, even when they're different items. The Index card shows each upgrader's Tag Name.
+
+      The [[item:520]] shares the [[item:42]]'s Tag Name, so they can't both upgrade the same ore.
+  - title: Making the most of it
+    text: |
+      A Use Limit above 1 only pays off if the ore meets that upgrader again. There are two ways to do that:
+
+      - Place more copies along your line. They share the count, so stop at the Use Limit.
+      - Send the ore around a loop, so it passes the same upgrader lap after lap. See [[guide:conveyors]].
+
+      Big limits add up. The [[item:27]] gives x1.07 up to 16 times, about x2.95 in all.
+  - title: Capgraders
+    text: |
+      A capgrader's Use Limit is an amount of money, not a count. It upgrades an ore every time it passes, until the ore is worth that much. The [[item:21]] gives x1.09 until an ore is worth $1,000.
+
+      Some capgraders also have a **Minimum Value**, and only work on ores worth at least that much. Unlock **Cashgrader Upgrades** in the Upgrade tree for three more upgrades:
+
+      - **Capgrader Limit** raises the cap by $8,000 a level, up to $80,000.
+      - **Capgrader Requirement** lowers the Minimum Value by $1,000 a level, up to $5,000.
+      - **Cashgrader Speed** makes their conveyors 2 studs/s faster a level.
+  - title: Upgrade Limit on teleporters
+    text: |
+      Teleporters that upgrade ore, like the [[item:107]] and the [[item:321]], say **Upgrade Limit** on their Index card instead. They still move the ore every time it drops in. Only the upgrade is limited.
+  - title: Keeping track
+    text: |
+      - Search **uses:1** in your inventory for upgraders that work on an ore once, or **uses:>=8** for those that work 8 times or more.
+      - Turn on **Indicate Placed Items** in **Settings** > **Gameplay**. What you've placed is grayed out in your inventory, and an item turns green once placing more won't upgrade ore any further.
+      - In a loop, set a Lap Counter's **Passes** to your upgraders' Use Limit, so ore leaves once it's used them up.
+    show:
+      items: [385, 386]
+related: [upgraders, conveyors, placing-items]

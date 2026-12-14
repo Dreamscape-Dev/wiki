@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "box.schema.json",
+  "title": "Box page: pages/boxes/<slug>.yml",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["box"],
+  "properties": {
+    "box": { "$ref": "parts.schema.json#/$defs/boxId" },
+    "intro": { "$ref": "parts.schema.json#/$defs/marks" },
+    "howToGet": { "$ref": "parts.schema.json#/$defs/marks" },
+    "sections": { "$ref": "parts.schema.json#/$defs/sections" }
+  }
+}

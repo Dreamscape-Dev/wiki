@@ -1,0 +1,54 @@
+title: Ascension
+category: Progression
+order: 3
+intro: |
+  Ascending is a bigger reset than reincarnating. It sets your lives back to 0 and pays an <tier>12</tier> item.
+sections:
+  - title: When you can ascend
+    text: |
+      The **Ascend** card in Progression shows how many lives you need: 500 for your first ascension, then 500 more each time, up to 10,000.
+    table:
+      columns: [Ascension, Lives needed]
+      rows:
+        - ["1st", "500"]
+        - ["2nd", "1,000"]
+        - ["3rd", "1,500"]
+        - ["10th", "5,000"]
+        - ["20th and later", "10,000"]
+  - title: What resets
+    text: |
+      Ascending resets your lives to 0, your money and your base. Your Reincarnites, Cosmite, boxes, blueprints and Upgrades all stay. A reroll still waiting when you ascend keeps one of its results.
+
+      What happens to an item depends on its tier.
+    table:
+      columns: [Items, When you ascend]
+      rows:
+        - ["<tier>12</tier> <tier>13</tier> <tier>18</tier> <tier>19</tier> <tier>20</tier> <tier>99</tier>", "Kept"]
+        - ["Shop items, <tier>6</tier> <tier>8</tier> <tier>10</tier>", "Lost. Reincarnation items are salvaged into Reincarnites for you first, up to your cap."]
+        - ["<tier>5</tier> <tier>14</tier> <tier>15</tier> <tier>16</tier> <tier>23</tier> and event items", "Escrow, back at Life 10"]
+        - ["<tier>7</tier> <tier>9</tier> <tier>11</tier>", "Escrow, back when you get the original again"]
+    callout:
+      title: Check before you ascend
+      text: |
+        Some items don't follow their tier. An item's **Asc. Safe** row on its Index card says exactly what happens to it.
+  - title: Your Ascension item
+    text: |
+      You get an <tier>12</tier> item, with a 1 in 20 chance of a <tier>13</tier> instead. **Shiny Asc. Chance** in Upgrades raises that to 1 in 16. Your first three ascensions only give items you don't have yet, and some Ascension items need more ascensions before they can roll.
+    show: { tier: 12 }
+  - title: Escrow
+    text: |
+      Escrowed items are locked away when you ascend, not lost.
+
+      - Cosmite, event and box items, like <tier>23</tier> and <tier>15</tier>, come back at Life 10.
+      - <tier>7</tier>, <tier>9</tier> and <tier>11</tier> items come back when you get their original again.
+
+      The **Escrow** card in Progression lists them. Hover over one to see when it returns. You get a chat message when they do.
+  - title: What ascending opens up
+    text: |
+      - **Unlock Reignition** needs 1 ascension. See [[guide:reignition]].
+      - **Fate's Favour II** needs 1 ascension.
+      - Your third blueprint slot needs 3 ascensions.
+      - **Reincarnation Skips** levels 4 and 5 need 3 and 5 ascensions.
+
+      Each ascension also spaces your Solar Boxes 3 lives further apart, up to every 15 lives. See [[guide:reincarnating]].
+related: [reincarnating, reignition, shinies, challenges]

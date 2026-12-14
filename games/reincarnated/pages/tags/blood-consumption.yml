@@ -1,0 +1,16 @@
+tag: Blood Consumption
+summary: |
+  Eats every harmful effect on the ore, and pays for the meal.
+sections:
+  - title: How it works
+    text: |
+      When an ore passes [[item:551]], every [[tag:Poison]], [[tag:Fire]], [[tag:Weaken]] and [[tag:Overload]] on it is removed at once. If it removed anything, the ore gets **x3**. That's once, however many effects it ate.
+
+      This is on top of the item's own value.
+  - title: What that means for the ore
+    text: |
+      - A Fire, Poison or Overload it eats can't destroy the ore anymore.
+      - Poison and Weaken stop taking value. Value they already took stays lost.
+      - An Overload stops paying. What it already paid stays.
+      - The ore keeps its effect tags.
+related: [Cleanse, Fire, Poison, Weaken, Overload]

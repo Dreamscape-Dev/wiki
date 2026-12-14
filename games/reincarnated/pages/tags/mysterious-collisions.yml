@@ -1,0 +1,15 @@
+tag: Mysterious Collisions
+summary: |
+  Ores through the tree are haunted. They leave invisible walls behind them, and other ores that run into a wall gain value.
+sections:
+  - title: How it works
+    text: |
+      An ore through [[item:595]] is haunted for **15s**. Every 3 seconds while it's haunted, it leaves an invisible wall behind it. Each wall stands for 2 seconds, even after the ore that left it is sold.
+
+      Any other ore that runs into a wall gains x2. An ore can gain this up to 3 times in its life.
+
+      The walls don't block anything. Ores pass right through them.
+  - title: Getting it
+    text: |
+      The tree comes from the [[item:561]], one of the Halloween gifts.
+related: [Gift]

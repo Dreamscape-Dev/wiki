@@ -1,0 +1,13 @@
+tag: Static Specials
+summary: |
+  An item with Static Specials gives its effects to every ore on your main base, without the ores having to pass it.
+sections:
+  - title: How it works
+    text: |
+      When you place the item, every ore already on your main base gets its effects. From then on, every ore that drops on your main base gets them as it drops.
+
+      Only your main base counts. Ores in Santa's Workshop don't get them.
+  - title: Which items have it
+    text: |
+      [[item:597]] gives its [[tag:Soul Toll]] this way. Its Index card calls it **Base-Wide**.
+related: [Soul Toll]

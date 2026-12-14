@@ -1,0 +1,27 @@
+tag: Density Change
+summary: |
+  Makes ores denser or less dense. Some items pay more for denser ores.
+sections:
+  - title: How it works
+    text: |
+      Every ore starts with a density of 1. An item with Density Change multiplies it, and the change stays until the ore is sold. Changes stack: two x2 changes make an ore 4 times as dense.
+    table:
+      columns: [Item, Density]
+      rows:
+        - ["[[item:173]]", "x2"]
+        - ["[[item:174]]", "x2"]
+        - ["[[item:501]]", "x1.5"]
+        - ["[[item:284]]", "x0.85"]
+  - title: Why density matters
+    text: |
+      [[tag:Density Reaction]] items pay more for denser ores, up to x3 at density 5.
+lists:
+  - title: Items that pay for density
+    items:
+      - { item: 181, note: "Up to x3 at density 5" }
+      - { item: 221, note: "Up to x3 at density 5" }
+  - title: Other ways to raise density
+    items:
+      - { item: 183, note: "Shrinks the ore: about x2.9 density" }
+      - { item: 651, note: "Halves the ore's volume: x2 density" }
+related: [Density Reaction, Compression]

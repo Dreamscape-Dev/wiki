@@ -1,0 +1,126 @@
+title: "Santa's Workshop"
+intro: |
+  Santa's Workshop is the [[event:winter-2026]]'s own world. You get a second plot there and build a gift factory out of workshop-only items. Fill Santa's sack with gifts, have it appraised, and earn Niceness and Cheer.
+sections:
+  - title: "Getting there and back"
+    text: |
+      Every base on the main map has a **North Portal** near it. Walk into its opening and a snow whiteout carries you to Santa's Workshop. You arrive next to your own workshop plot.
+
+      You can also press the **Winter Event** button on your main base. The menu's **Workshop** tab shows how full Santa's sack is and has a **Go to the Workshop** button.
+
+      To go back:
+      - Press **Leave** to return to the main world.
+      - Walk into the return portal by any workshop plot. It takes you back to the North Portal you came in through.
+      - If you die in the workshop, you respawn on your main base. Reset Character is turned off there.
+  - title: "One world, two plots"
+    text: |
+      The workshop is a world of its own, with a plot for every player. Your workshop plot is separate from your main base, but both share one inventory.
+      - Workshop items can only be placed in the workshop, and your other items only on your main base.
+      - Reincarnating, ascending or starting a challenge never touches your workshop plot or its items.
+      - Your workshop keeps making gifts while you're on your main base, and your main base keeps running while you're in the workshop.
+      - The workshop has its own limit of 100 gifts at once. Your Ore Limit setting doesn't change it.
+      - No crates fall for you while you're in the workshop.
+
+      Two portals in the workshop lead to places that still count as the workshop:
+      - The **Fishing Portal** leads to the frozen fishing hole. See [[event:winter-2026/ice-fishing]].
+      - The **Obby Portal** leads to the Speedrun Challenge course. See [[event:winter-2026/testament-obby]].
+
+      Markers float over every claimed plot and over Santa. Click one to go there.
+  - title: "Santa and your first visit"
+    text: |
+      Santa's Spirit stands inside the workshop building. Your first trip lands you right beside him, and he walks you through the workshop:
+      - He gives you the starter kit: a [[item:637]], a [[item:638]], 30 [[item:636|Workshop Conveyors]] and 3 random -ifiers.
+      - Your plot is set up for you, one piece at a time, as he explains each one: dropper, conveyor, the three -ifiers, conveyor, processor.
+      - He shows you the sack card. Your first sack fills fast, in under a minute.
+      - You make your first appraisal and pick your first new -ifier. From there, the workshop is yours.
+
+      Every piece of the starter line can be picked up and moved like any other item. Talk to Santa again any time.
+  - title: "Building your gift line"
+    text: |
+      The Toy Dropper drops toys onto your conveyors. Each -ifier a toy passes through raises its **upgrade tag** by 1, and the Gift Processor wraps it into a gift for Santa's sack. Workshop sales pay no Money.
+      - There are 20 -ifiers. Five of them add 2 to the tag instead of 1, and their tiles carry a **+2** badge: the Jackbox-ifier, Nice List-ifier, Fireplace-ifier, Bag O' Toys-ifier and Sleigh-ifier.
+      - Each -ifier counts once per gift, so your best tag comes from owning more different -ifiers.
+      - Each gift shows its tag above it. It turns gold once the tag is high enough to count for your milestone.
+      - Each milestone limits how many -ifiers you can place. Conveyors, droppers and the processor don't count.
+
+      You get new -ifiers from picks, one after every appraisal. Here are all twenty:
+    show: { items: [616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635] }
+  - title: "Appraisals"
+    text: |
+      The sack card at the top of your screen shows how full Santa's sack is, how many of its gifts carry the tag, your Niceness and your Cheer.
+      - Once the sack is full, gifts stop counting until you press **Appraise**.
+      - Santa counts the gifts that carry at least your milestone's upgrade tag. Each whole third of the milestone's target adds Niceness. Reaching the whole target is a **Perfect**.
+      - Every appraisal pays Cheer, more the closer you came to a Perfect. A full sack with no tagged gifts still pays 40% of a Perfect's Cheer.
+      - Your first appraisal can't be a Perfect.
+
+      After each appraisal, you pick 1 of 3 -ifiers you don't own yet. The offer stays the same if you leave and come back. You're offered the fifteen +1 -ifiers first. The five +2 ones only come up once you own all fifteen.
+
+      Spend your Cheer in the Gift Shop. See [[event:winter-2026/cheer]].
+  - title: "Milestones"
+    text: |
+      Niceness only goes up, to 100, through five milestones. Each one sets your sack size, the upgrade tag that counts, how many -ifiers you may place, and how fast your droppers drop.
+      - Reaching Milestone 3 gives you a [[item:662]], and Milestone 5 a [[item:663]].
+      - Every dropper drops at your milestone's speed, so each one on your line fills the sack faster.
+      - At 100 Niceness you're in free play. The sack stays at Milestone 5's size, and appraisals keep paying Cheer.
+    table:
+      columns: ["Milestone", "From", "Sack", "Upgrade tag", "Tagged gifts for a Perfect", "-ifiers allowed", "Each dropper"]
+      rows:
+        - ["1", "0 Niceness", "200 gifts", "+3", "150", "6", "1 toy every 2 seconds"]
+        - ["2", "10 Niceness", "600 gifts", "+5", "450", "9", "1 toy a second"]
+        - ["3", "25 Niceness", "1,500 gifts", "+7", "1,100", "12", "2 toys a second"]
+        - ["4", "45 Niceness", "4,000 gifts", "+12", "3,000", "16", "3 toys a second"]
+        - ["5", "80 Niceness", "5,000 gifts", "+18", "3,750", "20", "4 toys a second"]
+  - title: "What an appraisal pays"
+    text: |
+      The low end is a full sack with no tagged gifts. The high end is a Perfect.
+    table:
+      columns: ["Milestone", "Niceness", "Cheer"]
+      rows:
+        - ["1", "4 to 7", "4 to 10"]
+        - ["2", "4 to 7", "6 to 15"]
+        - ["3", "4 to 10", "8 to 20"]
+        - ["4", "4 to 10", "10 to 25"]
+        - ["5", "0 to 6", "16 to 40"]
+        - ["Free play", "None", "16 to 40"]
+  - title: "The workshop's buttons"
+    text: |
+      The workshop has its own buttons on the right of your screen:
+      - **Event** opens the Winter Event menu. A red badge on it counts what you can claim.
+      - **Build** opens your workshop items.
+      - **Notebook** opens the Head Elf's notebook. See [[event:winter-2026/search-and-find]].
+      - **Wishes** spends Wishing Star wishes. See [[event:winter-2026/gift-storm]].
+      - **My Plot** takes you back to your plot.
+      - **Leave** takes you back to the main world.
+
+      On a controller, LB opens the menu and RB appraises. The D-pad reaches My Plot (down), Leave (left) and Wishes (right).
+  - title: "The Winter Event menu"
+    text: |
+      Open it with **Event** in the workshop, or with the **Winter Event** button on your main base.
+    table:
+      columns: ["Tab", "What's in it"]
+      rows:
+        - ["Workshop", "On your main base only: what the workshop is, how full your sack is, and Go to the Workshop."]
+        - ["Milestones", "Your Niceness, what the next milestone needs, and the road of all five."]
+        - ["Talking Tree", "Your quests, with their steps and rewards. See [[event:winter-2026/talking-tree]]."]
+        - ["Gift Shop", "Santa's 8 gifts, bought with Cheer. See [[event:winter-2026/cheer]]."]
+        - ["Wishing Star", "The next Gift Storm, what its gifts hold, and the Wishing Stars. See [[event:winter-2026/gift-storm]]."]
+        - ["Collection", "Every winter item and the trophy. See [[event:winter-2026/collection-challenge]]."]
+        - ["Notebook", "The Head Elf's lost items. See [[event:winter-2026/search-and-find]]."]
+  - title: "Around the workshop"
+    text: |
+      - Your own **Talking Tree** stands by your plot. See [[event:winter-2026/talking-tree]].
+      - The arcade machine next to Santa runs his minigames. See [[event:winter-2026/santas-minigames]].
+      - Gifts rain down for everyone inside every half hour. See [[event:winter-2026/gift-storm]].
+      - Three of the Head Elf's lost items are somewhere in the workshop. See [[event:winter-2026/search-and-find]].
+  - title: "Workshop Bundle"
+    text: |
+      The **Workshop Bundle** is in the Premium shop's Shop tab, under Winter Offers. It holds:
+      - the animated **Workshop** base skin for your main base
+      - [[item:673]]
+      - [[item:210]]
+      - 19,600 Ice Chips
+
+      Each player can buy it once, and you can gift it to a player who doesn't own it.
+
+      In the skin, each corner of your base has two toy lines. Green blocks drop and come out as toy trucks. An elf bot carries each truck to be wrapped, and a thrower bot throws the gift into Santa's sack. Everyone in the server sees the same moment, and nothing on the line can block or push you.
+related: [talking-tree, santas-minigames, search-and-find, testament-obby, collection-challenge, cheer, gift-storm, ice-fishing]

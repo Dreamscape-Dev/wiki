@@ -1,0 +1,48 @@
+title: Shinies
+category: Progression
+order: 2
+intro: |
+  A shiny is a rarer version of an item, with its own name and look. It's stronger than its original, and your Collection counts it as an item of its own.
+sections:
+  - title: Unlocking shinies
+    text: |
+      You can't get shinies until you buy **Unlock Shinies** on the Shiny page of Upgrades. From then on, every reincarnation has a 1 in 1,000 chance to give a shiny. Your odds right now are on the Stats menu under **Shiny Chance**.
+    show: { items: [40, 41] }
+  - title: Where shinies come from
+    text: |
+      - **Reincarnating**: a 1 in 1,000 chance every life, better with a streak. See [[guide:reincarnating]].
+      - **Ascending**: a 1 in 20 chance of a <tier>13</tier> item, or 1 in 16 with **Shiny Asc. Chance**. See [[guide:ascension]].
+      - **Reignition**: a reignited item you win can come out shiny. See [[guide:reignition]].
+      - **Crafting**: shiny recipes at Carl's Garage. See [[guide:crafting]].
+      - **Rerolling**: a shiny only rerolls into other shinies.
+      - **Milestones**: the Old Soul milestone pays Random Shinies. See [[guide:challenges]].
+  - title: The shiny bonus
+    text: |
+      A shiny is its original made stronger by its tier's bonus. On a shiny dropper the bonus is doubled. Each level of **Shiny Multiplier** raises it further. An item's exact bonus is its **Shiny Bonus** row on its Index card.
+    table:
+      columns: [Tier, Bonus, With Shiny Multiplier maxed]
+      rows:
+        - ["<tier>7</tier> <tier>107</tier>", "x1.1", "x1.35"]
+        - ["<tier>9</tier> <tier>111</tier> <tier>11</tier> <tier>13</tier> <tier>20</tier>", "x1.2", "x1.5"]
+  - title: Shiny upgrades
+    text: |
+      The Shiny page is inside Progression Upgrades.
+    table:
+      columns: [Upgrade, What it does]
+      rows:
+        - ["Unlock Shinies", "Turns on the 1 in 1,000 shiny chance when you reincarnate."]
+        - ["Shiny Multiplier", "Raises every shiny's bonus. 5 levels."]
+        - ["Shiny Asc. Chance", "Takes a Shiny Ascension from 1 in 20 to 1 in 16. 4 levels."]
+        - ["Reincarnation Streaks", "Starts your reincarnation streak."]
+  - title: Streaks
+    text: |
+      With **Reincarnation Streaks**, every life adds 1 to your streak, and each skipped life adds 1 more. Each point gives +0.25% Shiny Luck, up to +30% at a streak of 120. Hover the streak counter on the Reincarnate card to see your bonus.
+
+      A streak survives up to 10 minutes away. When you come back, reincarnate before the time on its hover runs out. Your best streak is saved in your stats.
+  - title: Shiny Luck boosts
+    text: |
+      Now and then the whole game gets a Shiny Luck boost, like x2 for a few hours. It makes shiny reincarnations and shiny ascensions more likely in every server.
+  - title: Keeping shinies
+    text: |
+      Shinies stay when you reincarnate. When you ascend, <tier>7</tier>, <tier>9</tier> and <tier>11</tier> items go into escrow and come back when you get their original again. <tier>13</tier> and <tier>20</tier> items are kept.
+related: [reincarnating, ascension, reignition, crafting]

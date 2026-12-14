@@ -1,0 +1,21 @@
+tag: Life Link
+summary: |
+  The item links itself to one ore. Every ore that passes after it gives up part of its value, and the linked ore grows instead.
+sections:
+  - title: How it works
+    text: |
+      The first ore through becomes the **linked ore**. Each ore after it loses a random share of its value, and the linked ore gains the same share of its own.
+
+      The link breaks when the linked ore is sold or destroyed, or once it has been fed a set number of times. The next ore through becomes the new linked ore.
+    table:
+      columns: [Item, Feeds, Each ore loses]
+      rows:
+        - ["[[item:389]]", "5", "15% to 25%"]
+        - ["[[item:160]]", "10", "10% to 20%"]
+        - ["[[item:584]]", "5", "10% to 20%"]
+  - title: Good to know
+    text: |
+      - The shinies work the same way. [[item:390]] gets a few more feeds from its shiny bonus.
+      - [[item:584]] also **destroys** every ore 5 seconds after it passes, the linked ore included. Sell them before then.
+column: { label: Feeds, param: 1 }
+related: [Delay]

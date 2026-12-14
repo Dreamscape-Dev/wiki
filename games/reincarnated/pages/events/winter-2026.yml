@@ -1,0 +1,51 @@
+title: "Winter Event"
+event: winter-2026
+dates: { start: 2026-12-04, end: 2027-01-08 }
+summary: |
+  Winter came to Reincarnated on Dec 4, 2026. Walk through the North Portal by your base into Santa's Workshop, build a gift factory on your own plot, and earn Cheer for Santa's gifts. Part 2 added Ice Fishing and Santa's Minigames on Dec 11, 2026. The event ends on Jan 8, 2027.
+currencies:
+  - name: Cheer
+    text: |
+      Paid by every appraisal in Santa's Workshop. Spend it on Santa's 8 gifts in the Gift Shop, or trade it for Ice Chips. See [[event:winter-2026/cheer]].
+  - name: Ice Chips
+    text: |
+      Paid by the Fish Man for the fish you catch. Spend them on rods and fishing upgrades. See [[event:winter-2026/ice-fishing]].
+sections:
+  - title: "The big picture"
+    text: |
+      The event lives in [[event:winter-2026/workshop|Santa's Workshop]], a world of its own with a plot for every player. You build a gift factory there from workshop-only items: a Toy Dropper, a Gift Processor, conveyors and 20 -ifiers. Your workshop keeps making gifts wherever you are, even on your main base.
+
+      Once Santa's sack is full, press **Appraise**. You earn Niceness and [[event:winter-2026/cheer|Cheer]], more of both the more of your gifts carry the upgrade tag, and you pick a new -ifier. Niceness climbs through 5 milestones to 100. After that it's free play, and appraisals keep paying Cheer.
+
+      There's more to do around the workshop:
+      - [[event:winter-2026/gift-storm|Gift Storms]] rain gifts every half hour. A tiny few hold a Wishing Star, worth 24 wishes.
+      - At [[event:winter-2026/ice-fishing|Ice Fishing]], catch fish, sell them for Ice Chips, and buy better rods and upgrades.
+      - [[event:winter-2026/santas-minigames|Santa's Minigames]] are three games at the arcade machine near Santa, each with a prize.
+      - The [[event:winter-2026/talking-tree|Talking Tree]] hands out 7 quests, one each day you open your Daily Gift.
+      - The Head Elf's [[event:winter-2026/search-and-find|Search & Find]] hides 9 lost things in the workshop and across the main map.
+      - The [[event:winter-2026/testament-obby|Speedrun Challenge]] is a timed obby course, reached from the workshop.
+      - The [[event:winter-2026/collection-challenge|Collection Challenge]] gives a trophy for owning every winter item.
+  - title: "Getting started"
+    text: |
+      - Walk into the **North Portal** by your base. It takes you to your own plot in Santa's Workshop.
+      - On your first visit, Santa's Spirit walks you through the workshop and hands you a starter kit, already laid out as a working line.
+      - Fill the sack, press **Appraise**, and pick a new -ifier. Repeat to climb the milestones.
+      - Open the **Winter Event** menu for your milestones, quests, the Gift Shop and the Wishing Stars. Press **Event** in the workshop, or the **Winter Event** button on your main base.
+      - Be in the workshop on the hour or at half past to catch a Gift Storm.
+      - Walk into the **Fishing Portal** in the workshop to reach the fishing hole.
+  - title: "Dates"
+    text: |
+      Wishing Stars are released at 2 PM CST, and the event ends at 2 PM CST on its last day. Santa's 8 gifts open at Christmas.
+    table:
+      columns: ["Date", "What happens"]
+      rows:
+        - ["Dec 4, 2026", "The Winter Update: Santa's Workshop, Gift Storms and the first of 10 gift Wishing Stars"]
+        - ["Dec 11, 2026", "Part 2: Ice Fishing, Santa's Minigames and the first of 10 fishing Wishing Stars"]
+        - ["Dec 22, 2026", "The last gift Wishing Star is released"]
+        - ["Dec 29, 2026", "The last fishing Wishing Star is released"]
+        - ["Jan 8, 2027", "The event ends"]
+  - title: "Winter items"
+    text: |
+      Every item the Winter Event added. In the game, search christmas2026 to find them all.
+    show: { event: winter-2026 }
+pages: [ice-fishing, gift-storm, cheer, workshop, santas-minigames, collection-challenge, talking-tree, search-and-find, testament-obby]

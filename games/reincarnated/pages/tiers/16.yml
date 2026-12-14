@@ -1,0 +1,10 @@
+tier: 16
+intro: |
+  Exalted items are an event's grand prizes: its rarest items, or the hardest to get.
+howToGet: |
+  Each one comes from its own event. During the [[event:winter-2026|Winter Event]], [[item:667]] and [[item:669]] are the rarest catches at the Ice Fishing hole.
+sections:
+  - title: Ascending
+    text: |
+      When you ascend, Exalted items go into escrow and come back at Life 10.
+related: [14, 15, 26]

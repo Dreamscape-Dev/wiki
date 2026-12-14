@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tag.schema.json",
+  "title": "Item tag page: pages/tags/<slug>.yml",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["tag"],
+  "properties": {
+    "tag": { "$ref": "parts.schema.json#/$defs/tagKey" },
+    "summary": { "$ref": "parts.schema.json#/$defs/marks" },
+    "sections": { "$ref": "parts.schema.json#/$defs/sections" },
+    "column": {
+      "description": "Shows params[param] of each item in the table, counting from 1.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "param"],
+      "properties": {
+        "label": { "$ref": "parts.schema.json#/$defs/text" },
+        "param": { "type": "integer", "minimum": 1 },
+        "suffix": { "type": "string" }
+      }
+    },
+    "lists": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "items"],
+        "properties": {
+          "title": { "$ref": "parts.schema.json#/$defs/text" },
+          "text": { "$ref": "parts.schema.json#/$defs/marks" },
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["item"],
+              "properties": {
+                "item": { "$ref": "parts.schema.json#/$defs/itemId" },
+                "note": { "$ref": "parts.schema.json#/$defs/marks" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "related": { "type": "array", "minItems": 1, "items": { "$ref": "parts.schema.json#/$defs/tagKey" } }
+  }
+}

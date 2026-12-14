@@ -1,0 +1,16 @@
+tag: Ramping Multiplier
+summary: |
+  An upgrader with Ramping Multiplier gives more the longer an ore takes to come back to it. The first pass starts the clock.
+sections:
+  - title: How it works
+    text: |
+      The first time an ore passes the item, a timer starts. On every later pass, the ore gets an extra multiplier that grows with the time since its last pass, up to a cap. Every pass restarts the timer.
+
+      On [[item:304]] the extra is up to **x1.25**, reached after **3s**. An ore back in 1.5s gets about x1.12.
+  - title: Using several
+    text: |
+      Every copy of the item shares the timer. Passing one copy and then another counts as the ore coming back.
+
+      Each pass is still one use of the item's **Use Limit**.
+column: { label: Full after, param: 2, suffix: s }
+related: [Ramping Multiplier Until Upgrade]

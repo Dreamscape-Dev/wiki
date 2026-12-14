@@ -1,0 +1,10 @@
+tier: 12
+intro: |
+  Ascension items are the reward for ascending: every ascension pays one. You keep them for good, through every reincarnation and ascension.
+howToGet: |
+  Ascend from the **Ascend** card in the **Progression** menu. It shows how many lives you need: 500 for your first ascension, then 500 more each time, up to 10,000.
+
+  Each ascension rolls one Ascension item, with a 1 in 20 chance of a Shiny Ascension instead. Your first three ascensions only give items you don't have yet, and a few items only roll after several ascensions.
+
+  [[guide:ascension|Read the Ascension guide]]
+related: [13, 18, 19]

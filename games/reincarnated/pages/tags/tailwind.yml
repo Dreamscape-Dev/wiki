@@ -1,0 +1,16 @@
+tag: Tailwind
+summary: |
+  Tailwind launches ores forward at high speed. While the boost lasts, strong upgrades from long items pay less.
+sections:
+  - title: How it works
+    text: |
+      An ore that passes [[item:447]] gets a gust of speed. The boost lasts up to **6s**, and ends early if the ore crashes into something or is frozen.
+
+      While it lasts, an upgrade from a long item (2 tiles or more) that multiplies by more than x1.5 is weakened: the ore keeps only **60%** of what it would have had. Short items, and upgrades of x1.5 or less, pay in full.
+  - title: Stacking
+    text: |
+      Tailwind doesn't stack. Another hit while the boost lasts only restarts its 6 seconds.
+  - title: Easing the penalty
+    text: |
+      A [[tag:Windless Boost]] engine eases the penalty, but only for the boost the ore has when it reaches the engine. A new Tailwind hit after the engine brings the full penalty back.
+related: [Windless Boost]

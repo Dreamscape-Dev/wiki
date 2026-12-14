@@ -1,0 +1,27 @@
+tag: Phoenix Flame
+summary: |
+  Phoenix Flame makes your Reignited items stronger while it's placed. The boost goes to the items with the [[tag:Rekindled]] tag.
+sections:
+  - title: How it works
+    text: |
+      While a Phoenix Flame item is placed, every Rekindled item on your base multiplies its ores by the flame's number. The item's Index card shows how much.
+
+      - A Rekindled **dropper** gives it to each ore it drops.
+      - A Rekindled **upgrader** gives it with each upgrade, so its **Use Limit** caps it too.
+      - A Rekindled **processor** gives it when it sells the ore.
+
+      The Phoenix Flame item does nothing to ores itself. It only boosts the Rekindled items.
+  - title: Stacking
+    text: |
+      Several Phoenix Flame items don't stack. Only the strongest one you have placed counts.
+
+      Its shiny, [[item:598]], multiplies the flame by your shiny bonus for it, so it beats [[item:496]]. The bonus is read when you place it: if your shiny bonus goes up later, place it again.
+lists:
+  - title: Items it boosts
+    text: |
+      Every item with Rekindled. Their shinies have it too.
+    items:
+      - { item: 497, note: "Dropper: on each ore it drops" }
+      - { item: 507, note: "Upgrader: on each upgrade it gives" }
+      - { item: 491, note: "Processor: on each ore it sells" }
+related: [Rekindled]

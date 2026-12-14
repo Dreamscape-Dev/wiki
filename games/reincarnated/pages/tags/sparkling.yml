@@ -1,0 +1,10 @@
+tag: Sparkling
+summary: |
+  Sparkling makes ores sparkle all over for the rest of their life. It's purely visual.
+sections:
+  - title: How it works
+    text: |
+      An ore that passes [[item:582]] sparkles from then on. The sparkle doesn't change the ore's value: only the item's own multiplier and its other effects do.
+
+      [[item:668]] makes ores sparkle too, when it rolls Nice.
+related: [Plasma, Starburst, Shape]

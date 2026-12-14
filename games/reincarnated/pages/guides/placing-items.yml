@@ -1,0 +1,86 @@
+title: Placing items
+category: Basics
+order: 2
+intro: |
+  Click to place, or hold and drag to lay down a row. F undoes what you just placed.
+sections:
+  - title: Placing an item
+    text: |
+      Open your inventory (**E**) and click an item. A hologram of it follows your mouse. **Click** to place it, or hold and drag to lay down a row of it.
+
+      Items snap to your base's grid. The outline turns **red** when something is in the way, and you can only place while it's **blue**. The bar at the bottom of the screen shows every key.
+
+      The number on an item in your inventory is how many you have left to place. Items from the shop are bought as you place them: each copy takes its price from your money, and you can't place one you can't afford.
+  - title: Keys while placing
+    text: |
+      Rotate, Undo, Stop Placing and Change View can be changed in **Settings** > **Controls**.
+    table:
+      columns: [Action, Keyboard, Controller]
+      rows:
+        - ["Place", "Click", "RT"]
+        - ["Rotate a quarter turn", "R", "LT"]
+        - ["Undo", "F", "X"]
+        - ["Stop placing", "Q", "B"]
+        - ["Change view", "V", "Y"]
+  - title: Undo
+    text: |
+      **F** undoes what you just placed, and a dragged row comes back in one go. Press it again to keep going back.
+
+      Undoing an item you bought with money pays its price back, just like selling it.
+  - title: Camera views
+    text: |
+      Press **V** while placing (**Y** on a controller) to step through three views:
+
+      - **Player**: your normal camera.
+      - **Birdseye**: straight down.
+      - **Overview**: high up, at an angle.
+
+      Placing opens in whichever view you used last. In Birdseye and Overview, pan with **WASD** or a middle-mouse drag, zoom with the wheel and turn with a right-mouse drag. On a phone, drag, pinch and twist. On a controller, use the sticks. Your character can't move in these views.
+  - title: Guides on the bar
+    text: |
+      The icon buttons on the placement bar switch on helpers:
+
+      - **Direction Guide** shows where an item sends ore.
+      - **Hitbox Outlines** shows the space each item takes up.
+      - **Conveyor Arrows** shows which way each conveyor runs.
+
+      Your choice is saved, and the same switches are in **Settings** > **Gameplay**.
+  - title: Phones and controllers
+    text: |
+      On a phone, the item sits in the middle of the screen. Move the camera to aim, then tap **Place**. The bar's buttons do everything the keys do.
+
+      On a controller, aim with the center of the screen and press **RT**.
+  - title: Moving, removing and selling
+    text: |
+      Click an item on your base to select it, and its actions appear. To pick several, click and hold across them, or hold **Alt** and drag a box. **Ctrl** + click takes one out of the selection.
+    table:
+      columns: [Action, Keyboard, Controller, What it does]
+      rows:
+        - ["Remove", "Z", "X", "Sends the items back to your inventory. Items bought with money are sold for their full price."]
+        - ["Move", "R", "Y", "Picks the items up to place again as a group."]
+        - ["Inspect", "F", "LT", "Opens the Index card, when every selected item is the same."]
+        - ["Save", "G", "D-pad down", "Saves just these items as a blueprint."]
+    callout:
+      title: Clearing your whole base
+      text: Open **Progression** (**C**) and press **Withdraw** under Withdraw Base.
+  - title: Selling costs nothing
+    text: |
+      An item you bought with money always sells back for exactly what you paid. When everything you've selected sells, the Remove button reads **Sell** in gold.
+
+      So trading up never loses money: sell the old item and place the better one. Cosmite items are different. Removing one sends it back to your inventory instead of selling it.
+  - title: Where ore can go
+    text: |
+      Every ore follows a set route over your base, the same way every time. Keep these in mind as you build:
+
+      - Ore only rests on conveyors and rails. Ore that lands on an item's body falls through to the floor and is lost.
+      - An ore rides one conveyor at a time: the one under its center.
+      - An item only catches ore at the height it was built for: ground, raised or soaring. See [[guide:conveyors]].
+  - title: Building with friends
+    text: |
+      Share your base with anyone in your server from the **Base Sharing** card in **Progression**:
+
+      - **Build** lets them place and withdraw items on your base.
+      - **Shop** also lets them buy and sell with your money. It needs Build.
+
+      Sharing ends when either of you leaves. While you build on someone else's base, your money display shows theirs.
+related: [getting-started, conveyors, money, blueprints]

@@ -1,0 +1,88 @@
+title: Money
+category: Basics
+order: 3
+intro: |
+  Ore makes your money, and the shop turns money into better items. This is how an ore's value builds up, and how prices climb as you go.
+sections:
+  - title: Ore value
+    text: |
+      Every ore has a value. It starts at its dropper's **Value**, every upgrader it passes raises it, and the processor at the end multiplies it once more and adds it to your money.
+
+      Take one ore from a [[item:4]], through a [[item:2]], into an [[item:68]]: ($2 + $2) x2 = **$8**.
+
+      Ore that never reaches a processor earns nothing. That includes ore that falls to the floor, leaves your base, or is destroyed on the way by an effect like [[tag:Fire]].
+  - title: Your income
+    text: |
+      Under the **ORE LIMIT** bar at the top of your screen is your income: money per second over the last 10 seconds. Watch it as you change your line to see what helped.
+  - title: Starting money
+    text: |
+      Every life starts with **$250**, and reincarnating sets your money back to it. The **Starting Money** upgrade in the Upgrade tree raises it. Each level sets a new amount:
+    table:
+      columns: [Level, Each life starts with]
+      rows:
+        - ["None", "$250"]
+        - ["1", "$500"]
+        - ["2", "$750"]
+        - ["3", "$1K"]
+        - ["4", "$10K"]
+        - ["5", "$100K"]
+        - ["6", "$1M"]
+        - ["7", "$10M"]
+        - ["8", "$100M"]
+        - ["9", "$1B"]
+  - title: The shop
+    text: |
+      There's no separate shop. Turn on the **Shop** switch at the top of your inventory to list everything for sale beside what you own. In your first life it's always on, and the switch appears after your first reincarnation.
+
+      - **Money items** are bought as you place them: each copy takes its price from your money. Removing one sells it back for the full price.
+      - **Cosmite items** have a purchase menu. Click one you have none of and pick how many, up to 999. They stay in your inventory, and removing one doesn't sell it.
+      - Conveyors and the other shop machines are free.
+
+      Reincarnating takes away the money items you bought. Cosmite items stay.
+  - title: How prices grow
+    text: |
+      A shop item's price never changes. The hundredth copy costs the same as the first, and each one sells back for exactly what you paid.
+
+      What grows is the price of better items. Each step up the shop costs far more than the last, and pays for itself with far more valuable ore. The shop's droppers show the climb:
+    table:
+      columns: [Dropper, Price, Ore value]
+      rows:
+        - ["[[item:4]]", "$50", "$2"]
+        - ["[[item:28]]", "$75K", "$15"]
+        - ["[[item:29]]", "$10M", "$40, two at a time"]
+        - ["[[item:30]]", "$2.5B", "$85"]
+        - ["[[item:31]]", "$50B", "$180"]
+        - ["[[item:93]]", "$400T", "$500"]
+        - ["[[item:94]]", "$1QN", "$1K"]
+        - ["[[item:95]]", "$4SX", "$5K"]
+        - ["[[item:307]]", "$5SP", "$25K"]
+        - ["[[item:306]]", "$1.25N", "$200K"]
+        - ["[[item:313]]", "$7.5De", "$500K"]
+    callout:
+      title: Other prices that grow
+      text: The reincarnation price goes up every life. The Upgrade tree's doors cost money too, starting with **Unlock Upgrades** at $1QN.
+  - title: Reading big numbers
+    text: |
+      The game shortens big numbers with suffixes. To see numbers of a million or more as 1.50e+21 instead, turn on **Scientific Notation** in **Settings** > **Graphics**.
+    table:
+      columns: [Suffix, Zeros, Name]
+      rows:
+        - ["K", 3, "Thousand"]
+        - ["M", 6, "Million"]
+        - ["B", 9, "Billion"]
+        - ["T", 12, "Trillion"]
+        - ["QD", 15, "Quadrillion"]
+        - ["QN", 18, "Quintillion"]
+        - ["SX", 21, "Sextillion"]
+        - ["SP", 24, "Septillion"]
+        - ["O", 27, "Octillion"]
+        - ["N", 30, "Nonillion"]
+        - ["De", 33, "Decillion"]
+        - ["UDe", 36, "Undecillion"]
+  - title: Cosmite and Reincarnites
+    text: |
+      Money isn't your only currency:
+
+      - **Cosmite** buys Cosmite items, which you keep when you reincarnate. It comes from the Premium menu and from events.
+      - **Reincarnites** come from reincarnating, one every life. They buy most of the permanent upgrades in the Upgrade tree. See [[guide:reincarnating]].
+related: [getting-started, placing-items, droppers, upgraders, processors]

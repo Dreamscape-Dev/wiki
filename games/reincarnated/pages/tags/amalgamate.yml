@@ -1,0 +1,17 @@
+tag: Amalgamate
+summary: |
+  A dropper that borrows the special effects of the two droppers closest to it, at a little less strength.
+sections:
+  - title: How it works
+    text: |
+      [[item:588]] finds the 2 nearest droppers on your base that give their ores a special effect. Every ore it drops gets those droppers' effects as well.
+
+      - Droppers without an effect on their ores don't count. Other Amalgamates and candy droppers are skipped too.
+      - A dropper and its shiny count as one dropper.
+      - Distance is measured from the middle of each item. Move your droppers around to change which two it picks.
+  - title: Strength
+    text: |
+      Most borrowed effects are copied as they are. A few multipliers keep only 70% of their bonus: a x5 [[tag:Empower]] becomes x3.8.
+
+      That goes for Empower, [[tag:Effect Affinity]], [[tag:Multiple Effect Affinities]], [[tag:Luminium]] and [[tag:Sacrifice]]. A [[tag:Rollback]] keeps 70% of its chance.
+related: [Empower, Effect Affinity, Multiple Effect Affinities, Luminium]

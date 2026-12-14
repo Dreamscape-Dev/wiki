@@ -1,0 +1,18 @@
+tag: Luminium
+summary: |
+  Luminium droppers mark their ores as Luminium. The mark does nothing by itself: the Luminium Pillar looks for it.
+sections:
+  - title: How it works
+    text: |
+      Every ore from [[item:145]] or its shiny is marked **Luminium**.
+
+      When a Luminium ore is sold in [[item:111]] or its shiny, every ore on your base at that moment is upgraded by x5. Each ore only gets this once, from either pillar.
+  - title: The shinies
+    text: |
+      Ores from [[item:146]] carry a stronger mark, and [[item:112]] upgrades by more than x5. Both grow with your shiny bonus, and they multiply together.
+lists:
+  - title: Items that react to Luminium
+    items:
+      - { item: 111, note: "Upgrades every ore on your base by x5 when it sells a Luminium ore" }
+      - { item: 112, note: "Its shiny, a little stronger" }
+related: [Base Upgrade]

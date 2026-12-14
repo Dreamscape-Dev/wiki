@@ -1,0 +1,25 @@
+tag: Skeletal Imbuement
+summary: |
+  Skeletal Imbuement Empowers ores, and the more see-through an ore is, the bigger the Empower.
+sections:
+  - title: How it works
+    text: |
+      [[item:593]] [[tag:Empower|Empowers]] every ore it upgrades over **5s**. How much depends on how see-through the ore is as it passes.
+    table:
+      columns: [The ore is, Empower]
+      rows:
+        - ["Solid", "x2"]
+        - ["30% see-through", "x3.47"]
+        - ["50% see-through", "x5"]
+        - ["70% see-through", "x6.6"]
+        - ["Invisible", "x10"]
+lists:
+  - title: Making ores see-through
+    text: |
+      Pass the ore through one of these first.
+    items:
+      - { item: 206, note: "50% see-through" }
+      - { item: 456, note: "Invisible" }
+      - { item: 419, note: "Its Ghostwalker blade: 70% see-through" }
+      - { item: 95, note: "Drops ores 30% see-through" }
+related: [Transparency, Empower]

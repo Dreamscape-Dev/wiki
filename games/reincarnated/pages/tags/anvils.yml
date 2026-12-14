@@ -1,0 +1,15 @@
+tag: Anvils
+summary: |
+  Anvils fall on you while the item works. Each one makes the item pay more, up to double.
+sections:
+  - title: How it works
+    text: |
+      Each ore that passes [[item:429]] has a **10%** chance to drop an anvil on you. The item counts its anvils, up to 10, and pays more for each one:
+
+      - Each anvil makes its bonus about 7% bigger.
+      - At 10 anvils, the bonus is **x2**, on top of the item's own x6. That's x12 in all.
+
+      The count stays while the item stays placed. Place it again and the count starts over at 0.
+  - title: Getting squashed
+    text: |
+      An anvil squashes your character. To stop that, turn off **Item Effects on You** in your settings. The anvils still count, and you won't see them fall.

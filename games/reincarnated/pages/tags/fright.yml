@@ -1,0 +1,19 @@
+tag: Fright
+summary: |
+  Now and then, an ore is scared stiff. It stops dead for a few seconds and is worth more for it.
+sections:
+  - title: How it works
+    text: |
+      Each time an ore passes an item with Fright, there's a chance it's frightened. A frightened ore is multiplied at once, then stops where it is for a few seconds before it carries on. This is on top of the item's own value.
+
+      An ore that's still stopped can't be frightened again.
+    table:
+      columns: [Item, Chance, Multiplier, Stops for]
+      rows:
+        - ["[[item:546]]", "10%", "x5", "5s"]
+        - ["[[item:649]]", "50%", "x3", "3s"]
+  - title: Timers keep running
+    text: |
+      While the ore waits, its effects keep counting down. A burning ore can burn up before it moves again.
+column: { label: Stops for, param: 2, suffix: s }
+related: [Chance, Fire]

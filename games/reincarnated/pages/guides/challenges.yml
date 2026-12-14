@@ -1,0 +1,35 @@
+title: Milestones and challenges
+category: Progression
+order: 5
+intro: |
+  Milestones reward what you do over all your time playing. The Overlord challenge is a race to build from nothing with shop items only.
+sections:
+  - title: Milestones
+    text: |
+      Press **Y** to open the Challenges menu. Its **Milestones** tab has seven goals that count over all your time playing. Each has several tiers. Claim each tier's rewards in the menu, and the last tier also gives that milestone's trophy.
+
+      Rewards include Cosmite, Reincarnites and boxes. Old Soul also pays Random Shinies: a shiny of a Reincarnation item you can roll right now, ones you haven't collected first.
+    table:
+      columns: [Milestone, Counts, Tiers, Trophy at]
+      rows:
+        - ["Box Addict", "Boxes opened", "7", "1,500"]
+        - ["Old Soul", "Reincarnations", "8", "10,000"]
+        - ["Ascended", "Ascensions", "6", "7"]
+        - ["Clocked In", "Time played", "7", "150 hours"]
+        - ["Architect", "Items placed", "7", "50,000"]
+        - ["Loudmouth", "Shouts sent", "4", "25"]
+        - ["Banked", "Money held at once", "6", "$10DTg"]
+    show: { items: [514, 511, 516, 513, 512, 517, 515] }
+  - title: The Overlord challenge
+    text: |
+      Start it from the **Overlord** card in Progression. Your money and shop items are reset, and the run begins.
+
+      - Shop items only.
+      - Item stat upgrades, boxes and blueprints are disabled.
+      - Reincarnating costs $1DDe. Reincarnate to finish.
+
+      Finish to win [[item:290]] and a badge. Press **Stop** to leave early. Either way, the money and shop items you had before come back.
+  - title: The Overlord leaderboard
+    text: |
+      The trophy on the Overlord card opens a leaderboard of the fastest runs, with All Time, Monthly and Daily boards. The top 3 stand on a podium, and the board goes down to 50th. Your rank, personal best and current run time show along the bottom.
+related: [reincarnating, ascension, boxes]

@@ -1,0 +1,13 @@
+tag: Smartypants
+summary: |
+  Smartypants rewards a varied base. The more different Evolution, Fusion, Conglomeration and Reignited items you have placed, the more it boosts the ore's next upgrades.
+sections:
+  - title: How it works
+    text: |
+      [[item:596]] counts the different items you have placed from these tiers and their shiny tiers: <tier>8</tier> <tier>10</tier> <tier>18</tier> <tier>19</tier> <tier>110</tier>. Each item counts once, however many copies you place.
+
+      Every regular item adds **+0.25%**, and every shiny adds **+0.5%**. The ore's next **10** upgrades that multiply are each boosted by that much.
+  - title: An example
+    text: |
+      With 40 different regular items placed, the boost is +10%. Each of the ore's next 10 upgrades pays x1.1 more, about x2.59 in all.
+related: [Stepped Upgrades]

@@ -1,0 +1,47 @@
+title: "Talking Tree"
+intro: |
+  Every plot in [[event:winter-2026/workshop|Santa's Workshop]] has its own Talking Tree. It hands out 7 quests, one a day. Each quest you finish hangs an ornament on your tree and pays its rewards, 5 new items among them.
+sections:
+  - title: "Getting quests"
+    text: |
+      Open your **Daily Gift** to get the next quest. You can open it from the Talking Tree tab of the Winter Event menu too.
+      - You get one quest a day, up to 7, while the event runs.
+      - One ornament at a time: no new quest comes while you hold one you haven't claimed.
+      - A Daily Gift you open meanwhile isn't wasted. Claiming your quest hands you the next one, if that day hasn't given one yet.
+      - A quest only counts what you do after you get it.
+  - title: "Claiming"
+    text: |
+      Claim a finished quest in the Talking Tree tab, in the workshop or from your main base. Its ornament hangs on your tree, and in the workshop the camera turns to watch it go up.
+      - Ornaments stay on your tree, and visitors to your plot see them too. Quest 7's Santa ornament tops the tree.
+      - Your own tree glows gold, so you can tell it from your neighbors'.
+      - The Event button shows a red badge when a quest is ready to claim.
+  - title: "The quests"
+    text: |
+      The quests come in this order. Each one names its ornament.
+    table:
+      columns: ["Quest", "Ornament", "Steps", "Rewards"]
+      rows:
+        - ["1", "Basic", "Attend a Gift Storm", "[[item:648]]"]
+        - ["2", "Shadowflame", "Open 3 boxes. Reincarnate 5 times.", "20 Cosmite, 5 Cosmic Boxes"]
+        - ["3", "Glutton", "Attend a Gift Storm. Collect 15 crates.", "[[item:649]], 20 Cosmite, 50 Reincarnites, 5 Cosmic Boxes"]
+        - ["4", "Turkey", "Attend 2 Gift Storms. Process 1,000 ores. Salvage 50 items.", "35 Cosmite, 75 Reincarnites, 5 Solar Boxes"]
+        - ["5", "Lucky Block", "Unbox a Divine or Sacred item. Collect 30 crates. Reincarnate 10 times.", "[[item:650]], 50 Cosmite, 150 Reincarnites, 5 Solar Boxes"]
+        - ["6", "Noob", "Play for 11 minutes and 17 seconds. Attend 3 Gift Storms. Obtain a Shiny. Own the Testament of Skill.", "[[item:651]], 75 Cosmite, 200 Reincarnites, 5 Cosmic Boxes, 5 Solar Boxes"]
+        - ["7", "Santa", "Attend 5 Gift Storms. Craft 12 items. Obtain 2 Shinies. Collect 60 crates. Get a Perfect appraisal.", "[[item:652]], a Random Shiny, 100 Cosmite, 300 Reincarnites, 10 Cosmic Boxes, 10 Solar Boxes, and a Crate Storm for the whole server"]
+    show: { items: [648, 649, 650, 651, 652] }
+  - title: "Tips for the steps"
+    text: |
+      - You attend a Gift Storm by opening at least one of its gifts. Storms come every half hour. See [[event:winter-2026/gift-storm]].
+      - Quest 6 wants the [[item:211]]. You get it by finishing the Speedrun Challenge. See [[event:winter-2026/testament-obby]]. If you've owned one before, the step is already done.
+      - Quest 7 wants a Perfect appraisal in the workshop. See [[event:winter-2026/workshop]].
+      - Quest 7's Crate Storm drops crates on the main map. If you claim it in the workshop, your crates fall once you're back by your main base.
+    callout:
+      title: "Stuck on a Shiny?"
+      text: |
+        While a quest still needs a Shiny, your next reincarnation is a sure Shiny once you've gone 500 reincarnations without one since you got the quest. For quest 7's second Shiny, it's 1,000.
+  - title: "Skip timer"
+    text: |
+      Don't want to wait for tomorrow's Daily Gift? Press **Skip timer** in the Talking Tree tab to get your next quest now, for 60 Robux.
+      - You only skip the wait. The quest still has to be done.
+      - You can only skip when you have no quest waiting to be finished or claimed.
+related: [workshop, testament-obby, collection-challenge, gift-storm]

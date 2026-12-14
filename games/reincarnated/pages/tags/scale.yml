@@ -1,0 +1,10 @@
+tag: Scale
+summary: |
+  Items with Scale make ores bigger. It changes only the ore's size.
+sections:
+  - title: How it works
+    text: |
+      An ore that passes the item has its size multiplied by the item's number. [[item:360]] makes ores **1.5** times as big, and [[item:393]] **1.1** times.
+
+      It adds up: an ore that passes two of them grows twice.
+related: [Transparency, Shape]

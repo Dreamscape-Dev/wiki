@@ -1,0 +1,10 @@
+item: 259
+overview: |
+  Monoblast is a <tier>6</tier> upgrader that starts rolling at life 250. It multiplies ore by **x5** once, then Overloads it.
+
+  Overloaded ore gains up to x5 more over 10 seconds and is **destroyed** when the time is up, so it has to reach a processor first.
+callout:
+  title: Shared Use Limit
+  text: Monoblast and its shiny [[item:260]] share the Tag Name Monoblast, so ore upgraded by one passes through the other untouched.
+appearance: |
+  A white starburst frozen mid-blast beneath a gray mushroom cloud, with rubble hanging in the air.

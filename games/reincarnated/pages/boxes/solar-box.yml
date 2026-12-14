@@ -1,0 +1,33 @@
+box: Solar
+intro: |
+  You can't buy a Solar Box on its own: you earn them, mostly by reincarnating. It has no Shop roll, so every roll gives an item, and it has the best Divine and Sacred odds of the three regular boxes.
+howToGet: |
+  - **Reincarnating**: every life gives one before your first ascension. After that they come 3 lives further apart per ascension, up to one every 15 lives.
+  - **Prismatic Crates** and **Angler Chests** can hold one.
+  - Some days of your **Daily Gift** streak give Solar Boxes, and the **Better Gifts** gamepass adds more.
+  - The **VIP** and **Divine** memberships in the Premium shop come with Solar Boxes.
+  - During the [[event:winter-2026|Winter Event]], Gift Storms in Santa's Workshop can give one.
+sections:
+  - title: Solar Box cap
+    text: |
+      Reincarnating stops adding Solar Boxes once you hold your cap: 100 to start, and upgrades raise it. Nothing you hold over the cap is taken away, and Solar Boxes from anywhere else always arrive.
+
+      Skipping lives still gives at most one Solar Box per reincarnation.
+  - title: Drop rates
+    text: |
+      A box first rolls one of these, then gives an item from it. Every item in a roll is as likely as the others.
+    table:
+      columns: [Roll, Chance, What you get]
+      rows:
+        - ["Cosmite", "70%", "A <tier>5</tier> item"]
+        - ["Collectible", "28.5%", "One of the season's <tier>14</tier> items"]
+        - ["Divine", "0.75%", "One of the <tier>23</tier> items on offer, which change every 3 days"]
+        - ["Sacred", "0.75%", "The season's <tier>15</tier> item"]
+    callout:
+      title: Divine membership
+      text: |
+        With the **Divine** membership from the Premium shop, the Divine and Sacred rolls are 1.5 times as likely: 1.125% each.
+  - title: Winter 2026
+    text: |
+      Since Dec 4, 2026, the Collectible roll gives [[item:212]], [[item:223]] or [[item:224]], and the Sacred roll gives [[item:210]].
+    show: { items: [212, 223, 224, 210] }

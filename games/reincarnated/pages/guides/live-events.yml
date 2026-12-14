@@ -1,0 +1,36 @@
+title: Live Events
+category: Systems
+intro: |
+  A live event is a one-time show that plays in every server at the same moment. Be in game when it starts and you get an exclusive reward. Each one so far has opened a big update or sale.
+sections:
+  - title: How they work
+    text: |
+      - **A set start time.** Each live event is announced ahead of time in the community server, with the exact time it starts.
+      - **Every server at once.** When that time comes, the show starts in every server together, so it doesn't matter which server you're in.
+      - **Be there for the reward.** Everyone in game when the show starts gets the reward. If you're a little late, joining within a few minutes still counts.
+      - **Once only.** A live event plays once. You can't rewatch it in game.
+    callout:
+      title: Missed one?
+      text: |
+        Once the join window closes, the show is over for good. Keep an eye on the community server, where live events are announced with their start time.
+  - title: "St. Patrick's: Mar 13, 2026"
+    text: |
+      At 21:00 UTC, a short cinematic opened the St. Patrick's event. To get the reward, you had to be in game with a base selected. Late players had a grace period that lasted until the St. Patrick's update went live.
+
+      The reward was [[item:333]], a statue of Saint Patrick.
+  - title: "Reignited: Oct 17, 2026"
+    text: |
+      At 23:00 UTC, right before the Reignited Update, a volcano erupted out of the ocean. Fireballs and meteors rained down on the map, a storm rolled in, an earthquake flooded the map, and a tsunami swept over it. The show ended on the Reignited title card.
+
+      Everyone in game got [[item:433]], an exclusive upgrader. Joining between the start of the show and the update's release, about 5 minutes later, still counted.
+
+      The show couldn't be run again. Instead, a second 5-minute window on Oct 18, 2026 at 11:00 UTC gave The Disaster to anyone who joined or was in game, without the show.
+  - title: "Black Friday: Nov 27, 2026"
+    text: |
+      At 18:00 UTC, a cutscene in every server opened the Black Friday sale. Everyone in game, and anyone who joined within 5 minutes, got the **Vaporwave** base skin.
+
+      It ran again 12 hours later, on Nov 28, 2026 at 06:00 UTC, for everyone who missed it. Once the live event had passed, you could also buy Vaporwave for 300 Robux during the sale.
+  - title: Rewards
+    text: |
+      The items given at live events. The Black Friday reward was a base skin, so it isn't listed here.
+    show: { items: [333, 433] }

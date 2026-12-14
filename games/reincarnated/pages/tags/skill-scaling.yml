@@ -1,0 +1,10 @@
+tag: Skill Scaling
+summary: |
+  Skill Scaling grows with your best time on the Speedrun Challenge, the obby in Santa's Workshop. The faster your best run, the stronger the item.
+sections:
+  - title: How it works
+    text: |
+      [[item:211]] reads your best finish on the workshop's obby. The faster it is, the bigger the bonus on top of the item's own multiplier, up to a cap. With no finish, there's no bonus.
+
+      Beat your best time and the bonus grows right away. The item's Index card shows your bonus now.
+related: [Wish Scaling, Unique Fish Scaling, Flawless Scaling]

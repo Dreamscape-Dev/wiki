@@ -1,0 +1,10 @@
+tag: Button
+summary: |
+  Stand on the item's button to charge it up. The longer you stand there, the more it pays.
+sections:
+  - title: How it works
+    text: |
+      [[item:96]] starts at x1. While you stand on its button, its multiplier climbs, up to **x2.5** after about a minute. Step off and it slowly drains back down, taking about 4 minutes to go from x2.5 to x1.
+
+      The screen on the item shows its multiplier right now. Every ore it upgrades gets that multiplier.
+related: [Gate, Directional]

@@ -1,0 +1,39 @@
+title: Droppers
+category: Items
+order: 1
+intro: |
+  Every ore starts in a dropper. Its Index card shows the **Value** of each new ore and the **Delay** in seconds between drops.
+sections:
+  - title: How droppers work
+    text: |
+      A dropper makes a new ore every few seconds. Place it so the ore lands on a conveyor, or straight into a processor. Turn on **Direction Guide** on the placement bar to see where its ore goes.
+
+      Two rows on its Index card tell you what it's worth:
+
+      - **Value**: what each new ore is worth.
+      - **Delay**: the seconds between drops.
+
+      Some drop more than one ore at a time. The [[item:29]] drops 2 ores worth $40 every 2 seconds.
+  - title: Comparing droppers
+    text: |
+      Before any upgrades, a dropper earns its Value divided by its Delay. The [[item:4]] makes a $2 ore every second, so $2 a second. The [[item:28]] makes a $15 ore every 1.5 seconds, so $10 a second.
+
+      Your upgraders and processor multiply whatever the dropper hands them, so a better dropper pays off through your whole line.
+  - title: The ore limit
+    text: |
+      The **ORE LIMIT** bar at the top of your screen counts the ores on your base, including ore going around a loop. It turns amber at 75% and red when it's full. While it's full, your droppers stop.
+
+      Click the bar to clear every ore on your base. On a phone, it asks first. Set the limit with **Ore Limit** in **Settings** > **Performance**, from 10 to 200. Lower it if your game lags.
+
+      To pause every dropper at once, turn off **Droppers Enabled** in **Settings** > **Gameplay**.
+  - title: Shop droppers
+    text: |
+      The shop sells a ladder of droppers, from the [[item:4]] at $50 up to the [[item:313]]. Each step costs far more than the last and drops far more valuable ore. Selling the old one back pays its full price, so trading up costs nothing extra. See [[guide:money]].
+    show:
+      tier: 1
+  - title: Other droppers
+    text: |
+      Reincarnation items, crafted items, boxes and events have droppers too. Some droppers also carry item tags that change their ore, like the [[item:307]]'s [[tag:Fire]]. The Index card explains each one.
+
+      Search **dropper** in your inventory to list every dropper you have.
+related: [processors, upgraders, conveyors, money]

@@ -1,0 +1,20 @@
+tag: Tag Death Chance
+summary: |
+  An item with Tag Death Chance may **destroy** an ore that has had too many upgrades. The more upgrades, the higher the chance.
+sections:
+  - title: How it works
+    text: |
+      When an ore passes the item, it counts every upgrade the ore has had, this one included. The chance to destroy the ore grows with the count.
+
+      On [[item:234]] and [[item:235]], an ore with 10 upgrades or fewer is safe. Every upgrade past 10 adds **1%**, up to **80%** at 90 upgrades.
+
+      Both also have [[tag:Tag Count Reaction]], so the same upgrades pay more too.
+lists:
+  - title: Saving the ore
+    text: |
+      The destroy can be stopped like any other.
+    items:
+      - { item: 592, note: "A 50% chance to shrug it off, up to 3 times per ore" }
+      - { item: 236, note: "Blocks 3 destroys" }
+      - { item: 237, note: "Blocks 4 destroys" }
+related: [Tag Count Reaction, Rougher Times]

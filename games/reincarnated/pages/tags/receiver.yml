@@ -1,0 +1,24 @@
+tag: Receiver
+summary: |
+  A Receiver is where a [[tag:Sender]] sends its ores. Some Receivers also upgrade the ores that arrive.
+sections:
+  - title: How it works
+    text: |
+      An ore sent by a matching Sender appears on the Receiver and moves off the way it faces. Place more than one, and each ore goes to one of them at random.
+
+      The shop's colored Receivers are plain conveyors. The others also upgrade ores, like an upgrader does.
+  - title: Upgrade Limit
+    text: |
+      A Receiver that upgrades has an **Upgrade Limit**: how many times it can upgrade the same ore. Its Index card shows it.
+
+      Receivers with the same upgrade tag share one Upgrade Limit. [[item:107]] and [[item:109]] share one, and so do [[item:383]] and [[item:384]].
+lists:
+  - title: Receivers that upgrade
+    items:
+      - { item: 107 }
+      - { item: 109 }
+      - { item: 321, note: "Pays more for ores that [[item:327]] upgraded" }
+      - { item: 383 }
+      - { item: 384 }
+      - { item: 591, note: "Also Poisons the ore: it loses 25% over 10s after a 5s wait, then is destroyed" }
+related: [Sender, Tag Reaction, Poison]

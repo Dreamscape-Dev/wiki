@@ -1,0 +1,21 @@
+tag: Marked for Death
+summary: |
+  While Death's Door is on your base, some of your new ores are Marked for Death. When a marked ore would be destroyed, it's sold through Death's Door instead, for an extra x10.
+sections:
+  - title: How it works
+    text: |
+      Each ore your droppers drop has a **10%** chance to be marked, as long as [[item:491]] or its shiny is placed. Marked ores glow purple. No more than 10% of your ores can be marked at once.
+
+      When something would **destroy** a marked ore, Death's Door sells it instead, with an extra x10. The sale goes through Death's Door like any other, so its own multiplier applies too.
+  - title: Using it
+    text: |
+      Marks turn losses into sales. A marked ore that meets an item that destroys ores pays out instead of disappearing.
+lists:
+  - title: Items that destroy ores
+    text: A marked ore is sold when one of these would destroy it.
+    items:
+      - { item: 552, note: "10% chance to destroy" }
+      - { item: 584, note: "Destroys each ore 5s after it passes" }
+      - { item: 610, note: "Eats the ore on its sixth upgrade after it" }
+      - { item: 259, note: "Overload: destroys the ore after 10s" }
+related: [Soul Toll, Rekindled, Destroy Chance, Overload, Rougher Times]

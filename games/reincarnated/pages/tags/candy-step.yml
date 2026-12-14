@@ -1,0 +1,25 @@
+tag: Candy Step
+summary: |
+  One step of a Halloween candy recipe. It works on candy and does nothing to money ore.
+sections:
+  - title: How it works
+    text: |
+      Each step item does one thing to candy: melt, cool, twist, stretch, glaze, or mold it into a shape. The candy remembers every step it went through, in order.
+
+      During the [[event:halloween-2026|Halloween Event]], a candy filled an order if it went through the order's steps in the right order. Get them wrong and the candy spoiled. **Tempered** candy paid double: you melted it right before the mold and cooled it right after.
+    table:
+      columns: [Step, Items]
+      rows:
+        - ["Melt", "[[item:532]]"]
+        - ["Cool", "[[item:533]]"]
+        - ["Twist", "[[item:534]]"]
+        - ["Stretch", "[[item:535]]"]
+        - ["Glaze", "[[item:536]]"]
+        - ["Mold", "[[item:528]], [[item:529]], [[item:530]], [[item:531]]"]
+  - title: Money ore
+    text: |
+      Steps don't upgrade money ore. It passes through them with no change.
+  - title: Since the event ended
+    text: |
+      The Halloween Event ended on Nov 21, 2026. There are no candy orders now, so candy lines earn nothing.
+related: [Candy Mine, Candy Processor]

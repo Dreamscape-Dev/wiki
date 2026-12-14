@@ -1,0 +1,165 @@
+title: "Ice Fishing"
+intro: |
+  Part 2 of the [[event:winter-2026]], added on Dec 11, 2026. Catch fish at a frozen hole in Santa's Workshop, sell them to the Fish Man for **Ice Chips**, and spend those on better rods and upgrades. Six rare items and ten Wishing Stars can come up on your line too.
+sections:
+  - title: "Getting to the hole"
+    text: |
+      Walk into the **Fishing Portal** in [[event:winter-2026/workshop|Santa's Workshop]]. A portal by the hole takes you back.
+
+      At the hole you'll find:
+      - the **Upgrades** tent, which opens the fishing menu: Upgrades, Rods, Sell Fish, Bait and Index
+      - the **Index** tent, which opens the menu on its Index tab
+      - the **Fish Man**, who buys your fish
+      - a sign with how many fishing Wishing Stars are left, and your odds of reeling one in
+      - a sign with your friend bonus
+  - title: "How fishing works"
+    text: |
+      At the hole you get a fishing rod. Take it in hand with the rod button or the 1 key, or RT on a controller.
+      - **Cast:** click or tap the water. On a controller, RT casts a little ahead of you.
+      - **Bite:** after a few seconds, a fish bites and "A bite!" shows. Press anything within 3 seconds to hook it: a click, a tap, Space, A or RT. Miss it and your line waits for the next bite.
+      - **Fight:** bars cross the lane. Press as each one reaches the mark.
+      - **Land:** when the fight ends, your catch chance decides whether you land the catch.
+
+      In a fight, **Release** lets the catch go. A fish you land is kept until you sell it. The rarer the catch, the harder it fights.
+  - title: "The fight"
+    text: |
+      Each press is graded by how close the bar is to the mark:
+      - **Critical:** right on it. 10 points.
+      - **Basic:** a little off. 5 points.
+      - **Miss:** too far off, or a bar you let pass. No points.
+
+      Your reel power multiplies the points: your rod's Power times Heavy Reel. The fight ends when you've reeled in the catch's points, or when its bars run out.
+
+      The fight shows your **catch chance**: the share of bars you've hit so far, a Basic counting 70% of a Critical, plus your rod's Catch bonus and Strong Line. When the fight ends, one roll at that chance decides whether you land the catch. A fight with no good press lands nothing.
+    table:
+      columns: ["Rarity", "Points to reel in", "Bars at most"]
+      rows:
+        - ["Common", "40", "9"]
+        - ["Uncommon", "60", "14"]
+        - ["Rare", "90", "20"]
+        - ["Epic", "130", "29"]
+        - ["Legendary", "180", "40"]
+        - ["Mythic", "250", "55"]
+  - title: "Catches"
+    text: |
+      27 catches in six rarities. **Base odds** are per bite with the Twig Rod and no Lucky Bait, as the Index shows them. Prices are in Ice Chips before the Fish Market upgrade; the last column is with it maxed.
+
+      Not everything down there is a fish. The **Cookie Tin** opens as you land it, into 25 to 50 Cosmite and 5 to 50 Reincarnites, so it's never kept or sold.
+    table:
+      columns: ["Catch", "Rarity", "Base odds", "Sells for", "Fish Market maxed"]
+      rows:
+        - ["Icicle Trout", "Common", "1 in 5", "5", "9"]
+        - ["Gingerdartfish", "Common", "1 in 6", "6", "12"]
+        - ["Pinedarter", "Common", "1 in 8", "8", "16"]
+        - ["Coal", "Common", "1 in 12", "1", "2"]
+        - ["Ice Shard", "Common", "1 in 17", "2", "5"]
+        - ["Torn Santa Hat", "Common", "1 in 23", "2", "5"]
+        - ["Mint Seaweed", "Common", "1 in 23", "3", "7"]
+        - ["Canefish", "Uncommon", "1 in 15", "15", "30"]
+        - ["Butterscotch Trout", "Uncommon", "1 in 19", "25", "51"]
+        - ["Bulbfish", "Uncommon", "1 in 21", "23", "46"]
+        - ["Coal Chubber", "Uncommon", "1 in 29", "31", "62"]
+        - ["Snowball Urchin", "Uncommon", "1 in 42", "41", "83"]
+        - ["Literally Just a Snowman", "Uncommon", "1 in 58", "61", "122"]
+        - ["Stocking Crab", "Rare", "1 in 73", "39", "78"]
+        - ["Spearahna", "Rare", "1 in 117", "62", "124"]
+        - ["Cookie Tin", "Rare", "1 in 146", "Not sold", "Not sold"]
+        - ["Festive Louiefish", "Rare", "1 in 188", "98", "195"]
+        - ["Gummysnapper", "Rare", "1 in 291", "153", "306"]
+        - ["Candy Chest", "Rare", "1 in 389", "205", "409"]
+        - ["Jellyelf", "Epic", "1 in 583", "307", "614"]
+        - ["Abominable Pufferfish", "Epic", "1 in 933", "485", "971"]
+        - ["Blue Ice Frog", "Epic", "1 in 1,170", "562", "1,125"]
+        - ["Ginger Eel", "Epic", "1 in 1,460", "766", "1,532"]
+        - ["Bonecookie", "Legendary", "1 in 3,530", "1,839", "3,678"]
+        - ["Northstarfish", "Legendary", "1 in 7,290", "3,829", "7,659"]
+        - ["Igloohead Shark", "Mythic", "1 in 29,100", "15,317", "30,634"]
+        - ["Fishmash", "Mythic", "1 in 58,300", "30,634", "61,267"]
+  - title: "Luck"
+    text: |
+      Your luck is your rod's Luck times Lucky Bait, times your friend bonus. Bait on your hook multiplies it again for one bite. Alone, it runs from x1 with the Twig Rod to x800 with the North Star Rod and Lucky Bait maxed.
+      - **Items:** each item's odds are divided by your luck. At x800, a 1 in 1,000,000 item is 1 in 1,250.
+      - **Fish:** luck makes every fish but the Commons more likely, Rare and up most of all.
+      - **Wishing Stars:** luck raises your odds of reeling one in.
+
+      The Index shows each catch's base odds and its odds **with your luck**.
+  - title: "Rods"
+    text: |
+      Buy rods in the Rods tab. A rod you've bought stays yours, so you can switch back to it with **Equip**.
+      - **Luck** multiplies your luck.
+      - **Power** multiplies the points of every good press.
+      - **Catch** adds to your catch chance.
+    table:
+      columns: ["Rod", "Rarity", "Ice Chips", "Luck", "Power", "Catch"]
+      rows:
+        - ["Twig Rod", "Common", "Free", "x1", "x1", "+0%"]
+        - ["Bamboo Rod", "Uncommon", "300", "x3", "x1.5", "+5%"]
+        - ["Frost Rod", "Rare", "800", "x8", "x2", "+10%"]
+        - ["Angel Rod", "Epic", "3,000", "x25", "x2.5", "+15%"]
+        - ["North Star Rod", "Legendary", "10,000", "x80", "x3", "+20%"]
+  - title: "Upgrades"
+    text: |
+      Buy upgrades a level at a time in the Upgrades tab. Each level costs more than the one before, and they work with every rod. Double Hook only doubles fish, never an item or a Cookie Tin.
+
+      Every rod and every upgrade level together cost 111,170 Ice Chips.
+    table:
+      columns: ["Upgrade", "Each level", "At max", "Levels", "First level", "All levels"]
+      rows:
+        - ["Lucky Bait", "+90% luck", "Luck x10", "10", "120", "17,250"]
+        - ["Quick Bite", "Bites 5% sooner", "Bites 40% sooner", "8", "100", "4,930"]
+        - ["Strong Line", "+2% catch chance", "+20% catch chance", "10", "160", "18,135"]
+        - ["Heavy Reel", "+10% reel power", "Reel power x1.8", "8", "120", "5,910"]
+        - ["Fish Market", "Fish sell for 10% more", "Fish sell for x2", "10", "80", "14,530"]
+        - ["Double Hook", "+2% chance a fish comes as two", "20% chance", "10", "200", "36,315"]
+  - title: "Bait"
+    text: |
+      Turn kept fish into bait in the Bait tab, one bait for each rarity from Rare up. **Make** uses your cheapest fish of that rarity first. **Use** puts a bait on your hook and **Take Off** takes it off. Your bobber shows the bait on your hook, and the rod button shows how many you have left.
+
+      The next bite you hook is rolled at the bait's luck times yours, and uses the bait up. A bite that gets away keeps it, and so does a line you take in before a bite. That catch's Wishing Star roll gets the bait's luck too.
+    table:
+      columns: ["Bait", "Made from", "Luck for one bite"]
+      rows:
+        - ["Rare Bait", "5 Rare fish", "x2"]
+        - ["Epic Bait", "3 Epic fish", "x5"]
+        - ["Legendary Bait", "1 Legendary fish", "x20"]
+        - ["Mythic Bait", "1 Mythic fish", "x100"]
+  - title: "Selling fish and Ice Chips"
+    text: |
+      Sell to the **Fish Man**, or in the Sell Fish tab of the fishing menu. Sell one kind at a time, or press **Sell All**. Fish sell at the price of the moment, Fish Market included.
+
+      Ice Chips buy rods and upgrades. You can also get them from:
+      - the fishing shop, opened with the green + by your Ice Chips. **Trade Cheer** gives 10 Ice Chips for 1 Cheer, and trades only go one way. See [[event:winter-2026/cheer]].
+      - Ice Chips packs for Robux, in the same shop
+      - the Workshop Bundle in the Premium shop, which comes with 19,600 Ice Chips
+  - title: "Fishing with friends"
+    text: |
+      Every Roblox friend at the hole with you adds **+20%** luck: x1.2 with one friend, x1.4 with two. The sign by the hole shows your bonus.
+  - title: "Fishing items"
+    text: |
+      Six items can bite in a fish's place. Each fights as its rarity and goes straight to your inventory. [[item:667]] and [[item:669]] are Exalted, the rarest of the six. All six count for the [[event:winter-2026/collection-challenge|Collection Challenge]].
+    show: { items: [672, 670, 668, 671, 667, 669] }
+  - title: "Fishing item odds"
+    text: |
+      An item's odds are divided by your luck. Here they are with no luck bonus, and at x800, the most luck you can have alone.
+    table:
+      columns: ["Item", "Fights as", "Base odds", "At x800 luck"]
+      rows:
+        - ["[[item:672]]", "Epic", "1 in 225,000", "1 in 281"]
+        - ["[[item:670]]", "Epic", "1 in 335,000", "1 in 419"]
+        - ["[[item:668]]", "Legendary", "1 in 450,000", "1 in 563"]
+        - ["[[item:671]]", "Legendary", "1 in 560,000", "1 in 700"]
+        - ["[[item:667]]", "Mythic", "1 in 785,000", "1 in 981"]
+        - ["[[item:669]]", "Mythic", "1 in 1,000,000", "1 in 1,250"]
+  - title: "Wishing Stars from fishing"
+    text: |
+      Ten Wishing Stars come only from fishing, apart from the ten in [[event:winter-2026/gift-storm|Gift Storms]]. One is released every 2 days at 2 PM CST, from Dec 11 to Dec 29, 2026.
+      - Every catch you land has a tiny chance to reel in a star that's out and not yet found. Only landed catches roll.
+      - The more stars are waiting, the better your odds. Your luck raises them too: your rod, Lucky Bait, friends and bait.
+      - The sign by the hole shows how many are left and your odds.
+      - A fishing star is worth 24 wishes, like a gift star. You can only ever hold one star, from gifts or fishing.
+
+      See [[event:winter-2026/gift-storm]] for how to make your wishes.
+  - title: "The Index"
+    text: |
+      The Index tab shows every catch: its rarity, base odds, odds with your luck, what it sells for and how many you've caught. A fish you haven't landed shows as a dark shape named ???, with its odds. The Cookie Tin shows what it holds instead of a price.
+related: [gift-storm, cheer, workshop, collection-challenge, santas-minigames]

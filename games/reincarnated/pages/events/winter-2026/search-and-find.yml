@@ -1,0 +1,40 @@
+title: "Head Elf's Search & Find"
+intro: |
+  The Head Elf has lost 9 things: 3 in [[event:winter-2026/workshop|Santa's Workshop]] and 6 on the main map. His notebook has a page of hints for every three. Finish a page to win an item, and the next page opens 24 hours later.
+sections:
+  - title: "The notebook"
+    text: |
+      Open the notebook from the **Notebook** tab of the Winter Event menu, or the **Notebook** button in the workshop. Once you've finished the first page, a Notebook button shows on your main base too.
+
+      Each page holds a diary entry from the Head Elf and three cards, one for each lost item, with its picture and a hint.
+  - title: "Finding items"
+    text: |
+      - Only the items on your current page are out for you to find. Everything else stays hidden.
+      - A lost item glitters. Get close and it gets a red outline and a **Pick Up** prompt.
+      - Once picked up, an item circles your head as a glowing wisp. It stays with you until you open the notebook again.
+      - Opening the notebook hands in everything you carry and ticks it off.
+      - Hand in a page's last item and you win that page's prize.
+  - title: "The pages"
+    text: |
+      The pages open in order, and each one has its own prize.
+    table:
+      columns: ["Page", "Where to look", "Lost items", "Prize"]
+      rows:
+        - ["Day One: Workshopped", "Santa's Workshop", "Candycane Gift, Blue Present, Green Shiny Ribbon", "[[item:657]]"]
+        - ["Day Two: Christmas Fuel", "The main map", "Santa's Favorite Mug, Reindeer Feed, Golden Carrot", "[[item:658]]"]
+        - ["Day Three: Personal Reasons", "The main map", "Calculator, Holly Jolly Mixing Potion, Bag of Coal", "[[item:659]]"]
+    show: { items: [657, 658, 659] }
+  - title: "Waiting for the next page"
+    text: |
+      After you finish a page, the next one stays locked for 24 hours. The notebook counts down on its padlocked page, and its items stay hidden until it opens.
+
+      Don't want to wait? Press **Skip timer** on the locked page to open it now, for 60 Robux. You only skip the wait: you still have to find the page's items.
+  - title: "Tips"
+    text: |
+      - Read each hint closely. It points you toward where the item is.
+      - The Day Two and Day Three items are on the main map, so you don't need to be in the workshop to find them.
+      - The Notebook button on your main base shows a present while you carry something, and a tick once every page is done.
+      - You don't have to hand items in right away. They wait as wisps until you open the notebook.
+      - You can pick items up until the event ends.
+      - All three prizes are in the Collection Challenge. See [[event:winter-2026/collection-challenge]].
+related: [workshop, collection-challenge]

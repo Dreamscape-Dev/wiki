@@ -1,0 +1,12 @@
+tag: Cornered
+summary: |
+  The item has a closet you can hide in. Its big multiplier only pays while you're hiding inside.
+sections:
+  - title: How it works
+    text: |
+      [[item:526]] is a x2 upgrader with a closet. While you hide in the closet, every ore it upgrades gets another **x15**, for **x30** in all. When you're out of the closet, it only pays x2.
+
+      Use the closet's prompt to step in. Getting inside any other way counts too. It has to be you, the item's owner, and your character has to be alive.
+  - title: The shiny
+    text: |
+      [[item:527]] works the same way: x15 on top of its own value while you hide. It also tints your view while you're in the closet.

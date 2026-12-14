@@ -1,0 +1,10 @@
+tier: 107
+intro: |
+  Event Shiny items are the shiny versions of Event Reincarnation items, with a x1.1 shiny bonus.
+howToGet: |
+  When an Event Reincarnation item rolls, your shiny chance can turn it into its shiny, the same as any reincarnation roll. So they only roll while their event is on.
+sections:
+  - title: Ascending
+    text: |
+      When you ascend, they go into escrow and come back at Life 10.
+related: [106, 7, 111]

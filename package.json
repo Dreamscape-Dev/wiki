@@ -1,0 +1,18 @@
+{
+  "name": "dreamscape-wiki",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Builds wiki.dreamscape-dev.com and api.dreamscape-dev.com from page files and published game data.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node site/serve.mjs"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  }
+}

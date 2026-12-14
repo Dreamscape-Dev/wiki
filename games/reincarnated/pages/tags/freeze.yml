@@ -1,0 +1,40 @@
+tag: Freeze
+summary: |
+  Freezing an ore shields it from Fire for a few seconds. The ore turns to ice until the shield runs out.
+sections:
+  - title: How it works
+    text: |
+      Each Freeze item has a time and a number of shields. While the ore is frozen, every Fire that tries to land on it is turned away and uses up a shield. The last shield turns a Fire away too.
+
+      The ore thaws when the time runs out, or as soon as its last shield is used, whichever comes first. Then it goes back to its own material.
+    table:
+      columns: [Item, Frozen for, Shields]
+      rows:
+        - ["[[item:422]]", "10s", "1"]
+        - ["[[item:548]]", "10s", "1"]
+        - ["[[item:441]]", "5s", "3"]
+        - ["[[item:601]]", "5s", "3"]
+        - ["[[item:602]]", "5s", "3"]
+        - ["[[item:665]]", "5s", "1, on its bottom beam"]
+        - ["[[item:671]]", "5s", "1"]
+  - title: What it doesn't do
+    text: |
+      A Freeze doesn't put out a fire that's already burning. Freeze ores before they're set alight, or use a [[tag:Cleanse]] first.
+  - title: Frozen effect tags
+    text: |
+      Each Freeze gives 1 **Frozen** effect tag per second it lasts, up to 10.
+  - title: Fire affinities still pay
+    text: |
+      A Fire that's turned away still counts as trying to land. A Fire [[tag:Effect Affinity]] on the ore still pays for it, and the Fire item still gives its **Fired** effect tags.
+column: { label: Frozen for, param: 1, suffix: s }
+lists:
+  - title: Items that react to Freeze
+    items:
+      - { item: 660, note: "x1.5 for each of the first 3 Freezes" }
+      - { item: 658, note: "Destroys ores that are frozen" }
+  - title: Freezing at random
+    items:
+      - { item: 449, note: "1 in 3 ores: frozen for 5s, 1 shield" }
+      - { item: 667, note: "1 in 3 ores: frozen for 5s, 1 shield" }
+      - { item: 589, note: "1 in 6 ores: frozen for 5s, 1 shield" }
+related: [Fire, Effect Immunity, Hungry Pyre, Growth, Effect Applications]

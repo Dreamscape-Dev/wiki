@@ -1,0 +1,13 @@
+tag: Turn
+summary: |
+  Turn items carry ores around a corner. The ore comes out at a right angle, at the speed it went in.
+sections:
+  - title: How it works
+    text: |
+      An ore that rides onto a Turn follows a quarter circle and leaves to the left or right, as the item says. It keeps its speed through the corner.
+
+      Ores on the outside of the belt take a wider arc than ores on the inside, so ores in every lane make the turn.
+  - title: Two-way turns
+    text: |
+      [[item:544]] turns ores whichever side they come in from.
+column: { label: Turns, param: 1 }

@@ -1,0 +1,16 @@
+tier: 14
+intro: |
+  Collectibles are event items: rewards, prizes and finds from the game's events.
+howToGet: |
+  Most come from events: milestone and quest rewards, minigame prizes, catches and the contents of gifts.
+
+  Each season also puts a few in the boxes. Cosmic and Solar Boxes have a **Collectible** roll that gives one of them.
+sections:
+  - title: In the boxes this winter
+    text: |
+      Since Dec 4, 2026, the Collectible roll in a [[box:Cosmic]] or [[box:Solar]] gives one of these.
+    show: { items: [212, 223, 224] }
+  - title: Ascending
+    text: |
+      When you ascend, Collectibles go into escrow and come back at Life 10.
+related: [15, 16, 21]

@@ -1,0 +1,25 @@
+tag: Ring of Swords
+summary: |
+  The Ring of Swords turns through its eight blades, one every 2 seconds. Each blade does something different to the ores that pass while it's up.
+sections:
+  - title: How it works
+    text: |
+      [[item:419]] holds eight blades in a ring. Every **2s** the ring turns to the next one, so a full turn takes **16s**. When you place it, it starts from Firebrand.
+
+      An ore gets the effect of the blade that's up as it passes, on top of the item's own multiplier.
+    table:
+      columns: [Blade, What the ore gets]
+      rows:
+        - ["Firebrand", "Set on [[tag:Fire]] for 5s"]
+        - ["Windforce", "[[tag:Weaken|Weakened]]: loses 50% over 5s"]
+        - ["Dark Heart", "[[tag:Overload|Overloaded]]: x1.5 over 10s, then destroyed unless sold first"]
+        - ["Ghostwalker", "Turns 70% see-through"]
+        - ["Ice Dagger", "Turns to ice. It's only a look: the ore isn't Frozen"]
+        - ["Illumina", "Sparkles, and x1.25"]
+        - ["Venomshank", "[[tag:Poison|Poisoned]]: loses 75% over 10s after a 2.5s wait, then destroyed unless sold first"]
+        - ["Linked Blade", "The same as Venomshank"]
+    callout:
+      title: Linked Blade
+      text: |
+        The Index card says the Linked Blade does nothing. In the game, an ore that passes while it's up is Poisoned, just like Venomshank.
+related: [Fire, Weaken, Overload, Poison, Transparency, Skeletal Imbuement]

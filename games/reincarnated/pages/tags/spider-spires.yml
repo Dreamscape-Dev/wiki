@@ -1,0 +1,9 @@
+tag: Spider Spires
+summary: |
+  Spider Spires catches ores in its web and holds them for a few seconds. A caught ore gains value the whole time it hangs there.
+sections:
+  - title: How it works
+    text: |
+      When an ore passes [[item:594]] and its web is free, the web catches it. The ore hangs for **4s** and gains **x1.25** every half second: about x5.96 in all, on top of the item's own multiplier. Then the web lets it go.
+
+      The web holds one ore at a time. Ores that pass while it's full just get the item's normal upgrade.

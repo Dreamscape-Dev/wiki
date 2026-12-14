@@ -1,0 +1,20 @@
+tag: Item Age Reaction
+summary: |
+  The longer the item has been placed, the more it pays. Its bonus grows to its full amount over a set time, then stays there.
+sections:
+  - title: How it works
+    text: |
+      When you place the item, its bonus starts at x1. It grows over time until it reaches its full bonus, then stays at full.
+
+      On [[item:208]], the bonus grows to x2 over 30 seconds. On [[item:486]], it grows to x10 over 2 minutes.
+
+      The bonus comes on top of the item's own multiplier.
+  - title: When the clock starts over
+    text: |
+      The time counts from when the item was placed. It starts over from zero when you:
+
+      - withdraw the item and place it again
+      - load a blueprint
+      - rejoin the game
+column: { label: Full after, param: 2, suffix: s }
+related: [Ramping Multiplier Until Upgrade, Time Reaction, Collection Reaction]

@@ -1,0 +1,20 @@
+tag: Duplicate Ore
+summary: |
+  Copies the ore. The copy is worth just as much and keeps everything the ore had.
+sections:
+  - title: How it works
+    text: |
+      [[item:651]] makes one copy of each ore it upgrades, in the same spot. The copy has the ore's value, upgrades, effects and effect tags. So:
+
+      - An item that has used up its Use Limit on the ore can't upgrade the copy either.
+      - A burning ore makes a burning copy.
+
+      [[item:651]] also halves the ore's volume first, so both come out half size. See [[tag:Compression]].
+  - title: The ore limit
+    text: |
+      Copies count toward your ore limit. When you're at the limit, no copy is made.
+lists:
+  - title: Other ways to copy ores
+    items:
+      - { item: 607, note: "Its orange roll gives each ore a 50% chance to be copied" }
+related: [Compression, Placement Roll]

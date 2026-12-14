@@ -1,0 +1,60 @@
+title: "Collection Challenge"
+intro: |
+  Own every winter item at least once, then claim the [[item:661]] from the Collection tab of the Winter Event menu.
+sections:
+  - title: "How it works"
+    text: |
+      Open the **Collection** tab of the Winter Event menu, in [[event:winter-2026/workshop|Santa's Workshop]] or from the Winter Event button on your main base. It lists every winter item in groups, by how you get them.
+      - Items you've owned show in color with a tick. The rest are grayed out. Hover over one, or tap it, to see its name.
+      - An item counts once you've ever owned it. Selling it or losing it to a reset doesn't take its tick away.
+      - Once every item is ticked, press **Claim** for the trophy. You can claim it once.
+      - The Event button shows a red badge when the trophy is ready to claim.
+      - If you claimed the trophy before more items joined the list, you keep it.
+
+      [[item:673]], from the Workshop Bundle, isn't part of the challenge.
+    show: { items: [661] }
+  - title: "Santa's Workshop"
+    text: |
+      Your starter kit, a pick after every appraisal, and the droppers from Milestones 3 and 5. See [[event:winter-2026/workshop]].
+    show: { items: [637, 636, 638, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 662, 663] }
+  - title: "Gift Shop"
+    text: |
+      Bought with Cheer in the Gift Shop. See [[event:winter-2026/cheer]].
+    show: { items: [639, 640, 641, 642, 643, 644, 645, 646] }
+  - title: "Talking Tree"
+    text: |
+      Rewards from the Talking Tree's quests. See [[event:winter-2026/talking-tree]].
+    show: { items: [648, 649, 650, 651, 652] }
+  - title: "Gift Storm"
+    text: |
+      1 in 100 gifts in a Gift Storm holds one. See [[event:winter-2026/gift-storm]].
+    show: { items: [647] }
+  - title: "Search & Find"
+    text: |
+      One for each page of the Head Elf's notebook you finish. See [[event:winter-2026/search-and-find]].
+    show: { items: [657, 658, 659] }
+  - title: "Minigames"
+    text: |
+      One for each of Santa's minigames you win flawlessly. See [[event:winter-2026/santas-minigames]].
+    show: { items: [665, 666, 664] }
+  - title: "Ice Fishing"
+    text: |
+      Reeled in at the frozen fishing hole. See [[event:winter-2026/ice-fishing]].
+    show: { items: [672, 670, 668, 671, 667, 669] }
+  - title: "Speedrun Challenge"
+    text: |
+      Finish the course behind the Obby Portal. If you've owned a Testament of Skill before, it already counts. See [[event:winter-2026/testament-obby]].
+    show: { items: [211] }
+  - title: "North Star"
+    text: |
+      A secret. The Collection tab only says it's somewhere in Santa's Workshop.
+    show: { items: [660] }
+  - title: "Reincarnations"
+    text: |
+      The event's reincarnations, Chocolatey Cleanse and Yuletide Cinema, and their Shinies, Spearminty Cleanse and Saudade Cinema. Reincarnate during the event to roll them.
+    show: { items: [653, 654, 655, 656] }
+  - title: "Boxes"
+    text: |
+      Back in the boxes for winter. Open boxes during the event.
+    show: { items: [212, 223, 224, 210] }
+related: [workshop, talking-tree, search-and-find, santas-minigames, testament-obby, ice-fishing, gift-storm]

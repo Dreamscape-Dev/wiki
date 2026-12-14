@@ -1,0 +1,14 @@
+tier: 106
+intro: |
+  Event Reincarnation items belong to an event. They roll like Reincarnation items, but only while their event is on.
+howToGet: |
+  While their event runs, they're in your reincarnation rolls, each from its own life. Once the event is over they stop rolling, and any you have stay yours.
+sections:
+  - title: Rolling now
+    text: |
+      These three are in the rolls during the [[event:winter-2026|Winter Event]].
+    show: { items: [653, 655, 674] }
+  - title: Ascending
+    text: |
+      When you ascend, they go into escrow and come back at Life 10.
+related: [107, 6, 110]

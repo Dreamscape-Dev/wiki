@@ -1,0 +1,55 @@
+title: Reincarnating
+category: Progression
+order: 1
+intro: |
+  Once you have enough money, open **Progression** (**C**) and press **Reincarnate**. You start a new life with a fresh base and a new item. The price goes up every life.
+sections:
+  - title: What resets
+    text: |
+      Your base is cleared, your money goes back to your starting money and the shop items you bought are taken away. Everything else goes back to your inventory. An item's **Rein. Safe** row on its Index card says if it stays.
+
+      Press **Load All** on the Blueprints card in Progression to put your builds straight back. See [[guide:blueprints]].
+    table:
+      columns: [Reset, Kept]
+      rows:
+        - ["Your base", "Everything else, back in your inventory"]
+        - ["Money, back to $250, or more with the Starting Money upgrade", "Cosmite and crafted items"]
+        - ["Shop items you bought", "Your blueprints"]
+  - title: What every life pays
+    text: |
+      Every life pays a Reincarnation item, **1 Reincarnite** and often a **Solar Box**. Reincarnites and Solar Boxes stop at your caps, 5,000 and 100 to start. The **Reincarnite Cap** and **Solar Box Cap** upgrades raise them. Nothing you hold over a cap is taken.
+
+      Solar Boxes come every life before your first ascension. Each ascension spaces them 3 lives further apart, up to every 15 lives.
+    table:
+      columns: [Ascensions, A Solar Box every]
+      rows:
+        - ["None yet", "Life"]
+        - ["1", "4 lives"]
+        - ["2", "7 lives"]
+        - ["3", "10 lives"]
+        - ["4", "13 lives"]
+        - ["5 or more", "15 lives"]
+  - title: Your Reincarnation item
+    text: |
+      Each life rolls one <tier>6</tier> item. **Loot Table** on the Reincarnate card shows everything you can roll right now, with its odds. More items join as your life count goes up. Through your 10th life you only get items you don't have yet.
+
+      From your 11th life, three items roll and you **Keep** one. The other two are gone, and you can't reincarnate again until you pick. If the life's shiny roll hits, all three are shiny. Turn off **Reincarnation Choices** in Settings to get one at random instead.
+
+      The rarest items need the **Fate's Favour** upgrades before you can roll them, and they show as a "?" until you get one. During events, <tier>106</tier> items join the pool too.
+  - title: Shinies and streaks
+    text: |
+      Once you buy **Unlock Shinies** in Upgrades, every reincarnation has a 1 in 1,000 chance to give a shiny: a rarer version of the item, with its own name and look. Your odds right now are on the Stats menu under **Shiny Chance**.
+
+      The **Reincarnation Streaks** upgrade adds 1 to your streak every life. Each point gives +0.25% Shiny Luck, up to +30%. A streak survives up to 10 minutes away. More in [[guide:shinies]].
+    show: { items: [40, 41] }
+  - title: Skipping lives
+    text: |
+      Buy **Reincarnation Skips** in Upgrades to reincarnate several lives at once. Each level allows one more skip, up to 5. Levels 4 and 5 need 3 and 5 ascensions.
+
+      You skip a life when your money reaches 1B times the reincarnation price, and each further skip needs another 1B times. The meter on the Reincarnate card fills as you earn. Drag its marker, or press − and +, to set a limit.
+
+      Each skipped life still rolls its own item and shiny chance, and pays a Reincarnite and a streak point. Those items come straight away with no choice, and you still get at most one Solar Box.
+  - title: Ascending
+    text: |
+      At Life 500 you can ascend: a bigger reset that pays an Ascension item. See [[guide:ascension]].
+related: [shinies, ascension, reignition, blueprints]

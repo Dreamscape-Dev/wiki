@@ -1,0 +1,15 @@
+tier: 26
+intro: |
+  Gifts are sealed event presents. You buy them during an event, and they open into items on a set date.
+howToGet: |
+  Santa's 8 gifts are sold for Cheer in the [[event:winter-2026|Winter Event]]'s Gift Shop. You buy them in order, as many of each as you like, and they open at Christmas.
+
+  The 10 Halloween gifts were sold during the [[event:halloween-2026|Halloween Event]] and opened on Nov 14, 2026.
+sections:
+  - title: Opening a gift
+    text: |
+      Once its opening date has passed, place the gift on your base and open it there. You keep the gift, and each copy you own opens once.
+  - title: Keeping them
+    text: |
+      Gifts stay when you reincarnate and when you ascend.
+related: [16, 14, 21]

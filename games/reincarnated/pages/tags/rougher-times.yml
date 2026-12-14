@@ -1,0 +1,15 @@
+tag: Rougher Times
+summary: |
+  Ores with Rougher Times can shrug off being **destroyed**. Each time something tries to destroy one, it has a chance to survive.
+sections:
+  - title: How it works
+    text: |
+      After an ore passes [[item:592]], every attempt to destroy it has a **50%** chance to fail, up to **3** times per ore. A popup over the ore counts them.
+
+      - It works on anything that destroys ores: [[tag:Fire]], [[tag:Poison]] and [[tag:Overload]] running out, and items with a destroy chance.
+      - Falling off your base can't be shrugged off. That one is final.
+      - After a shrug-off, the ore can't be destroyed for 1 second.
+  - title: With other protection
+    text: |
+      Rougher Times is tried first. When it saves the ore, any other protection the ore has, like [[item:236]]'s, isn't used up.
+related: [Fire, Poison, Overload, Tag Death Chance, Effect Immunity]

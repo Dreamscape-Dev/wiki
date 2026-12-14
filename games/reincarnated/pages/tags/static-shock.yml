@@ -1,0 +1,14 @@
+tag: Static Shock
+summary: |
+  Static Shock charges ores with electricity. A charged ore sends out a shock every few seconds that boosts the ores around it.
+sections:
+  - title: How it works
+    text: |
+      An ore that passes [[item:547]] becomes charged. Every **3s** after that, it sends out a shock, and every other ore within **6** studs gains **x1.25**.
+
+      - An ore can gain from at most **10** shocks, from any charged ores: up to about x9.31.
+      - A charged ore doesn't shock itself.
+      - An ore is charged only once, however many times it passes.
+      - One shock reaches at most 40 ores.
+
+      Shocks only reach ores close by, so it works best when your ores ride bunched together.

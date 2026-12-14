@@ -1,0 +1,10 @@
+tier: 9
+intro: |
+  Shiny Evolutions are the shiny versions of Evolutions, with a x1.2 shiny bonus.
+howToGet: |
+  Craft them at **Carl's Garage** with the **Shiny** switch on. A shiny recipe takes 3 of the regular Evolution and one shiny of each item it's made from.
+sections:
+  - title: Ascending
+    text: |
+      When you ascend, they go into escrow. Each one comes back when you get its original again.
+related: [8, 7, 11]

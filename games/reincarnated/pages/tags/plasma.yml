@@ -1,0 +1,8 @@
+tag: Plasma
+summary: |
+  Plasma turns your ores into glowing plasma in the item's color. It's purely visual: the ore's value doesn't change.
+sections:
+  - title: How it works
+    text: |
+      An ore that passes a Plasma item turns to glowing neon in the item's color and gives off plasma for the rest of its life. Only the item's own multiplier changes the ore's value.
+related: [Sparkling, Shape, Material]

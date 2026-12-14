@@ -1,0 +1,16 @@
+tag: Chance
+summary: |
+  Each ore rolls the dice, and what it gets depends on the roll.
+sections:
+  - title: How it works
+    text: |
+      Each time an ore passes an item with Chance, the item makes one roll for it. Every outcome has its own chance, and the ore gets exactly one of them. The outcomes are on top of the item's own value.
+    table:
+      columns: [Item, Outcomes]
+      rows:
+        - ["[[item:493]]", "50%: x0.5. 50%: x10."]
+        - ["[[item:668]]", "50% **Naughty**: the ore looks like a lump of coal, keeping its value, and is set on [[tag:Fire]] for 5s. 50% **Nice**: x3, and the ore sparkles."]
+  - title: Other items built on it
+    text: |
+      [[tag:Destroy Chance]] and [[tag:Cheaty Roulette]] use the same kind of roll.
+related: [Destroy Chance, Cheaty Roulette, Random Application, Random Multiplier]

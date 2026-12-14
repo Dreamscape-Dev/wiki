@@ -1,0 +1,32 @@
+title: Blueprints
+category: Systems
+order: 2
+intro: |
+  A blueprint saves your whole base's layout so you can rebuild it in one go. Press **L** to open them.
+sections:
+  - title: Slots
+    text: |
+      You start with one slot. Two more are on the Blueprint page of Upgrades, and the third needs 3 ascensions. Blueprints have no item limit.
+  - title: Saving and loading
+    text: |
+      The save button saves your whole base over a slot, and the lock stops you from saving over it by accident.
+
+      **Load** places a saved blueprint and buys any money items you're missing, if you can afford them. If an item is missing, the load uses its shiny or original instead when they're the same size, and tells you.
+
+      **Blueprint Clearing** in Settings decides what a load clears first: nothing, your whole base, or only what's in the way.
+
+      **Withdraw** picks the blueprint's items back up off your base. **Place** lets you move and turn the whole blueprint before you put it down.
+  - title: Load All
+    text: |
+      The link button adds a blueprint to **Load All**. The Blueprints card in Progression loads all of them at once. It's the fastest way to rebuild after you reincarnate.
+  - title: Previewing
+    text: |
+      The eye button beside **Load** shows a blueprint in 3D before you load it. You see every item in it with its count, can search for one, and can outline every copy. Turn, pan and zoom with a mouse, touch or a controller.
+  - title: Sharing
+    text: |
+      Press **Share** on a blueprint's card to see its 8-character code. Anyone can paste that code into the Share panel of one of their own slots and press **Import** to copy it. Importing replaces whatever is in the slot, so it asks first.
+
+      Got a code? You can preview it first, then save it into one of your slots.
+
+      A slot's code never changes. After you edit the blueprint, open Share again so the code gives the new version.
+related: [placing-items, reincarnating, challenges]

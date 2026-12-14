@@ -1,0 +1,19 @@
+tag: Knock Scaling
+summary: |
+  A bonus that grows with the tricks or treats you got at the doors in Halloween Town, up to x4.
+sections:
+  - title: How it works
+    text: |
+      During the Halloween Event (Oct 31 to Nov 21, 2026), you could knock on doors in Halloween Town for a trick or a treat. The game counted each one, and both items were door prizes.
+    table:
+      columns: [Item, Counts, Bonus each, Most]
+      rows:
+        - ["[[item:552]]", "Tricks played on you", "+5%", "x4, at 60 tricks"]
+        - ["[[item:553]]", "Treats you were given", "+2%", "x4, at 150 treats"]
+  - title: Good to know
+    text: |
+      - The bonus comes on top of the item's own multiplier. Each item's Index card shows your current bonus.
+      - Knocking ended with the event, so your bonus stays where it was.
+      - [[item:552]] also has a 10% chance to **destroy** the ore.
+column: { label: Counts, param: 1 }
+related: [Destroy Chance, Gift Scaling]

@@ -1,0 +1,25 @@
+title: Decorations
+category: Items
+order: 6
+intro: |
+  Decorations make your base your own. Most of them never touch ore.
+sections:
+  - title: Placing decorations
+    text: |
+      Decorations place, move and come off your base like any other item. To list only decorations in your inventory, use the decorations icon in its row of type filters.
+  - title: Cosmite decorations
+    text: |
+      The shop sells a few decorations for Cosmite, like the [[item:152]] and the [[item:154]]. Like every Cosmite item, they stay in your inventory when you reincarnate, and removing one doesn't sell it.
+    show:
+      items: [152, 153, 154, 155, 189, 53]
+  - title: Gifts
+    text: |
+      Event gifts are decorations too. To open one, place it on your base and use its **Open** prompt. Opening a gift doesn't use it up, and each copy you own opens once.
+
+      The Halloween gifts can be opened now. Santa's gifts from the winter Gift Shop open at Christmas.
+  - title: Trophies and the Forklift
+    text: |
+      Some decorations are awards you can't buy, like the [[item:661]] for finishing the winter Collection Challenge.
+
+      A few do more than sit there. The [[item:227]] can be driven.
+related: [placing-items, getting-started, collection]

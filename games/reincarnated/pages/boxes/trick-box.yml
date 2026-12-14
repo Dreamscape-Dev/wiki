@@ -1,0 +1,16 @@
+box: Trick
+intro: |
+  The Trick Box was the [[event:halloween-2026|Halloween Event]]'s box. It gives a Halloween Collectible, with a rare chance at [[item:551]], and opening one plays a trick on you.
+howToGet: |
+  Trick Boxes were sold in the Halloween shop for Candy and came in the Halloween Bundle, during the Halloween Event (Oct 31 to Nov 21, 2026). They aren't sold anymore.
+
+  If you still have some, open them from the **Boxes** menu.
+sections:
+  - title: Drop rates
+    text: |
+      Every item in a roll is as likely as the others.
+    table:
+      columns: [Roll, Chance, What you get]
+      rows:
+        - ["Collectible", "98%", "One of six Halloween <tier>14</tier> items"]
+        - ["Sacred", "2%", "[[item:551]]"]

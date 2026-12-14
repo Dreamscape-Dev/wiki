@@ -1,0 +1,12 @@
+tag: Stuffing Scaling
+summary: |
+  Stuffing Scaling grows with the Stuffing you fed during the Thanksgiving event, up to **x10**.
+sections:
+  - title: How it works
+    text: |
+      [[item:600]] multiplies ores by a bonus on top of its own multiplier. The bonus is **+100%** for every 1,000 Stuffing you fed, up to **x10** at 9,000.
+    callout:
+      title: It can't grow anymore
+      text: |
+        Stuffing can't be made now that the event is over. The bonus stays at what you fed.
+related: [Wish Scaling, Unique Fish Scaling]

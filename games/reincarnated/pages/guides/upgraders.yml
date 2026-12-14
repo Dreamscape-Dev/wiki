@@ -1,0 +1,67 @@
+title: Upgraders
+category: Items
+order: 2
+intro: |
+  Put adders before multipliers: +$5 then x2 is worth more than x2 then +$5.
+sections:
+  - title: What an upgrader does
+    text: |
+      An upgrader raises the value of every ore that passes through its beam. The **Upgrade** row on its Index card says how:
+
+      - A **multiplier** multiplies the value, like the [[item:11]]'s x1.25.
+      - An **adder** adds a flat amount, like the [[item:2]]'s +$2.
+
+      Most upgraders carry ore on a conveyor of their own, so you build them into your line. Portable upgraders are the exception.
+  - title: Order matters
+    text: |
+      An adder adds the same amount wherever it sits, but a multiplier multiplies everything the ore is worth so far. So add first, then multiply.
+
+      Take a $2 ore from a [[item:4]], one [[item:2]] and one [[item:11]]:
+    table:
+      columns: [Order, Ore value]
+      rows:
+        - ["[[item:2]], then [[item:11]]", "($2 + $2) x1.25 = **$5**"]
+        - ["[[item:11]], then [[item:2]]", "$2 x1.25 + $2 = **$4.50**"]
+    callout:
+      title: Multipliers go in any order
+      text: "Plain multipliers give the same result in any order: x2 then x3 is x6 either way. Only adders, capgraders and items with effects care where they sit."
+  - title: Use Limit
+    text: |
+      Each upgrader only works on the same ore so many times. That's its **Use Limit**. After that, the ore passes through untouched.
+
+      The count is kept on the ore, so two of the same upgrader share it. A second [[item:11]] does nothing to an ore the first one washed. The [[item:2]] has a Use Limit of 4, so four in a row add $8, and a fifth does nothing. See [[guide:use-limit]].
+  - title: Portable upgraders
+    text: |
+      A portable upgrader has no conveyor of its own. Its beam reaches past the item, so put it beside or over your line, and the ore going by is upgraded. The [[item:27]] gives x1.07 up to 16 times.
+
+      Search **portable** in your inventory to list them.
+    show:
+      items: [19, 27, 78]
+  - title: Capgraders
+    text: |
+      A capgrader doesn't count uses. It upgrades an ore every time it passes, until the ore is worth a set amount. The [[item:21]] gives x1.09 until an ore is worth $1,000.
+
+      Some also have a **Minimum Value**. The [[item:79]] only works on ores worth $1,000 or more, and gives x1.07 until they reach $5,000.
+
+      That makes capgraders the best upgraders for a loop, where ore passes them lap after lap. See [[guide:conveyors]].
+    show:
+      items: [21, 79]
+  - title: Effects
+    text: |
+      Many upgraders do more than raise value. Their item tags are on their Index card. A few you'll meet early:
+
+      - [[tag:Fire]] sets ore alight. A burning ore is destroyed after a few seconds, so it has to reach a processor first.
+      - [[tag:Overload]] makes ore gain value over a set time, then destroys it. Put these near the end of your line.
+      - [[tag:Cleanse]] removes effects like Fire. The [[item:11]] puts fires out.
+  - title: Turns and heights
+    text: |
+      - The [[item:76]] and [[item:77]] send ore around a corner as they upgrade it.
+      - An upgrader only catches ore at the height it was built for. Raised and soaring upgraders work on raised and soaring conveyors. Search **raised** or **soaring** to find them.
+  - title: Where to get them
+    text: |
+      The shop sells upgraders all the way up, and each one sells back for its full price. Your strongest ones come from reincarnating, crafting and boxes, like the [[item:259]] at x5.
+
+      To find your best, turn on **Advanced Sorts** in **Settings** > **Gameplay**. It adds Multi, Max Multi, MPU and Max MPU to your inventory's sorts. Searching **multi:>10** lists the upgraders and processors over x10.
+    show:
+      tier: 3
+related: [use-limit, droppers, processors, conveyors, placing-items]

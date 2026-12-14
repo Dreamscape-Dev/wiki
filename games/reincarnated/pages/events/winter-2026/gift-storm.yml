@@ -1,0 +1,51 @@
+title: "Gift Storms and Wishing Stars"
+intro: |
+  Every half hour, gifts rain down in [[event:winter-2026/workshop|Santa's Workshop]]. Walk into yours to open it. Most hold Reincarnites, Cosmite or a box, 1 in 100 holds a Wishing Well, and a tiny few hold a Wishing Star worth 24 wishes.
+sections:
+  - title: "When storms come"
+    text: |
+      Storms hit every half hour, on the hour and at half past, in every server at once. A minute before, chat warns everyone, and the signs by the plots count down to the next one.
+      - Be in Santa's Workshop. Gifts don't fall at the fishing hole or on the Speedrun course.
+      - The rain lasts 75 seconds. You get 15 gifts, one every 5 seconds, landing around you.
+      - Each gift is yours alone. Walk into it to open it.
+      - A gift you don't open is gone about 40 seconds after it lands.
+      - Come in partway through and you still get the rest of the storm's gifts.
+    callout:
+      title: "Storms count for the Talking Tree"
+      text: |
+        Open at least one gift in a storm and it counts as attended for the [[event:winter-2026/talking-tree|Talking Tree]]'s quests.
+  - title: "What's inside"
+    text: |
+      Each gift holds one of these. The Wishing Star tab of the Winter Event menu shows the same odds.
+    table:
+      columns: ["Inside", "Chance"]
+      rows:
+        - ["1 to 3 Reincarnites", "52%"]
+        - ["1 to 3 Cosmite", "20%"]
+        - ["[[box:Basic|Basic Box]]", "20%"]
+        - ["[[box:Cosmic|Cosmic Box]]", "5%"]
+        - ["[[box:Solar|Solar Box]]", "2%"]
+        - ["[[item:647]]", "1%"]
+  - title: "The Wishing Well"
+    text: |
+      1 in 100 storm gifts holds a [[item:647]]. Its [[tag:Wish Scaling]] grows with every storm gift you open, even the ones you opened before you found it: +0.9% a gift, up to x10 at 1,000 gifts. That's on top of its own x2, so x20 in all.
+  - title: "Wishing Stars"
+    text: |
+      Only 10 Wishing Stars hide in storm gifts, across every server. One is released every 2 days at 2 PM CST, from Dec 4 to Dec 22, 2026. Ten more come only from [[event:winter-2026/ice-fishing|Ice Fishing]].
+      - A gift can only hold a star that's out and not yet found. Each gift has a 1 in 100,000 chance for every star waiting.
+      - You can only ever hold one star, from gifts or fishing. Once you have one, your gifts never hold another.
+      - Every server is told when a star is found.
+      - The Wishing Star tab of the Winter Event menu shows how many stars are found, how many are waiting, when the next one comes out, and your odds.
+      - Finders can get the Wishing Star role in the community server, where each star's wishes are posted.
+  - title: "Making your wishes"
+    text: |
+      A star is worth 24 wishes. Spend them in Santa's Workshop with the **Wishes** button, which shows while you have wishes to make. One wish is one of these:
+      - one copy of an item
+      - a gamepass you don't own
+      - 500 Cosmite
+      - 1,000 Reincarnites
+
+      You make all your wishes at once: **Make Wishes** stays gray until every one is picked. Wishes you haven't made wait for you.
+
+      The picker lists everything you can wish for. Trophies and a few awards aren't in it, and neither are items that only come with a gamepass: wish for the pass instead. While a gamepass is picked, the items it brings can't be picked beside it.
+related: [ice-fishing, workshop, talking-tree, collection-challenge, cheer]

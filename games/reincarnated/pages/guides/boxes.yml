@@ -1,0 +1,46 @@
+title: Boxes and crates
+category: Systems
+order: 1
+intro: |
+  A box rolls a pool first, then an item from that pool. Crates fall around your base and hand out Cosmite and boxes.
+sections:
+  - title: Opening boxes
+    text: |
+      Press **B** to open the Boxes menu and pick a box. **Drop Rates** lists each pool's chance, **Loot Table** shows everything the box can give, and **Unbox** opens one.
+  - title: The pools
+    text: |
+      Some box items come and go with the seasons, so each box's own page shows what it holds right now.
+    table:
+      columns: [Pool, What you get]
+      rows:
+        - ["Shop", "Cash worth a shop item near your money, not the item"]
+        - ["Cosmite", "A <tier>5</tier> item"]
+        - ["<tier>14</tier>", "A Collectible item. Only in Cosmic and Solar Boxes."]
+        - ["<tier>15</tier>", "One of the rare ones"]
+        - ["<tier>23</tier>", "One of the rare ones. The Divine items on offer change every 3 days."]
+  - title: The boxes
+    text: |
+      A Basic Box costs 25 Cosmite and a Cosmic Box 50. Solar Boxes aren't for sale: they come from crates and reincarnating. Milestones pay boxes too. See [[guide:challenges]].
+
+      A [[box:Sacred]] only gives <tier>15</tier> items you don't have yet. The **Divine** membership in Premium makes Divine and Sacred rolls 1.5 times as likely.
+    table:
+      columns: [Box, Price, Shop, Cosmite, Collectible, Sacred, Divine]
+      rows:
+        - ["[[box:Basic]]", "25 Cosmite", "60%", "39.5%", "None", "0.25%", "0.25%"]
+        - ["[[box:Cosmic]]", "50 Cosmite", "50%", "39.2%", "10%", "0.4%", "0.4%"]
+        - ["[[box:Solar]]", "Not for sale", "None", "70%", "28.5%", "0.75%", "0.75%"]
+  - title: Crates
+    text: |
+      A crate parachutes down for you about every 70 seconds, usually near your base. Walk into it to open it. It vanishes after 2 minutes.
+
+      Copper, Silver, Gold, Platinum and Diamond Crates give Cosmite, Basic Boxes or Cosmic Boxes. A Prismatic Crate gives Cosmite or a Solar Box.
+    table:
+      columns: [Crate Upgrades, Per level, Levels]
+      rows:
+        - ["Spawn Time", "5 seconds less between crates", "6"]
+        - ["Despawn Time", "Crates stay 5 seconds longer", "10"]
+        - ["Crate Luck", "+20% odds of rarer crates", "5"]
+  - title: Box items and ascending
+    text: |
+      Box items, like <tier>14</tier>, <tier>15</tier> and <tier>23</tier>, stay when you reincarnate. When you ascend, they go into escrow and come back at Life 10. See [[guide:ascension]].
+related: [collection, ascension, challenges, crafting]

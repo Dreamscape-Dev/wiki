@@ -1,0 +1,10 @@
+tag: Item Grant
+summary: |
+  Placing the item gives you a stack of another item, once.
+sections:
+  - title: How it works
+    text: |
+      The first time [[item:455]] is on your base, you get **153 Accurate Donut Upgraders** in your inventory.
+
+      You only get them once. Placing RRARR again, or rejoining with it placed, doesn't give you more. Its Index card shows whether you've claimed them.
+related: [Gift]

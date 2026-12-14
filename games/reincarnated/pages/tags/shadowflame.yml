@@ -1,0 +1,22 @@
+tag: Shadowflame
+summary: |
+  Shadowflame burns ores up in value over a few seconds. The more you've reincarnated, the more it gives.
+sections:
+  - title: How it works
+    text: |
+      An ore with Shadowflame gains value once a second for **7 seconds**. What it gains in total depends on how many times you've reincarnated, and grows a little slower than your reincarnations do.
+    table:
+      columns: [Reincarnations, Shadowflame gives]
+      rows:
+        - ["100", "x1.46"]
+        - ["1,000", "x4.16"]
+        - ["10,000", "x22.54"]
+  - title: Stacking
+    text: |
+      Shadowflame doesn't stack. An ore that's still burning ignores a second Shadowflame.
+
+      Sell the ore before the 7 seconds are up and you get only part of it.
+  - title: Pre-alpha players
+    text: |
+      [[item:117]] also adds **+2%** for every reincarnation you made in the game's pre-alpha. [[item:583]] counts only your reincarnations.
+related: [Empower]

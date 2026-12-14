@@ -1,0 +1,24 @@
+tag: Multiple Effect Reactions
+summary: |
+  The item pays more for ores that are under certain effects when they pass. Each effect counts once.
+sections:
+  - title: How it works
+    text: |
+      [[item:346]] and its shiny check the ore for three effects. For each one the ore has right now, it gets an extra x2:
+
+      - **Overloaded**
+      - **Poisoned**
+      - **on Fire**
+
+      An ore with all three gets x8 on top of the item's own multiplier. Two Fires on the ore still count as one.
+  - title: Using it
+    text: |
+      All three effects destroy the ore when they run out. Put Wrath of Nature after the items that apply them, and close to your processor.
+lists:
+  - title: Items that apply these effects
+    items:
+      - { item: 259, note: "Overload" }
+      - { item: 42, note: "Poison" }
+      - { item: 19, note: "Fire" }
+      - { item: 312, note: "Fire" }
+related: [Effect Reaction, Overload, Poison, Fire, Effect Tag Count Reaction]

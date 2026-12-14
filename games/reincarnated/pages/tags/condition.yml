@@ -1,0 +1,12 @@
+tag: Condition
+summary: |
+  A reincarnation item with a Condition can only be rolled while something is happening in the game.
+sections:
+  - title: How it works
+    text: |
+      An item with a Condition is only in your reincarnation rolls while its condition holds. Its Index card shows when.
+
+      [[item:585]] and its shiny, [[item:586]], could only roll during a Solar Eclipse in the [[event:halloween-2026|Halloween Event]]. An eclipse came once an hour and lasted 5 minutes.
+
+      The Halloween Event ended on Nov 21, 2026, and the eclipses ended with it, so these two can't be rolled anymore. If you have them, they're still yours.
+related: [Effect Reaction, Fire]

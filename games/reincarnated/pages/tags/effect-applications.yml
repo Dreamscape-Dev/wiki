@@ -1,0 +1,16 @@
+tag: Effect Applications
+summary: |
+  Does something extra to ores that arrive with certain effects on them.
+sections:
+  - title: How it works
+    text: |
+      [[item:658]] checks which effects an ore has when it arrives:
+
+      - A burning ore is **Empowered**: it gains x2 over 5 seconds.
+      - A frozen ore is **destroyed**.
+
+      An ore that's burning and frozen at once gets both. Everything is checked once, on arrival, so one result can't set off the other. This is on top of the item's own value.
+  - title: Keeping frozen ores safe
+    text: |
+      Let the Freeze run out before the ore gets here, or give the ore a Destroy immunity. See [[tag:Effect Immunity]].
+related: [Fire, Freeze, Empower, Effect Reaction]

@@ -1,0 +1,18 @@
+tag: Ore Filter
+summary: |
+  The Value Filter checks each ore's value and throws the ones that match out of its side. The rest carry straight on.
+sections:
+  - title: How it works
+    text: |
+      Set it from its prompt:
+
+      - **Value** is the amount to check against. You can type it short, like 5M, 2.5B or 1e15.
+      - **Mode**: **Greater** throws out ores worth at least the Value. **Less** throws out ores worth at most the Value.
+
+      The filter checks an ore's value when the ore reaches it. The (Right) filter throws ores to the right, and the (Left) one to the left.
+  - title: Using it
+    text: |
+      A Value Filter is a way out of a loop. Put the sender to your main line at its side, and the loop's sender straight ahead. Raise the Value as your ores get better.
+
+      The [[item:286]] shows the best ore value that went over it, which helps you pick a Value.
+related: [Lap Counter, Ore Stopper, Gate, Sender, Receiver]

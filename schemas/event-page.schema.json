@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "event-page.schema.json",
+  "title": "In-depth event page: pages/events/<slug>/<page>.yml",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title"],
+  "properties": {
+    "title": { "$ref": "parts.schema.json#/$defs/text" },
+    "order": { "type": "number" },
+    "intro": { "$ref": "parts.schema.json#/$defs/marks" },
+    "sections": { "$ref": "parts.schema.json#/$defs/sections" },
+    "related": { "type": "array", "minItems": 1, "items": { "$ref": "parts.schema.json#/$defs/slug" } }
+  }
+}

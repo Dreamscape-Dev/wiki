@@ -1,0 +1,30 @@
+tag: Flawless Scaling
+summary: |
+  A minigame prize that gets stronger with every flawless run you play after winning it.
+sections:
+  - title: How it works
+    text: |
+      Each of these items is a minigame's prize. Once you've won it, every flawless run of that minigame adds **+10%** to the item's bonus, up to **x1.5** after 5 runs. The bonus is on top of the item's own value.
+
+      Only runs after you've won the prize count. The run that wins it doesn't.
+  - title: Santa's Minigames
+    text: |
+      Every flawless run at the arcade in [[event:winter-2026/workshop|Santa's Workshop]] counts toward that game's prize, once you've won it. See [[event:winter-2026/santas-minigames]].
+
+      [[item:669]] counts your flawless Cookie Shuffle runs, the same runs as [[item:666]]. They only count once you've won [[item:666]].
+    table:
+      columns: [Minigame, Counts for]
+      rows:
+        - ["Snowball Fight", "[[item:665]]"]
+        - ["Cookie Shuffle", "[[item:666]] and [[item:669]]"]
+        - ["Toy Sorting", "[[item:664]]"]
+  - title: Halloween minigames
+    text: |
+      The Halloween prizes counted flawless ticket runs. Ticket runs ended when the Halloween menu closed on Nov 24, 2026, so these prizes keep the bonus they had then.
+    table:
+      columns: [Minigame, Prize]
+      rows:
+        - ["Collect the Ingredients", "[[item:543]]"]
+        - ["Maze Escape", "[[item:544]]"]
+        - ["Pumpkin Carving", "[[item:545]]"]
+related: [Cauldron Brew, Fish Scaling, Dedicated]

@@ -1,0 +1,12 @@
+tier: 10
+intro: |
+  Fusions combine two or three different Reincarnation items into one.
+howToGet: |
+  Craft them at **Carl's Garage**. Each recipe takes several copies of two or three different Reincarnation items.
+
+  [[guide:crafting|Read the Crafting guide]]
+sections:
+  - title: Keeping them
+    text: |
+      They stay when you reincarnate. When you ascend they are lost, after being salvaged for you.
+related: [11, 6, 18]

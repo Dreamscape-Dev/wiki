@@ -1,0 +1,21 @@
+title: Lucky Blocks
+intro: |
+  From May 29, 2026, during the [[event:retro-2026|Retro Event]], Lucky Blocks dropped around your base like crates. They also spawned when you ascended, and every so often when you reincarnated. From May 31, the Retro Shop sold Reincarnation Lucky Blocks for Rocoins too. Lucky Blocks no longer drop.
+sections:
+  - title: What came out
+    text: |
+      There were four kinds of Lucky Block, each with its own prizes. The Common and Cosmite blocks could also play a joke on you instead, such as a change to your walk speed or your size.
+    table:
+      columns: [Lucky Block, What could come out]
+      rows:
+        - ["Common", "150 Rocoins, 2 to 4 Cosmite, or a joke"]
+        - ["Cosmite", "150 Rocoins, 3 to 5 Cosmite, a joke, one of [[item:426]], [[item:427]] and [[item:431]], or 3 to 6 [[item:428|Lucky Block Conveyors]]"]
+        - ["Reincarnation", "300 Rocoins, 3 to 8 Cosmite, 3 to 7 Reincarnites, 3 to 6 [[item:428|Lucky Block Conveyors]], one of [[item:426]], [[item:427]] and [[item:431]], or one of [[item:429]] and [[item:430]]"]
+        - ["Ascended", "100 Cosmite, or one of [[item:429]] and [[item:430]]"]
+  - title: No repeats
+    text: |
+      Apart from [[item:428]], a block gave you an item from its group that you hadn't collected yet. Once you had every item in the group, it could give any of them.
+  - title: What's left now
+    text: |
+      Lucky Blocks no longer drop, and the Retro Shop is gone. A [[event:winter-2026/gift-storm|Wishing Star]] can still grant any of the six items.
+    show: { items: [426, 427, 428, 429, 430, 431] }

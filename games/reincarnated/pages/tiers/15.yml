@@ -1,0 +1,16 @@
+tier: 15
+intro: |
+  Sacred items are rare, limited-time box items. Each season puts its own in the boxes, and they leave when the season ends.
+howToGet: |
+  Basic, Cosmic and Solar Boxes have a small **Sacred** roll that gives the season's Sacred item. A [[box:Sacred]] gives one you haven't collected yet, out of every Sacred item there is.
+
+  The **Divine** membership in the Premium shop makes Sacred rolls 1.5 times as likely.
+sections:
+  - title: In the boxes this winter
+    text: |
+      Since Dec 4, 2026, the Sacred roll gives [[item:210]]. It also comes in the Workshop Bundle in the Premium shop.
+    show: { items: [210] }
+  - title: Ascending
+    text: |
+      When you ascend, Sacred items go into escrow and come back at Life 10.
+related: [23, 14, 16]

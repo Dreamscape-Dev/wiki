@@ -1,0 +1,48 @@
+title: Crafting
+category: Systems
+order: 3
+intro: |
+  Crafting turns items you have into stronger ones. It's at **Carl's Garage**, next to Salvage and Reroll.
+sections:
+  - title: How to craft
+    text: |
+      Go to Carl's Garage, walk up to Crafting and press **Z** (**Y** on a controller). Pick a recipe, set the amount and press **Craft**. The ingredients are used up.
+
+      Recipes are grouped by tier, with how many you can craft beside each. A green dot means you have enough for one. A purple dot means you already own what it makes. **Pin** puts a recipe on your screen with how many of each ingredient you have.
+  - title: Kinds of recipe
+    text: |
+      Every crafted item's page lists its full recipe.
+    table:
+      columns: [Tier, What it takes, Example]
+      rows:
+        - ["<tier>8</tier>", "Several copies of one item", "3 [[item:140]] make a [[item:215]]"]
+        - ["<tier>10</tier>", "Two or three different <tier>6</tier> items", "5 [[item:40]] and 3 [[item:208]] make a [[item:219]]"]
+        - ["<tier>18</tier>", "Many different items from different tiers", "[[item:500]]"]
+    show: { tier: 18 }
+  - title: Shiny recipes
+    text: |
+      Turn on the **Shiny** switch to see shiny recipes. A shiny recipe takes 3 of the regular crafted item plus the shiny of each ingredient. For example, 3 [[item:215]] and 1 [[item:141]] make a [[item:216]].
+  - title: Keeping crafted items
+    text: |
+      Crafted items stay when you reincarnate. When you ascend, <tier>8</tier> and <tier>10</tier> items are lost and <tier>18</tier> items are kept. Shiny Evolution and Shiny Fusion items wait in escrow until you get their original again. Check **Asc. Safe** on an item's Index card to be sure.
+  - title: Salvage
+    text: |
+      The broken-down minecart at Carl's Garage salvages <tier>6</tier> items into Reincarnites: 1 each, or 2 for the rarer ones. You always keep one of each item.
+
+      A shiny crafted item salvages back into its shiny ingredients, for 50 Cosmite each. Reincarnites stop at your cap, and anything that would go over stays in your inventory.
+
+      **Salvage All** salvages everything ascending would, after asking you to confirm. It leaves one of each and anything placed on your base.
+  - title: Reroll
+    text: |
+      The man at Carl's Garage rerolls items. A reroll trades one copy of an item for a choice of three from the pool it rolls from. **Could Roll Into** shows that pool before you pay.
+
+      Press **Keep** on the one you want, or **Reroll** for three new ones at the same price. You can only reroll an item you could already roll on your current life or ascension. A shiny only rerolls into other shinies, and <tier>19</tier> items can't be rerolled.
+    table:
+      columns: [Item, Reroll cost]
+      rows:
+        - ["<tier>6</tier>", "4 to 8 Reincarnites"]
+        - ["<tier>7</tier>", "20 to 40 Reincarnites"]
+        - ["<tier>12</tier>", "250 Reincarnites"]
+        - ["<tier>13</tier>", "500 Reincarnites"]
+        - ["<tier>20</tier>", "500 Reincarnites"]
+related: [shinies, ascension, reignition, collection]

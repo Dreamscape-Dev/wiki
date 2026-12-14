@@ -1,0 +1,20 @@
+tag: Candy Processor
+summary: |
+  A processor for Halloween candy. It took candy for candy orders. Money ore sent into it sells for $0.
+sections:
+  - title: How it works
+    text: |
+      During the [[event:halloween-2026|Halloween Event]], a candy processor checked each candy against your order. A candy that matched came back out for you to carry to your booth. Better processors made the order pay more Candy.
+    table:
+      columns: [Processor, Order bonus]
+      rows:
+        - ["[[item:540]]", "x1"]
+        - ["[[item:541]]", "x1.25"]
+        - ["[[item:542]]", "x1.5"]
+  - title: Keep your lines apart
+    text: |
+      Money ore sent into a candy processor sells for **$0**. Candy sent into a regular processor sells for $0 too.
+  - title: Since the event ended
+    text: |
+      The Halloween Event ended on Nov 21, 2026, and there are no orders now. A candy processor still takes candy, but it earns nothing.
+related: [Candy Mine, Candy Step]

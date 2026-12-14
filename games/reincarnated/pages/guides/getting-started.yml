@@ -1,0 +1,73 @@
+title: Getting started
+category: Basics
+order: 1
+intro: |
+  Build a factory that turns ore into money, then reincarnate to start over stronger. This is how your first life goes.
+sections:
+  - title: How it works
+    text: |
+      Your base is where you build, and every item on it does one job:
+
+      - **Droppers** make ore.
+      - **Conveyors** carry it.
+      - **Upgraders** raise its value as it passes.
+      - **Processors** sell it, and its value goes to your money.
+
+      Spend that money on better items. Once you have enough, you reincarnate: your base is cleared, and the next life starts stronger.
+    show:
+      items: [4, 1, 2, 3]
+  - title: Your first line
+    text: |
+      Every life starts with **$250**. Press **E** to open your inventory. In your first life it lists the whole shop, and each item's price comes out of your money as you place it.
+
+      - Place a [[item:4]] for $50. It drops a $2 ore every second.
+      - Lay [[item:1]]s where its ore lands. Turn on **Direction Guide** on the placement bar to see where that is. Conveyors are free.
+      - End the line with a [[item:3]] for $50. It sells each ore at x1.
+      - Put a [[item:2]] into the line for $125. It adds $2 to every ore that passes through it.
+
+      Ore only rests on conveyors. If it lands on an item's body or misses the line, it falls to the floor and is lost. See [[guide:placing-items]] for every placing key.
+    callout:
+      title: Trying things costs nothing
+      text: Remove an item you bought with money and it sells back for exactly what you paid. Try a layout, and change your mind for free.
+  - title: Grow your income
+    text: |
+      Under the **ORE LIMIT** bar at the top of your screen is your income: money per second over the last 10 seconds. To push it up:
+
+      - Add more droppers to the line.
+      - Swap items for better ones: sell the old one, then place the new one.
+      - Put adders like the [[item:2]] before multipliers. See [[guide:upgraders]].
+      - Use each upgrader as often as its [[guide:use-limit|Use Limit]] allows.
+
+      The bar itself counts the ores on your base. While it's full, your droppers stop.
+  - title: Reincarnate
+    text: |
+      Once you have enough money, open **Progression** (**C**) and press **Reincarnate**. The price goes up every life.
+
+      Your base is cleared, your money goes back to $250 and the shop items you bought are taken away. Everything else goes back to your inventory. Every life also pays a new Reincarnation item and a **Reincarnite**. See [[guide:reincarnating]].
+  - title: Upgrades
+    text: |
+      Reincarnites buy permanent upgrades in the **Upgrades** menu (**T**). Reincarnating and ascending never take them away. Buy **Unlock Upgrades** for $1QN to start.
+  - title: Getting help
+    text: |
+      - **Smart Fella** walks laps around your base, and only you can see him. Talk to him, or press the guide button in the top bar, to open his guide to the game.
+      - Once you have $5M, he offers to build your first loop with you, and pays for the pieces.
+      - Right-click an item in your inventory for its **Index card**: what it does, its numbers and its item tags.
+      - New accounts start with a short walkthrough of a first build. You can skip it.
+  - title: Keys
+    text: |
+      Every menu also has a button on your screen. Change any key in **Settings** > **Controls**.
+    table:
+      columns: [Menu, Keyboard, Controller]
+      rows:
+        - ["Inventory", "E", "X"]
+        - ["Progression", "C", "D-pad left"]
+        - ["Upgrades", "T", "D-pad right"]
+        - ["Boxes", "B", "RB"]
+        - ["Collection", "V", "D-pad down"]
+        - ["Blueprints", "L", "LT"]
+        - ["Premium", "P", "LB"]
+        - ["Challenges", "Y", "Not set"]
+        - ["Daily Gift", "G", "Not set"]
+        - ["Rewards", "H", "Not set"]
+        - ["Settings", "X", "Not set"]
+related: [placing-items, money, upgraders, reincarnating]

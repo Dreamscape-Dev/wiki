@@ -1,0 +1,20 @@
+tag: Base Upgrade
+summary: |
+  When this processor sells the right ore, every ore you have out is upgraded once.
+sections:
+  - title: How it works
+    text: |
+      [[item:111]] is a processor. When it sells an ore that carries the **Luminium** mark, every ore you have out gets **x5**.
+
+      Each ore gets this upgrade only once, however many marked ores you sell. Ores that drop later get it from the next marked ore.
+  - title: The Luminium mark
+    text: |
+      Only ores from a [[tag:Luminium]] dropper carry the mark: [[item:145]] and its shiny [[item:146]]. The shiny's mark is stronger, and the x5 is multiplied by it.
+
+      [[item:112]], the processor's shiny, has a bigger multiplier than x5.
+lists:
+  - title: Marking your ores
+    items:
+      - { item: 145, note: "Its ores carry the Luminium mark" }
+      - { item: 146, note: "Its ores carry a stronger Luminium mark" }
+related: [Luminium]

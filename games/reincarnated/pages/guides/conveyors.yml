@@ -1,0 +1,73 @@
+title: Conveyors
+category: Items
+order: 5
+intro: |
+  Conveyors carry ore from your droppers, through your upgraders, to a processor. Every conveyor in the shop is free.
+sections:
+  - title: How conveyors work
+    text: |
+      Turn on **Conveyor Arrows** on the placement bar to see which way each conveyor runs.
+
+      - Ore only rests on conveyors and rails. Ore that lands on an item's body falls through to the floor.
+      - An ore rides one conveyor at a time: the one under its center. Balancing ore across two conveyors doesn't work.
+      - The **Conveyor Speed** upgrade makes every conveyor up to 20% faster.
+  - title: Three heights
+    text: |
+      Conveyors carry ore at three heights: **ground**, **raised** and **soaring**. An item only catches ore at the height it was built for, so the [[item:75]] sells ore off a raised conveyor.
+
+      Ramps join the levels:
+
+      - The [[item:10]] goes from ground to raised.
+      - The [[item:9]] goes from ground to soaring.
+      - The [[item:39]] goes from raised to soaring.
+    show:
+      items: [1, 35, 36, 10, 9, 39]
+  - title: Teleporters
+    text: |
+      Ore that drops into a **Sender** comes out of a **Receiver** of the same color, anywhere on your base, moving the way the receiver faces. It keeps its value and its use counts.
+
+      - Six color sets are free in the shop.
+      - Many senders can feed one receiver. With two receivers of one color, each ore picks one at random.
+      - A sender with no receiver of its color just sells the ore at x1.
+
+      Some teleporters upgrade ore as well, like the [[item:107]]. Their Index card says **Upgrade Limit**: they move the ore every time, and only the upgrade is limited. See [[guide:use-limit]].
+    show:
+      items: [55, 54, 57, 56, 59, 58, 61, 60, 63, 62, 65, 64]
+  - title: Loops
+    text: |
+      Your upgraders can only touch each ore so many times. A loop sends ore from a sender back onto its receiver, so it passes the same upgraders lap after lap.
+
+      Capgraders are best here: they don't count uses, so they keep working every lap until their cap. See [[guide:upgraders]]. A **Value Filter** or **Lap Counter** decides when ore leaves for your main line. A loop usually needs two teleporter colors: one to send ore around again, and one to send it out.
+
+      The first time you have $5M and no loop, Smart Fella offers to build one with you, and pays for the pieces.
+    show:
+      items: [55, 54, 21, 37]
+  - title: Value Filter
+    text: |
+      A Value Filter checks each ore's value and throws the ones that match out of its side. Use its prompt to set it:
+
+      - **Value** is the amount to check against. You can type 5M, 2.5B or 1e15.
+      - **Mode**: **Greater** throws out ores worth at least the Value, and **Less** the ones worth at most.
+
+      The (Right) one throws to the right, and the (Left) one to the left. In a loop, put the exit sender at its side and the loop sender straight ahead, and raise the Value as your ore gets better. The [[item:286]] shows the best value that went over it, which helps you pick one.
+    show:
+      items: [37, 38, 286]
+  - title: Lap Counter
+    text: |
+      A Lap Counter counts each ore's passes. Once an ore has passed it the number of times set in **Passes**, from its prompt, it's thrown out of the side. At 2, an ore leaves on its third pass. Set Passes to your loop upgraders' Use Limit.
+
+      Set its **Mode** to **Inverted** for the opposite: ores are thrown out of the side until they've made that many passes, then carry on.
+    show:
+      items: [385, 386]
+  - title: Ore Gate and Ore Stopper
+    text: |
+      - The [[item:15]] stops ore from passing while it's closed. Use its prompt to open or close it.
+      - The [[item:405]] holds each ore still for a set number of **Seconds**, then lets it go. Set it from its prompt. A new one is set to 0.
+    show:
+      items: [15, 405]
+  - title: Every shop conveyor
+    text: |
+      The shop's conveyors, ramps, walls, teleporters and loop tools are all free, so build as many as you need.
+    show:
+      tier: 4
+related: [upgraders, use-limit, processors, placing-items]

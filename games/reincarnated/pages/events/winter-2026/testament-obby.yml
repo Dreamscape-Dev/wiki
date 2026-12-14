@@ -1,0 +1,45 @@
+title: "Speedrun Challenge"
+intro: |
+  The Speedrun Challenge is an obby course in the sky, reached from [[event:winter-2026/workshop|Santa's Workshop]]. Finish it to win the [[item:211]], then beat your best time to make it stronger.
+sections:
+  - title: "Getting there"
+    text: |
+      Walk into the **Obby Portal** in Santa's Workshop. Its sign reads "Speedrun Challenge: win it for an item!" You land on a pad at the start of the course.
+      - After your first finish, a Speedrun marker floats over the Obby Portal. Click it to go straight there.
+      - The course still counts as the workshop. Its buttons stay on screen, and **Leave** or **My Plot** ends your run.
+      - Gift Storm gifts don't fall on the course.
+  - title: "The run"
+    text: |
+      - On the pad you walk slowly, so you don't run off the edge.
+      - Run through the glowing **Speedup** gate. Your speed jumps to 64 and a clock starts at the top of your screen.
+      - Touching a glowing brick, or falling off, puts you back on the pad with the clock cleared.
+      - On the last spiral, platforms shake when you step on them and drop a couple of seconds later. They come back after a few seconds.
+      - The **Finish** portal stops the clock and shows your time and your best. A few seconds later you're back at the Obby Portal.
+      - To leave early, use the "Return to Christmas Event" portal beside the pad.
+  - title: "The prize"
+    text: |
+      Your first finish gives you the [[item:211]]. You can only win it once, and later finishes just record your time.
+
+      If you've owned a Testament of Skill before, your first finish pays 250 Cosmite instead.
+
+      The Testament of Skill is x2.4, and its [[tag:Skill Scaling]] adds more the faster your best time is. In between the times below, the bonus rises evenly. Its Index page shows your current bonus and your best time.
+    table:
+      columns: ["Your best time", "Skill Scaling", "In all"]
+      rows:
+        - ["1:00 or faster", "x2", "x4.8"]
+        - ["1:30", "x1.5", "x3.6"]
+        - ["2:00 or slower, or no finish yet", "x1", "x2.4"]
+    show: { items: [211] }
+  - title: "Race your ghost"
+    text: |
+      After you set a new best time, a pale see-through copy of you runs that same run beside you every time you play.
+      - It sets off as you pass the Speedup gate, follows your path at your pace, and waits at the finish if it gets there first.
+      - You run straight through it. It can't block or push you.
+      - Only you see your ghost.
+      - Only your best run is kept, in your save. A new best replaces it.
+
+      Once you have a ghost, a **Ghost: On / Off** button shows under the clock while you stand on the pad. Off only hides it: a new best is still recorded. It's back On each time you join.
+  - title: "The leaderboard"
+    text: |
+      A board with a crown on top stands beside the Obby Portal. It shows the 10 best times of all players. A new best of yours shows up on it within about 20 seconds.
+related: [workshop, talking-tree, collection-challenge]

@@ -1,0 +1,12 @@
+{
+  // The wiki: static files only, so no request ever runs Worker code.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "dreamscape-wiki",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist/wiki",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "routes": [{ "pattern": "wiki.dreamscape-dev.com", "custom_domain": true }]
+}

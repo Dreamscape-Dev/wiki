@@ -1,0 +1,23 @@
+title: Collection
+category: Systems
+order: 4
+intro: |
+  The Collection is an album of every item you've found. Press **V** to open it.
+sections:
+  - title: The album
+    text: |
+      The Collection has a card per tier. A finished tier gets a gold edge, and the bar at the top is your progress across all of them.
+
+      Inside a card, items you haven't found are darkened. A green dot means the item is in your inventory, and a purple one means it's in escrow.
+
+      An item stays in your Collection once you've had it, even after you salvage it, craft with it or lose it. Shinies count as items of their own.
+  - title: Searching
+    text: |
+      The search bar finds items across every tier, with the results grouped by tier.
+  - title: Rare items
+    text: |
+      The rarest items stay hidden until the **Fate's Favour** upgrades let you roll them. Then they show as a "?" until you find one.
+  - title: Items that read your Collection
+    text: |
+      Some items get stronger the more of the Collection you've found, like [[item:486]]. See [[tag:Collection Reaction]].
+related: [crafting, boxes, shinies, reincarnating]

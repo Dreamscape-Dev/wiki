@@ -1,0 +1,27 @@
+tag: Cleanse
+summary: |
+  A Cleanse removes harmful effects from ores before they do their damage. Each item lists what it cleanses: Fire, Poison or both.
+sections:
+  - title: How it works
+    text: |
+      When an ore passes an item with Cleanse, every effect on the item's list is taken off the ore. A cleansed Fire or Poison can't destroy the ore anymore.
+
+      It removes every copy of that effect, however many items put it there.
+  - title: Use Limits don't stop it
+    text: |
+      The Cleanse happens before the item checks its Use Limit. So it works every time the ore passes, even after the item has stopped upgrading that ore.
+  - title: What it doesn't do
+    text: |
+      - It doesn't shield the ore. An effect that lands after the Cleanse works as usual.
+      - It doesn't remove effect tags. A cleansed ore keeps its Fired and Poisoned tags.
+      - Value a Poison already took stays lost.
+  - title: Placing it
+    text: |
+      Items that react to an effect, like [[item:104]] for Fire, only pay while the effect is on the ore. Put them before your Cleanse, not after.
+lists:
+  - title: Other ways to deal with harmful effects
+    items:
+      - { item: 551, note: "Eats Poison, Fire, Weaken and Overload, and pays x3" }
+      - { item: 164, note: "Eats up to 5 Fires over 60s, x2 for each" }
+      - { item: 441, note: "Freezes ores for 5s, blocking up to 3 Fires" }
+related: [Fire, Poison, Blood Consumption, Freeze, Hungry Pyre]

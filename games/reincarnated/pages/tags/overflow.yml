@@ -1,0 +1,15 @@
+tag: Overflow
+summary: |
+  An extra multiplier that keeps rising, then boils over and starts again. When an ore is sold decides what it gets.
+sections:
+  - title: How it works
+    text: |
+      [[item:580]] adds an extra multiplier on top of its own. It rises steadily from x1 to **x10** over **20 seconds**, then drops back to x1 and rises again.
+
+      An ore gets whatever the multiplier is at the moment it's sold.
+
+      The cycle runs on the server's clock, so every Overflowing Cauldron is on the same beat. Its Index card shows the multiplier at the moment you opened the card.
+  - title: Using it
+    text: |
+      Ores sold just before the boil-over get close to x10. Ores sold just after it get almost nothing extra. A steady stream of ores averages out to about x5.5.
+related: [Time Reaction, Item Age Reaction]

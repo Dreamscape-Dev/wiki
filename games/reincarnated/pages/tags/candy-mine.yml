@@ -1,0 +1,13 @@
+tag: Candy Mine
+summary: |
+  A candy dropper from the Halloween Event's candy kit. It drops candy instead of money ore.
+sections:
+  - title: How it works
+    text: |
+      [[item:537]], [[item:538]] and [[item:539]] drop candy: Candy Corn, Foam Mushites and Grimgummy. Candy is worth $0. Regular upgraders leave it alone, and a regular processor sells it for nothing.
+
+      Candy only works with the rest of the candy kit: the [[tag:Candy Step]] items, then a [[tag:Candy Processor]].
+  - title: Since the event ended
+    text: |
+      During the [[event:halloween-2026|Halloween Event]], candy lines filled candy orders for Candy. The event ended on Nov 21, 2026, and there are no orders now. The droppers still drop candy, but a candy line earns nothing.
+related: [Candy Step, Candy Processor]

@@ -1,0 +1,30 @@
+tag: Gift
+summary: |
+  Gifts are decorations that open into other items. Place one on your base and open it to get what's inside. You keep the gift.
+sections:
+  - title: Opening a gift
+    text: |
+      Place the gift on your own base and hold its **Open** prompt. You get one of each item inside, and the gift stays where you placed it.
+
+      - Each copy of a gift you own opens **once**. Own two of the same gift and you can open it twice.
+      - Selling, salvaging or crafting away what came out doesn't let you open the gift again. Getting another copy of the gift does.
+      - You keep your gifts through Reincarnation and Ascension.
+
+      A gift's Index card lists what's inside under **Opens Into**, and shows how many of your copies are left to open. Before a gift's opening date, the card shows when it opens instead, and what's inside stays a secret.
+  - title: The Halloween gifts
+    text: |
+      The ten Halloween gifts were sold in the Halloween shop during the Halloween Event (Oct 31 to Nov 21, 2026). They could be opened from **Nov 14, 2026**.
+    table:
+      columns: [Gift, Opens into]
+      rows:
+        - ["[[item:554]]", "[[item:587]]"]
+        - ["[[item:555]]", "[[item:588]]"]
+        - ["[[item:556]]", "[[item:589]]"]
+        - ["[[item:557]]", "[[item:590]] and [[item:591]]"]
+        - ["[[item:558]]", "[[item:592]]"]
+        - ["[[item:559]]", "[[item:593]]"]
+        - ["[[item:560]]", "[[item:594]]"]
+        - ["[[item:561]]", "[[item:595]]"]
+        - ["[[item:562]]", "[[item:596]]"]
+        - ["[[item:563]]", "[[item:597]]"]
+related: [Item Grant, Mysterious Collisions, Rougher Times, Spider Spires, Skeletal Imbuement, Amalgamate]

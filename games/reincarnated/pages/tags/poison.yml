@@ -1,0 +1,57 @@
+tag: Poison
+summary: |
+  Items with Poison make ores lose value over a few seconds, and then **destroy** them. A poisoned ore has to be sold or cleansed before the poison runs out.
+sections:
+  - title: How it works
+    text: |
+      A Poison has up to three numbers: how much of its value the ore keeps, how long it takes to lose the rest, and a wait before it starts.
+
+      On [[item:42]] it reads: ores lose **50%** of their value over **10s**, starting after **2s**, and are then destroyed.
+
+      - The value drains in small steps, four times a second. An ore sold halfway through has lost only part of it.
+      - When the wait and the drain are both over, the ore is destroyed.
+      - An ore sold before then is sold as normal. Nothing else happens to it.
+  - title: Stacking
+    text: |
+      Poisons stack. An ore poisoned twice loses value to both at once, and the first one to run out destroys it.
+  - title: Poisoned effect tags
+    text: |
+      A poisoned ore also gains **Poisoned** effect tags, one for every second of the poison: **+10** for a 10-second Poison. Items that count effect tags count these too.
+column: { label: Lasts, param: 2, suffix: s }
+lists:
+  - title: Curing it
+    text: |
+      A [[tag:Cleanse]] that lists Poison takes it off before it destroys the ore. It works even when the item's **Use Limit** turns the ore away. Value the ore already lost stays lost.
+    items:
+      - { item: 80, note: "Cleanses Fire and Poison" }
+      - { item: 250, note: "Cleanses Fire and Poison" }
+      - { item: 251, note: "Cleanses Fire and Poison" }
+      - { item: 269, note: "Cleanses Fire and Poison" }
+      - { item: 334, note: "Cleanses Fire and Poison" }
+      - { item: 435, note: "Cleanses Fire and Poison" }
+      - { item: 489, note: "Cleanses Fire and Poison" }
+      - { item: 503, note: "Cleanses Fire and Poison" }
+      - { item: 653, note: "Cleanses Fire and Poison" }
+      - { item: 654, note: "Cleanses Fire and Poison" }
+      - { item: 333, note: "Cleanses Poison" }
+  - title: Surviving it
+    text: |
+      The destroy at the end can be stopped like any other.
+    items:
+      - { item: 592, note: "A 50% chance to shrug it off, up to 3 times per ore" }
+      - { item: 236, note: "Blocks 3 destroys" }
+      - { item: 237, note: "Blocks 4 destroys" }
+      - { item: 443, note: "Blocks 1 destroy, but the ore keeps only 25% of its value" }
+      - { item: 123, note: "Its ores can't be Poisoned at all" }
+  - title: Items that react to Poison
+    items:
+      - { item: 346, note: "x2 more if the ore is Poisoned as it passes" }
+      - { item: 238, note: "Counts Poisoned effect tags toward its bonus" }
+      - { item: 239, note: "Counts Poisoned effect tags toward its bonus" }
+      - { item: 123, note: "Its ores gain x2 the first two times Poison tries to land" }
+      - { item: 497, note: "Its ores gain +30% every time Poison tries to land" }
+      - { item: 184, note: "Its ores lose 20% every time Poison tries to land" }
+      - { item: 185, note: "Its ores lose 15% every time Poison tries to land" }
+      - { item: 242, note: "Its ores lose 20% every time Poison tries to land" }
+      - { item: 243, note: "Its ores lose 10% every time Poison tries to land" }
+related: [Weaken, Fire, Overload, Cleanse, Rougher Times, Effect Affinity]

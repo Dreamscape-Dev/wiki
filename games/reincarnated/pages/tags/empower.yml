@@ -1,0 +1,32 @@
+tag: Empower
+summary: |
+  Empowered ores grow in value over a few seconds, a little at a time, until they reach the full multiplier.
+sections:
+  - title: How it works
+    text: |
+      An item with Empower has a multiplier and a time. The ore gains the multiplier bit by bit over that time, in small steps four times a second. Some items wait a few seconds before the growth starts.
+
+      If the ore is sold before the time is up, it only keeps what it has gained so far. To get the full multiplier, give the ore time to grow before it reaches your processor.
+  - title: Stacking
+    text: |
+      Every Empower runs on its own. An ore that passes two Empower items grows from both at once.
+  - title: Empowered effect tags
+    text: |
+      Each Empower gives the ore 1 **Empowered** effect tag per second it lasts. A 30 second Empower gives 30. See [[tag:Effect Tag Count Reaction]].
+  - title: Finishing it early
+    text: |
+      [[item:612]] set to Fast Forward finishes every Empower on the ore at once, so the ore gets the full multiplier right away.
+column: { label: Grows over, param: 2, suffix: s }
+lists:
+  - title: Items that react to Empower
+    items:
+      - { item: 242, note: "Its ores pay x1.1 each time they're Empowered" }
+      - { item: 243, note: "Its ores pay x1.1 each time they're Empowered" }
+  - title: Other ways to Empower
+    items:
+      - { item: 658, note: "Empowers burning ores: x2 over 5s" }
+      - { item: 449, note: "1 in 3 ores: x1.5 over 10s" }
+      - { item: 667, note: "1 in 3 ores: x3 over 10s" }
+      - { item: 589, note: "1 in 6 ores: x5 over 6s" }
+      - { item: 607, note: "Its yellow roll: x5 over 10s" }
+related: [Weaken, Growth, Effect Tag Count Reaction, Axis of Time, Shadowflame]

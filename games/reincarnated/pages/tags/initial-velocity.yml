@@ -1,0 +1,14 @@
+tag: Initial Velocity
+summary: |
+  These droppers shoot their ores out instead of letting them fall.
+sections:
+  - title: How it works
+    text: |
+      Each ore leaves the dropper with an extra push in the direction the dropper points: **40 studs per second** on [[item:142]], and **160** on [[item:505]] and its shiny.
+
+      The push only changes where the ore goes. It doesn't change the ore's value.
+  - title: Using it
+    text: |
+      Aim the dropper at a belt or an upgrader farther away, and the ore flies there instead of dropping straight down.
+column: { label: Studs/s, param: 1 }
+related: [Set Item Directional Velocity, Tailwind]

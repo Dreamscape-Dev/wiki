@@ -1,0 +1,12 @@
+tag: Pretty Pink Princess
+summary: |
+  Placing an item with Pretty Pink Princess dresses your character up as a princess. It doesn't change your ores.
+sections:
+  - title: How it works
+    text: |
+      When you place [[item:430]], a fairy dust sound plays and your character is dressed in four accessories: a hat, one at the waist and one on each shoulder.
+
+      The outfit is only a look. The item upgrades ores with its own multiplier, like any other upgrader.
+  - title: Turning it off
+    text: |
+      Don't want the outfit? Turn off **Item Effects on You** in Settings. Turn it back on and the outfit comes back.

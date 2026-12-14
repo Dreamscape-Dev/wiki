@@ -1,0 +1,18 @@
+tag: Pass Scaling
+summary: |
+  An upgrader with Pass Scaling gets stronger with every ore it upgrades, up to a cap. The count starts when you place it.
+sections:
+  - title: How it works
+    text: |
+      The item starts at its own multiplier. Every ore it upgrades adds a fixed step to that, until it reaches its cap.
+
+      On [[item:659]] the step is **+0.5** for every ore, from x2 up to **x6**. Its first ore gets x2 in all, the second x2.5, the third x3, and every ore from the ninth on gets x6.
+  - title: What counts
+    text: |
+      - Only ores it actually upgrades count. An ore turned away by its **Use Limit** adds nothing.
+      - Each placed copy keeps its own count.
+    callout:
+      title: Leave it placed
+      text: |
+        The count starts over at zero when you pick the item up, load a blueprint with it, or leave the game. Once it reaches the cap, leave it where it is.
+related: [Soul Toll, Stepped Upgrades, Stuffing Scaling]

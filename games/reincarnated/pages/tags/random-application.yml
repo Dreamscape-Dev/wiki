@@ -1,0 +1,17 @@
+tag: Random Application
+summary: |
+  An item with Random Application rolls one of several effects for each ore it upgrades. Every outcome is as likely as the others.
+sections:
+  - title: How it works
+    text: |
+      Each time the item upgrades an ore, it rolls once. The ore takes on that outcome's color and gets its effect, on top of the item's own multiplier.
+  - title: Outcomes
+    text: |
+      Each item has its own list.
+    table:
+      columns: [Item, Outcomes]
+      rows:
+        - ["[[item:449]]", "[[tag:Fire]] for 8s, a [[tag:Freeze]] for 5s, or [[tag:Empower]] x1.5 over 10s"]
+        - ["[[item:589]]", "x4, Empower x5 over 6s, a random x0.5 to x5, a Freeze for 5s, [[tag:Weaken]] to 50% over 6s, or Fire for 6s"]
+        - ["[[item:667]]", "A Freeze for 5s, Weaken to 50% over 2s, or Empower x3 over 10s"]
+related: [Placement Roll, Random Multiplier, Chance]

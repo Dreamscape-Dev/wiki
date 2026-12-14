@@ -1,0 +1,10 @@
+tier: 13
+intro: |
+  Shiny Ascension items are the shiny versions of Ascension items, with a x1.2 shiny bonus.
+howToGet: |
+  Each ascension has a 1 in 20 chance to give a Shiny Ascension instead of a regular one. The **Shiny Asc. Chance** upgrade raises that to 1 in 16.
+sections:
+  - title: Keeping them
+    text: |
+      They stay when you reincarnate and when you ascend.
+related: [12, 7]

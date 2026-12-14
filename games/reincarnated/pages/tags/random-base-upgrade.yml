@@ -1,0 +1,16 @@
+tag: Random Base Upgrade
+summary: |
+  An item with Random Base Upgrade boosts a random ore on your base each time it works. Each ore can only take so many of these boosts.
+sections:
+  - title: How it works
+    text: |
+      Each time the item upgrades or sells an ore, it picks one of your ores at random and multiplies it. It can be any ore you have out, not just the one at the item.
+
+      Each item caps how many times one ore can be boosted. [[item:278]] gives **x1.1**, up to **10** times per ore.
+  - title: Shared caps
+    text: |
+      Items count their boosts under a name, and items with the same name share the count. [[item:238]] and its shiny [[item:239]] share one: a boost from either counts toward both. [[item:238]] stops at 5 and [[item:239]] at 6.
+
+      Each boost is also an effect tag on the ore, so it counts for items that count effect tags.
+column: { label: Max per ore, param: 3 }
+related: [Effect Tag Count Reaction]

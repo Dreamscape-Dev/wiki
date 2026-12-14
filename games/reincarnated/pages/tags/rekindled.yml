@@ -1,0 +1,19 @@
+tag: Rekindled
+summary: |
+  Rekindled items are the Reignited items that a [[tag:Phoenix Flame]] boosts. While a Phoenix Flame item is placed, they multiply their ores by its number.
+sections:
+  - title: How it works
+    text: |
+      With no Phoenix Flame item placed, Rekindled does nothing. With one placed, the item multiplies its ores by the strongest flame on your base.
+
+      - [[item:497]], a dropper, gives it to each ore it drops.
+      - [[item:507]], an upgrader, gives it with each upgrade it makes. Its **Use Limit** caps it too.
+      - [[item:491]], a processor, gives it when it sells the ore.
+
+      Their shinies work the same way.
+lists:
+  - title: Items that boost it
+    items:
+      - { item: 496, note: "The Phoenix Flame item" }
+      - { item: 598, note: "Its shiny: the flame grows with your shiny bonus" }
+related: [Phoenix Flame]

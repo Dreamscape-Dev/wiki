@@ -1,0 +1,41 @@
+title: Retro Event
+dates: { start: 2026-05-15, end: 2026-08-12 }
+summary: |
+  A retro-themed event. You earned Rocoins and spent them in the Retro Shop on seven new items. Lucky Blocks joined two weeks in, and summer items filled the boxes.
+currencies:
+  - name: Rocoins
+    text: |
+      Earned by reincarnating and from crates, and spent in the Retro Shop. Lucky Blocks could hold Rocoins too.
+sections:
+  - title: The Retro Shop
+    text: |
+      The Retro Shop sold these seven items for Rocoins. From May 31, 2026, it also sold Reincarnation Lucky Blocks.
+    show: { items: [413, 414, 415, 416, 417, 418, 419] }
+  - title: Lucky Blocks
+    text: |
+      From May 29, 2026, Lucky Blocks dropped around your base like crates. They also spawned when you ascended, and every so often when you reincarnated. Six new items came out of them. See [[event:retro-2026/lucky-blocks]].
+    show: { items: [426, 427, 428, 429, 430, 431] }
+  - title: Summer boxes
+    text: |
+      On May 16, 2026, three summer items replaced the Easter ones in the boxes: [[item:422]] as the Sacred, and [[item:423]] and [[item:424]] as Collectibles. On Jul 2, 2026, [[item:432]] joined them as a Sacred for the Fourth of July.
+    show: { items: [422, 423, 424, 432] }
+  - title: Timeline
+    text: |
+      The key dates of the event.
+    table:
+      columns: [Date, What happened]
+      rows:
+        - ["May 15, 2026", "The Retro Event began, and the [[event:easter-2026|Easter Event]] ended."]
+        - ["May 16, 2026", "The Rocoin crate went from 50 Rocoins to 150. Summer items replaced the Easter ones in the boxes."]
+        - ["May 29, 2026", "Lucky Blocks started dropping, with six new items."]
+        - ["May 31, 2026", "Reincarnation Lucky Blocks went on sale in the Retro Shop."]
+        - ["Jul 2, 2026", "Patriotic Pyrotechnic Cake joined the boxes."]
+        - ["Aug 12, 2026", "The Retro Event ended. Leftover Rocoins could still be spent until the next update."]
+        - ["Oct 17, 2026", "The Reignited Update came out, and leftover Rocoins could no longer be spent."]
+  - title: What's left now
+    text: |
+      The Retro Shop is gone, so Rocoins have nothing left to buy.
+      - Lucky Blocks no longer drop.
+      - None of these items are in the boxes now. [[item:422]] and [[item:432]] are Sacreds, so a [[box:Sacred]] can give them if you haven't collected them yet.
+      - A [[event:winter-2026/gift-storm|Wishing Star]] can grant any of these items.
+pages: [lucky-blocks]

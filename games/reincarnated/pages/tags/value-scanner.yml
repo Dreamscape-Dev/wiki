@@ -1,0 +1,9 @@
+tag: Value Scanner
+summary: |
+  A Value Scanner shows the value of the ores that pass it. It's a tool for checking your line, and it doesn't change the ores.
+sections:
+  - title: How it works
+    text: |
+      [[item:286]] is a conveyor with a display. It shows the value of the last ore that crossed it, and the highest value it has seen.
+
+      Put it at the end of your line, just before your processor, to see what your ores are worth by then.

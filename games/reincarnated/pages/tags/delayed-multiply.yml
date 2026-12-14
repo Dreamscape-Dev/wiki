@@ -1,0 +1,22 @@
+tag: Delayed Multiply
+summary: |
+  A multiplier that lands a few seconds after the ore passes, as long as the ore is still around.
+sections:
+  - title: How it works
+    text: |
+      When an ore passes an item with Delayed Multiply, a timer starts. When it runs out, the ore is multiplied. If the ore is sold or destroyed first, that multiplier is lost.
+
+      The ore gets the item's own value right away, as usual.
+    table:
+      columns: [Item, Right away, Later, After]
+      rows:
+        - ["[[item:257]]", "x1", "x6.5", "10s"]
+        - ["[[item:280]]", "x5.5", "x2", "15s"]
+        - ["[[item:294]]", "x1", "x3", "15s"]
+        - ["[[item:302]]", "x1", "x4", "15s"]
+        - ["[[item:375]]", "x5", "x2", "15s"]
+  - title: Landing it early
+    text: |
+      [[item:612]] set to Fast Forward makes every Delayed Multiply waiting on the ore land at once.
+column: { label: Lands after, param: 2, suffix: s }
+related: [Delay, Axis of Time, Empower]

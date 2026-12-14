@@ -1,0 +1,18 @@
+tag: Vehicle
+summary: |
+  An item with Vehicle gives you something to drive. Place [[item:227]] and a forklift waits for you on its pad.
+sections:
+  - title: How it works
+    text: |
+      The forklift sits on its pad when you place the item. Only you can drive it: anyone else who gets in is stood back up.
+
+      It passes through ores and crates, and it can't hurt anyone.
+  - title: Getting it back
+    text: |
+      Press the button on the pad to bring the forklift home. It also goes back by itself when it:
+
+      - falls off the map
+      - gets more than 2,500 studs away
+      - drives onto another player's plot
+      - lies on its side for 2 seconds
+      - stays outside your plot for 90 seconds

@@ -1,0 +1,23 @@
+tag: Soul Toll
+summary: |
+  Soul Toll grows with every ore that gets **destroyed** on your base. It counts each kind of ore apart, so a dropper's ores pay for that dropper's losses.
+sections:
+  - title: How it works
+    text: |
+      From the moment you place it, the item counts the ores destroyed on your base, kept apart by the dropper they came from. When it works on an ore, it gives a bonus for the destroyed ores of that same dropper, up to a cap.
+    table:
+      columns: [Item, Bonus, Full at]
+      rows:
+        - ["[[item:491]]", "Up to x50 more when it sells the ore", "25 destroyed"]
+        - ["[[item:597]]", "Up to x25 more, once on every ore", "10 destroyed"]
+  - title: What counts as destroyed
+    text: |
+      - Ores destroyed by [[tag:Fire]], [[tag:Poison]], [[tag:Overload]], a destroy chance, or falling off your base all count.
+      - Selling an ore doesn't count.
+      - An ore that something saved from being destroyed doesn't count.
+      - The count starts over when you pick the item up.
+  - title: Abyssal Leviathan
+    text: |
+      [[item:597]] has no beam. When you place it, every ore on your main base gets its bonus once, and so does every ore that drops there after. A second Leviathan adds nothing more, but [[item:491]] still pays its own bonus on top.
+column: { label: Full at, param: 2, suffix: " destroyed" }
+related: [Static Specials, Rekindled, Tag Death Chance]

@@ -1,0 +1,51 @@
+title: "Cheer"
+intro: |
+  Cheer is the [[event:winter-2026]]'s currency. Santa pays it for every appraisal in your workshop. Spend it on Santa's 8 gifts, or trade it for Ice Chips at the fishing hole.
+sections:
+  - title: "Earning Cheer"
+    text: |
+      Fill Santa's sack in [[event:winter-2026/workshop|your workshop]] and press **Appraise**. Every appraisal pays Cheer, and Niceness too until you reach 100.
+
+      How much depends on your milestone and on how close you came to a Perfect. A full sack with no tagged gifts pays 40% of a Perfect's Cheer, and every tagged gift adds a little more, up to the milestone's target. At 100 Niceness, appraisals keep paying Milestone 5's Cheer.
+
+      Your workshop keeps making gifts wherever you are, so the sack can fill while you're on your main base.
+    table:
+      columns: ["Milestone", "From", "Full sack, no tagged gifts", "Perfect"]
+      rows:
+        - ["1", "0 Niceness", "4", "10"]
+        - ["2", "10 Niceness", "6", "15"]
+        - ["3", "25 Niceness", "8", "20"]
+        - ["4", "45 Niceness", "10", "25"]
+        - ["5", "80 Niceness", "16", "40"]
+        - ["Free play", "100 Niceness", "16", "40"]
+  - title: "Buying Cheer"
+    text: |
+      The green + by your Cheer in the Gift Shop opens six Cheer packs for Robux, from 50 to 1,000 Cheer. Each pack can also be sent as a gift to another player in your server.
+  - title: "The Gift Shop"
+    text: |
+      The **Gift Shop** tab of the Winter Event menu sells Santa's 8 gifts for Cheer, as many of each as you like. One of each costs 1,940 Cheer. They open at Christmas.
+
+      The shop is open until the event ends on Jan 8, 2027.
+    table:
+      columns: ["Gift", "Cheer"]
+      rows:
+        - ["[[item:639]]", "50"]
+        - ["[[item:640]]", "100"]
+        - ["[[item:641]]", "150"]
+        - ["[[item:642]]", "200"]
+        - ["[[item:643]]", "250"]
+        - ["[[item:644]]", "315"]
+        - ["[[item:645]]", "375"]
+        - ["[[item:646]]", "500"]
+  - title: "Trading for Ice Chips"
+    text: |
+      At the [[event:winter-2026/ice-fishing|Ice Fishing]] hole, open the fishing shop with the green + by your Ice Chips. **Trade Cheer** gives 10 Ice Chips for 1 Cheer. Trades only go one way.
+
+      Every rod and fishing upgrade together cost 111,170 Ice Chips, or 11,117 Cheer.
+  - title: "Santa's Top Elves"
+    text: |
+      The **Santa's Top Elves** board stands by Santa in the workshop. It ranks the top 10 players by all the Cheer their appraisals have paid.
+      - Spending Cheer never lowers your place.
+      - Bought and gifted Cheer don't count.
+      - The board updates every couple of minutes.
+related: [workshop, ice-fishing, gift-storm, collection-challenge]

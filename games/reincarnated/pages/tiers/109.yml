@@ -1,0 +1,10 @@
+tier: 109
+intro: |
+  Shiny Secret items are the shiny versions of Secret Reincarnation items, with a x1.1 shiny bonus. Like their originals, each one plays its own cutscene when you get it.
+howToGet: |
+  When a Secret Reincarnation item rolls, your shiny chance can turn it into its shiny, the same as any reincarnation roll. So each shiny needs what its original needs: see [[tier:108]].
+sections:
+  - title: Keeping them
+    text: |
+      They stay when you reincarnate and when you ascend.
+related: [108, 7]

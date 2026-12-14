@@ -1,0 +1,10 @@
+tier: 111
+intro: |
+  Event Shiny Evolutions are the shiny versions of Event Evolutions, with a x1.2 shiny bonus.
+howToGet: |
+  Craft them at **Carl's Garage** with the **Shiny** switch on. A shiny recipe takes 3 of the regular Event Evolution and one shiny of the item it's made from.
+sections:
+  - title: Ascending
+    text: |
+      When you ascend, they go into escrow and come back at Life 10.
+related: [110, 107, 9]

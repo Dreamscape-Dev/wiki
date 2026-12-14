@@ -1,0 +1,12 @@
+tier: 18
+intro: |
+  Conglomerations are the top crafting tier. Each recipe takes many different items from different tiers.
+howToGet: |
+  Craft them at **Carl's Garage**. Their recipes mix Reincarnation items, shinies, crafted items and Ascension items.
+
+  [[guide:crafting|Read the Crafting guide]]
+sections:
+  - title: Keeping them
+    text: |
+      They stay when you reincarnate and when you ascend.
+related: [10, 8, 12]

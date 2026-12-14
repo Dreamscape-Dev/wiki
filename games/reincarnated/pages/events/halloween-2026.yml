@@ -1,0 +1,105 @@
+title: Halloween Event
+event: halloween-2026
+dates: { start: 2026-10-31, end: 2026-11-21 }
+summary: |
+  The Glutton came to Town for Halloween. You filled candy orders, went trick or treating and played minigames to earn Candy, then spent it in the Halloween menu.
+currencies:
+  - name: Candy
+    text: |
+      The event currency. You earned it from candy orders, trick or treating and minigames, and spent it in the Halloween menu. The Daily Gift included Candy during the event, and Candy packs sold it for Robux.
+  - name: Tokens
+    text: |
+      Every door that answered while you went trick or treating gave you a Token. You spent Tokens on six trick-or-treating upgrades.
+sections:
+  - title: Candy orders
+    text: |
+      Every base had its own candy booth, and your Roblox friends turned up as customers.
+
+      To fill an order, you built a candy line: a candy dropper, then each step in the right order. The steps were melt, cool, twist, stretch, glaze and mold. If you got the order wrong, the candy spoiled.
+
+      **Tempered** candy paid double. To temper it, you melted it right before the mold and cooled it right after.
+
+      Orders got longer and paid more as you went. Climbing the 14 order milestones unlocked the full candy kit: three candy droppers, five step upgraders, four molders and three processors.
+  - title: Solar eclipse
+    text: |
+      Once an hour, every server went dark for 5 minutes. During an eclipse, two more customers queued up, so you had three orders at once. Finishing all three paid their Candy again.
+
+      The [[item:585]] reincarnation could only roll during an eclipse.
+  - title: Trick or treating
+    text: |
+      You knocked on the houses in the Town for treats, or a trick. You filled your bucket, then fed it to the Glutton for Candy.
+
+      Every door that answered gave you a Token. Tokens bought six upgrades: a bigger bag, more treats, Sugar Rush, Impatience, Lucky Doors and Sweet Tooth.
+
+      Some doors hid rare prizes. A rare trick could leave [[item:552]] behind, and a rare treat could give you [[item:553]].
+  - title: Minigames
+    text: |
+      There were three minigames. Practice runs were free. Ticket runs paid Candy, and you got a free ticket every hour.
+
+      A flawless ticket run won that minigame's prize item. The prize grew stronger with every flawless run after that.
+    table:
+      columns: [Minigame, Prize]
+      rows:
+        - ["Collect the Ingredients", "[[item:543]]"]
+        - ["Maze Escape", "[[item:544]]"]
+        - ["Pumpkin Carving", "[[item:545]]"]
+  - title: Halloween shop
+    text: |
+      The shop in the Halloween menu had three parts.
+
+      - **Gifts**: ten wrapped gifts, bought with Candy. They stayed sealed until Nov 14, 2026. After that, placing a gift opened it into what was inside. Gifts were kept through Reincarnation and Ascension.
+      - **The Trick Box**: a box of Halloween items. Opening one played a trick on you.
+      - **The Exchange**: you traded Reincarnites, Cosmite and Trick Boxes for Candy.
+  - title: Trick Box
+    text: |
+      The Trick Box held seven items: six spooky upgraders and a processor. One of the upgraders, [[item:551]], was a rare pull.
+    show: { items: [546, 547, 548, 549, 550, 580, 551] }
+  - title: Event reincarnations
+    text: |
+      Six event reincarnations rolled from Reincarnating during the event, from Life 10 to Life 250. Each had a shiny, and three of them evolve.
+    table:
+      columns: [Reincarnation, Shiny, Evolves into]
+      rows:
+        - ["[[item:566]]", "[[item:567]]", "[[item:572]] (takes 5)"]
+        - ["[[item:568]]", "[[item:569]]", "[[item:574]] (takes 3)"]
+        - ["[[item:564]]", "[[item:565]]", "[[item:570]] (takes 3)"]
+        - ["[[item:585]]", "[[item:586]]", "None"]
+        - ["[[item:578]]", "[[item:579]]", "None"]
+        - ["[[item:576]]", "[[item:577]]", "None"]
+  - title: Other new items
+    text: |
+      - **Box items**: [[item:581]], [[item:582]] and [[item:583]] were in boxes during the event.
+      - **Gifts**: the ten gifts from the shop, and the items they opened into.
+      - **Candy kit**: 15 items from the order milestones. They're kept through Ascension.
+      - **A secret item**, hidden somewhere in the event.
+  - title: Premium
+    text: |
+      - **Halloween Bundle**: 56,000 Candy, 15 Trick Boxes, [[item:164]] and [[item:583]]. You could gift it, too.
+      - **Cryptic Hills**: a base skin that jumpscared anyone who walked onto your base.
+      - **Candy packs**: Candy for Robux.
+  - title: Atmosphere
+    text: |
+      The map got a Halloween makeover, along with a Halloween loading screen, Halloween music and an intro cutscene for returning players.
+  - title: Timeline
+    text: |
+      The key dates of the event.
+    table:
+      columns: [Date, What happened]
+      rows:
+        - ["Oct 31, 2026", "The Halloween Update released and the event began, with x2 Shiny Luck to celebrate."]
+        - ["Nov 14, 2026", "The gifts opened. x2 Shiny Luck ran for 3 hours."]
+        - ["Nov 21, 2026", "The event ended at 2 PM CST, and the Thanksgiving Event began."]
+        - ["Nov 24, 2026", "The Halloween menu closed. Candy left after that was lost."]
+  - title: What's left now
+    text: |
+      The Halloween Event ended on Nov 21, 2026, when the [[event:thanksgiving-2026|Thanksgiving Event]] began. The Halloween menu stayed open until Nov 24, 2026, so you could spend your leftover Candy.
+
+      - The event's end didn't take any items away.
+      - The event reincarnations no longer roll.
+      - You can still evolve the event reincarnations you own at [[guide:crafting|Crafting]].
+      - A gift you never placed still opens when you place it.
+      - Cryptic Hills has left the shop, but a Wishing Star from the [[event:winter-2026|Winter Event]] can grant it.
+  - title: Event items
+    text: |
+      Every item that came from the Halloween Event.
+    show: { event: halloween-2026 }

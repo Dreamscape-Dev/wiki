@@ -1,0 +1,30 @@
+tag: Weaken
+summary: |
+  Items with Weaken make ores lose value over a few seconds. Unlike [[tag:Poison]], a weakened ore isn't destroyed afterwards.
+sections:
+  - title: How it works
+    text: |
+      A Weaken has up to three numbers: how much of its value the ore keeps, how long it takes to lose the rest, and a wait before it starts.
+
+      On [[item:436]] ores lose **50%** of their value over **10s**. The value drains in small steps, four times a second, then stays where it ended.
+
+      No item can cleanse a Weaken.
+  - title: Stacking
+    text: |
+      Weakens stack. An ore weakened twice loses value to both at once.
+  - title: Weakened effect tags
+    text: |
+      A weakened ore also gains **Weakened** effect tags, one for every second: **+10** for a 10-second Weaken. Items that count effect tags count these too.
+column: { label: Lasts, param: 2, suffix: s }
+lists:
+  - title: Items that react to Weaken
+    text: |
+      Weaken costs value, but these items turn it into a gain.
+    items:
+      - { item: 518, note: "x5 more if the ore is Weakened as it passes" }
+      - { item: 497, note: "Its ores gain +30% every time Weaken tries to land" }
+      - { item: 242, note: "Its ores gain +10% every time Weaken tries to land" }
+      - { item: 243, note: "Its ores gain +10% every time Weaken tries to land" }
+      - { item: 238, note: "Counts Weakened effect tags toward its bonus" }
+      - { item: 239, note: "Counts Weakened effect tags toward its bonus" }
+related: [Poison, Effect Reaction, Effect Affinity]

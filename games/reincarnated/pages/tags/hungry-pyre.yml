@@ -1,0 +1,26 @@
+tag: Hungry Pyre
+summary: |
+  A Hungry Pyre eats Fire. It puts out the flames on an ore for a bonus, then eats new ones for a while, up to a set number.
+sections:
+  - title: How it works
+    text: |
+      When an ore passes a Hungry Pyre item:
+
+      - All Fire already on the ore is put out. The ore gains the pyre's multiplier once for each flame eaten.
+      - For a while after, new Fire is eaten before it can land. Each one pays the multiplier again.
+
+      Each pyre can eat a set number of Fires, counting the ones it put out first. Once they're used up, Fire lands as usual.
+
+      On [[item:507]], each Fire eaten pays x2, up to 5 Fires within 60 seconds.
+  - title: Why it matters
+    text: |
+      An ore is **destroyed** when its Fire runs out. A Hungry Pyre takes the Fire away, so the ore lives and keeps the bonus.
+column: { label: Fires eaten, param: 2 }
+lists:
+  - title: Fire for it to eat
+    text: Put these before a Hungry Pyre, or after it while it's still hungry.
+    items:
+      - { item: 19, note: "Burns for 5s" }
+      - { item: 312, note: "Burns for 3.5s" }
+      - { item: 173, note: "Burns for 3s" }
+related: [Fire, Freeze, Growth, Blood Consumption, Effect Affinity, Effect Immunity]

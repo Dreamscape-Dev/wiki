@@ -1,0 +1,18 @@
+tag: Mass Force
+summary: |
+  For half a second, the ore weighs as much as a 1x1x1 Plastic block, whatever its real size.
+sections:
+  - title: How it works
+    text: |
+      [[item:273]], [[item:451]] and [[item:370]] are jump pads. As one launches an ore, it sets the ore's weight to that of a 1x1x1 Plastic block for **0.5s**. Then the ore's own weight comes back.
+
+      Jump pads launch every ore at the same speed, whatever it weighs, so the change doesn't affect the jump.
+  - title: What notices it
+    text: |
+      Only items that read an ore's density notice the change, and only if the ore reaches them within the half second.
+lists:
+  - title: Items that read density
+    items:
+      - { item: 181, note: "Up to x3, more for denser ores" }
+      - { item: 221, note: "Up to x3, more for denser ores" }
+related: [Density Reaction, Density Change, Set Item Directional Velocity]

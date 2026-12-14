@@ -1,0 +1,12 @@
+tier: 5
+intro: |
+  Cosmite items are bought with Cosmite instead of Money. Unlike shop items, they stay when you reincarnate.
+howToGet: |
+  Buy them with Cosmite in the shop. Cosmite comes from crates, the Daily Gift and the Premium shop.
+
+  Every Cosmite item except the [[item:53]] can also come out of a [[box:Basic]], [[box:Cosmic]] or [[box:Solar]]. That's the box's **Cosmite** roll.
+sections:
+  - title: Ascending
+    text: |
+      When you ascend, your Cosmite items go into escrow. They come back at Life 10.
+related: [1, 14, 23]

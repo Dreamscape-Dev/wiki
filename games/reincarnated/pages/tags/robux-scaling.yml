@@ -1,0 +1,13 @@
+tag: Robux Scaling
+summary: |
+  Robux Scaling grows with the Robux you've spent in Reincarnated, up to **+50%** at 1,000 Robux.
+sections:
+  - title: How it works
+    text: |
+      [[item:118]] multiplies ores by a bonus on top of its own multiplier. The bonus grows with the total Robux you've spent in the game: fast at first, then slower.
+    table:
+      columns: [Robux spent, Bonus]
+      rows:
+        - ["10", "+16.7%"]
+        - ["100", "+33.3%"]
+        - ["1,000 or more", "+50%"]

@@ -1,0 +1,33 @@
+tag: Noodle Bites
+summary: |
+  Boosts the ore's next five upgrades, a little more each time. The sixth upgrade eats the ore.
+sections:
+  - title: How it works
+    text: |
+      After an ore passes the item, every upgrade it gets takes a **bite**, and each bite multiplies the ore again. Only upgrades that go through count: an upgrader whose Use Limit is used up doesn't take a bite.
+
+      Five bites add up to about x7.3 on Noodle Empire and about x6.2 on Santa's Favorite Cookie.
+    table:
+      columns: [Upgrade, Noodle Empire, "Santa's Favorite Cookie"]
+      rows:
+        - ["1st", "x1.1", "x1.1"]
+        - ["2nd", "x1.3", "x1.25"]
+        - ["3rd", "x1.5", "x1.4"]
+        - ["4th", "x1.7", "x1.6"]
+        - ["5th", "x2", "x2"]
+        - ["6th", "**destroyed**", "**destroyed**"]
+  - title: Using it
+    text: |
+      Place it so each ore gets exactly five more upgrades before it's sold. The bites come on top of each upgrader's own multiplier.
+
+      [[item:611]], the shiny Noodle Empire, also gains +10% each time Fire is put on the ore, up to 5 times.
+lists:
+  - title: Saving the ore
+    text: These can stop the sixth bite from destroying the ore.
+    items:
+      - { item: 236, note: "Blocks up to 3 destroys" }
+      - { item: 237, note: "Blocks up to 4 destroys" }
+      - { item: 443, note: "Blocks 1 destroy, but the ore loses 75% of its value" }
+      - { item: 592, note: "50% chance to shrug off each destroy, up to 3 times" }
+      - { item: 491, note: "If the ore is marked, it's sold for an extra x10 instead" }
+related: [Stepped Upgrades, Effect Immunity, Rougher Times, Marked for Death, Effect Affinity]

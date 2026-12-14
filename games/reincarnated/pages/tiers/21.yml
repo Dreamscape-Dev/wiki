@@ -1,0 +1,12 @@
+tier: 21
+intro: |
+  Quest items are an event's own kit: the items you build with to play the event.
+howToGet: |
+  [[event:winter-2026/workshop|Santa's Workshop]] has its own kit for the [[event:winter-2026|Winter Event]]. Santa's Spirit hands you a starter kit on your first visit, and after every appraisal you pick 1 of 3 new -ifiers. Niceness milestones add more droppers. These items only go in your workshop.
+
+  The candy kit came from the [[event:halloween-2026|Halloween Event]]'s candy orders, unlocked by climbing the order milestones.
+sections:
+  - title: Keeping them
+    text: |
+      They stay when you reincarnate and when you ascend.
+related: [14, 16, 26]

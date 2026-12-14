@@ -1,0 +1,34 @@
+title: Winter 2025
+dates: { start: 2025-12-05, end: 2026-03-13 }
+summary: |
+  Reincarnated's first winter. A snowy map went live with an obby on it, and the boxes held winter items. There was no Christmas event that year.
+sections:
+  - title: What it brought
+    text: |
+      The winter map went live on Dec 5, 2025, with five new items:
+      - [[item:210]] was the Sacred in the boxes.
+      - [[item:212]], [[item:223]] and [[item:224]] were the Collectibles in the boxes.
+      - [[item:211]] was the prize for finishing the obby on the map.
+
+      [[item:233]], a Sacred for the new year, was added later in the season.
+  - title: Timeline
+    text: |
+      The key dates of the season.
+    table:
+      columns: [Date, What happened]
+      rows:
+        - ["Dec 5, 2025", "The winter map replaced the fall map, and the five winter items arrived."]
+        - ["Feb 13, 2026", "The Grand Tree left the boxes, and the [[event:valentines-2026|Valentine's]] Sacred took its place."]
+        - ["Feb 20, 2026", "Sacred Day: for one day, every Sacred, Collectible and Limited Reincarnation was obtainable again."]
+        - ["Mar 13, 2026", "The spring map replaced the winter map, and the winter items stopped being obtainable."]
+  - title: What's left now
+    text: |
+      Most of these items are back for the [[event:winter-2026|Winter Event]]:
+      - [[item:210]] is the Sacred in a [[box:Basic]], [[box:Cosmic]] or [[box:Solar]]. It also comes in the Workshop Bundle in the Premium shop.
+      - [[item:212]], [[item:223]] and [[item:224]] are the Collectibles in a [[box:Cosmic]] or [[box:Solar]].
+      - Your first finish of the [[event:winter-2026/testament-obby|Speedrun Challenge]] gives the [[item:211]], or 250 Cosmite if you've owned one before.
+      - [[item:233]] isn't in the boxes. A [[box:Sacred]] can give it if you haven't collected it yet, and a [[event:winter-2026/gift-storm|Wishing Star]] can grant it.
+  - title: Winter 2025 items
+    text: |
+      Every item from Winter 2025.
+    show: { items: [210, 211, 212, 223, 224, 233] }
