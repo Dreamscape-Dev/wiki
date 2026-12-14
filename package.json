@@ -2,7 +2,7 @@
   "name": "dreamscape-wiki",
   "version": "1.0.0",
   "private": true,
-  "description": "Builds wiki.dreamscape-dev.com and api.dreamscape-dev.com from page files and published game data.",
+  "description": "Builds wiki.dreamscape-dev.com from page files and published game data.",
   "type": "module",
   "engines": {
     "node": ">=22"

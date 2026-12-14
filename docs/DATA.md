@@ -1,6 +1,6 @@
 # Game data format (schema 1)
 
-The game publishes its data once per new game version. It lands in `games/<game>/data/` as seven JSON files. Nobody edits these by hand; the site and the public API are built from them.
+The game publishes its data once per new game version. It lands in `games/<game>/data/` as seven JSON files. Nobody edits these by hand; the site is built from them.
 
 Text fields use the wiki markup from [CONTRIBUTING.md](../CONTRIBUTING.md): `**bold**`, `x5` for ×5, `[[item:id]]`, `[[tag:Key]]`, `<tier>n</tier>` and `- ` bullets. Never HTML or Roblox RichText. Numbers in text are already formatted the way the game shows them.
 
@@ -119,15 +119,9 @@ The in-game changelog, newest first.
 
 ## How it gets here
 
-1. On a new game version, one live server builds this document and saves it to the game's DataStore (store `Dreamscape`, key `WikiData`), the same way the game saves its code reward format.
-2. The Dreamscape backend reads it with the Open Cloud access it already uses for code reward formats, and serves the newest copy at `https://tools.dreamscape-dev.com/api/public/wiki/<game>`.
-3. Every 30 minutes a GitHub Action checks that feed. When the game version is newer, it writes the files into `games/<game>/data/` and commits them as the Dreamscape account.
-4. Cloudflare rebuilds the wiki and the public API from that commit.
+1. On a new game version, one live server builds this document and saves it to the game's DataStore (store `Dreamscape`, key `WikiData`).
+2. Dreamscape keeps the newest copy privately. Only this repository's scheduled sync can fetch it: its address and key are repository secrets (`WIKI_FEED_URL`, `WIKI_FEED_SECRET`).
+3. Every 30 minutes [that GitHub Action](../.github/workflows/sync-data.yml) checks for a newer game version. When there is one, it writes the files into `games/<game>/data/` and commits them as the Dreamscape account.
+4. Cloudflare rebuilds the wiki from that commit.
 
-## Public API
-
-Static JSON at `https://api.dreamscape-dev.com`, rebuilt with the wiki. Anyone may read it; there is nothing to sign up for.
-
-- `/v1/games.json`: the games with a wiki.
-- `/v1/<game>/meta.json`, `tiers.json`, `items.json`, `tags.json`, `boxes.json`, `events.json`, `updates.json`: the files above.
-- `/v1/<game>/items/<id>.json`: one item, with its tags' entries from tags.json alongside.
+To build the wiki without that data, see the fallbacks in `site/lib/data.mjs`.

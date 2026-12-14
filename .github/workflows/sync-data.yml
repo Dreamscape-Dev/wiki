@@ -14,6 +14,8 @@ concurrency:
 
 jobs:
   sync:
+    # The feed is private: only this repository holds its address.
+    if: github.repository == 'Dreamscape-Dev/wiki'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -24,6 +26,8 @@ jobs:
       - id: sync
         name: Fetch newer game data
         run: node scripts/sync-data.mjs
+        env:
+          WIKI_FEED_URL: ${{ secrets.WIKI_FEED_URL }}
       - name: Commit it as Dreamscape
         if: steps.sync.outputs.changed == 'true'
         run: |

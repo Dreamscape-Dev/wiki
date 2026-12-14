@@ -3,7 +3,7 @@
 // nearest 404.html.
 //
 //   npm run preview                       dist/wiki on port 8788
-//   npm run preview -- dist/api 8789      any folder, any port
+//   npm run preview -- dist/wiki 8789     any folder, any port
 import { createReadStream } from "node:fs";
 import { stat } from "node:fs/promises";
 import http from "node:http";

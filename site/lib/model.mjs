@@ -10,7 +10,6 @@ import { readYamlFile } from "./yamlfile.mjs";
 
 export const SITE = {
   url: (process.env.WIKI_SITE_URL || "https://wiki.dreamscape-dev.com").replace(/\/+$/, ""),
-  api: (process.env.WIKI_API_URL || "https://api.dreamscape-dev.com").replace(/\/+$/, ""),
   repo: "https://github.com/Dreamscape-Dev/wiki",
   // Dreamscape's public portfolio, where every game's card links to its wiki.
   portfolio: (process.env.WIKI_PORTFOLIO_URL || "https://www.dreamscape-dev.com").replace(/\/+$/, ""),

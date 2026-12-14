@@ -1,4 +1,4 @@
-// npm run build: writes the wiki to dist/wiki/ and the public API to dist/api/.
+// npm run build: writes the wiki to dist/wiki/.
 //
 //   npm run build                  fetch item icons from Roblox (cached in .cache/icons/)
 //   npm run build -- --no-icons    no downloads: cached icons only, placeholders for the rest
@@ -29,7 +29,6 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const args = new Set(process.argv.slice(2));
 const offline = args.has("--no-icons") || ["1", "true", "yes"].includes(String(process.env.WIKI_NO_ICONS ?? "").toLowerCase());
 const WIKI = path.join(root, "dist", "wiki");
-const API = path.join(root, "dist", "api");
 const started = Date.now();
 
 async function exists(p) {
@@ -50,9 +49,7 @@ const json = (value) => `${JSON.stringify(value)}\n`;
 
 // ------------------------------------------------------------------ start clean
 await rm(WIKI, { recursive: true, force: true });
-await rm(API, { recursive: true, force: true });
 await mkdir(WIKI, { recursive: true });
-await mkdir(API, { recursive: true });
 
 // ------------------------------------------------------------------ shared assets
 const assetsDir = path.join(root, "site", "assets");
@@ -69,7 +66,6 @@ const assets = {
 const schemas = await loadSchemas(path.join(root, "schemas"));
 const sitemap = ["/"];
 const hubGames = [];
-const apiGames = [];
 let failures = 0;
 let pages = 0;
 
@@ -198,29 +194,6 @@ async function buildGame(game) {
     placeId: m.settings.placeId ?? null,
     logo: r.logo,
   });
-
-  // Public API.
-  const apiDir = path.join(API, "v1", game);
-  const published = [];
-  for (const name of ["meta", "tiers", "items", "tags", "boxes", "events", "updates"]) {
-    if (m.data[name] === null || m.data[name] === undefined) continue;
-    await write(path.join(apiDir, `${name}.json`), json(m.data[name]));
-    published.push(name);
-  }
-  for (const it of m.items.values()) {
-    const tags = [...new Set(it.effects.map((e) => e.tag))].map((k) => m.tags.get(k)).filter(Boolean);
-    await write(path.join(apiDir, "items", `${it.id}.json`), json({ item: it, tags }));
-  }
-  apiGames.push({
-    slug: game,
-    name: m.name,
-    placeId: m.settings.placeId ?? null,
-    wiki: `${SITE.url}${m.base}`,
-    api: `${SITE.api}/v1/${game}/`,
-    files: published,
-    placeVersion: m.data.meta?.placeVersion ?? null,
-    publishedAt: m.data.meta?.publishedAt ?? null,
-  });
 }
 
 for (const game of await listGames(root)) await buildGame(game);
@@ -235,16 +208,9 @@ await write(
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.map((u) => `  <url><loc>${xmlEsc(encodeURI(`${SITE.url}${u}`))}</loc></url>`).join("\n")}\n</urlset>\n`,
 );
 
-// ------------------------------------------------------------------ the API root
-await write(path.join(API, "v1", "games.json"), json({ schema: 1, games: apiGames }));
-await write(
-  path.join(API, "_headers"),
-  "/v1/*\n  Access-Control-Allow-Origin: *\n  Cache-Control: public, max-age=300\n",
-);
-
 const secs = ((Date.now() - started) / 1000).toFixed(1);
 if (failures) {
   console.error(`\n${failures} page${failures === 1 ? "" : "s"} failed to build. The rest are in dist/wiki/.`);
   process.exit(1);
 }
-console.log(`\nBuilt ${pages} pages for ${hubGames.length} game${hubGames.length === 1 ? "" : "s"} in ${secs}s: dist/wiki/ and dist/api/.`);
+console.log(`\nBuilt ${pages} pages for ${hubGames.length} game${hubGames.length === 1 ? "" : "s"} in ${secs}s: dist/wiki/.`);

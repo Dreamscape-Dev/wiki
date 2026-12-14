@@ -86,7 +86,7 @@ The checks run on every pull request. To run them on your own computer, install 
 ```sh
 npm ci
 npm run check     # checks every page file; each problem shows its file and line
-npm run build     # builds the wiki into dist/wiki/ and the public API into dist/api/
+npm run build     # builds the wiki into dist/wiki/
 npm run preview   # serves dist/wiki/ at http://127.0.0.1:8788/
 ```
 

@@ -11,13 +11,9 @@ Stats, icons, item tag text and lists come straight from the game, so a page fil
 ## How the game data gets here
 
 1. When the live game updates, one server saves the game's data, described in [docs/DATA.md](docs/DATA.md).
-2. The Dreamscape backend reads it and shares the newest copy.
+2. Dreamscape keeps the newest copy privately; only this repository's scheduled sync can fetch it.
 3. Every 30 minutes, [a GitHub Action](.github/workflows/sync-data.yml) copies any newer version into `games/<game>/data/`.
-4. Cloudflare rebuilds the wiki and the public API from each change to `main`.
-
-## Public API
-
-The same data as static JSON at `https://api.dreamscape-dev.com/v1/<game>/`. See [the API section of docs/DATA.md](docs/DATA.md#public-api).
+4. Cloudflare rebuilds the wiki from each change to `main`.
 
 ## Building it yourself
 
@@ -26,7 +22,7 @@ You need Node 22.
 ```sh
 npm install
 npm run check   # checks every page file
-npm run build   # writes the site to dist/wiki and the API to dist/api
+npm run build   # writes the site to dist/wiki
 npm run preview # serves dist/wiki at http://127.0.0.1:8788
 ```
 
