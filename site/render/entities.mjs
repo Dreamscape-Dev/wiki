@@ -21,6 +21,25 @@ function fmtParam(v) {
 
 // ---------------------------------------------------------------- tags
 
+/** Plain words of a marked-up text: links read as their text, bold marks and punctuation dropped. */
+function plainWords(text) {
+  return String(text ?? "")
+    .replace(/\[\[[^\]|]*\|([^\]]*)\]\]/g, "$1")
+    .replace(/\[\[(?:[a-z]+:)?([^\]]*)\]\]/g, "$1")
+    .replace(/\*\*/g, "")
+    .replace(/[^a-z0-9]+/gi, " ")
+    .trim()
+    .toLowerCase();
+}
+
+/** True when two texts say the same thing: one holds the other, or they open with the same words. */
+function repeatsText(a, b) {
+  const x = plainWords(a);
+  const y = plainWords(b);
+  if (!x || !y) return false;
+  return x.includes(y) || y.includes(x) || x.slice(0, 80) === y.slice(0, 80);
+}
+
 export function tagStarter(key) {
   return `# The words for the ${key} item tag. CONTRIBUTING.md lists the marks you can use.
 tag: ${key}
@@ -53,7 +72,8 @@ export function renderTag(r, key) {
   const example = rows[0];
   const intro = [];
   if (page.summary) intro.push(`<div class="prose lead">${r.block(page.summary)}</div>`);
-  if (tag?.text) intro.push(`<div class="prose" style="margin-top:14px">${r.block(tag.text)}</div>`);
+  // The game's own tag text, unless the page's summary already says the same thing.
+  if (tag?.text && !repeatsText(page.summary, tag.text)) intro.push(`<div class="prose" style="margin-top:14px">${r.block(tag.text)}</div>`);
   const figure = example
     ? `<figure class="card" style="flex:1 1 340px;margin:0;padding:22px 24px"><figcaption style="display:flex;align-items:center;gap:12px;font-size:14px;color:rgba(255,255,255,.65)">${r.itemIcon(example.item, "r-sm")}On ${esc(example.item.name)} it reads:</figcaption>${String(example.effect.text ?? "").split(/\n+/).filter(Boolean).map((l, i) => `<p style="margin:${i ? "8px 0 0;font-size:15px;font-style:italic;color:rgba(255,255,255,.7)" : "14px 0 0"}">${r.inline(l)}</p>`).join("")}</figure>`
     : "";

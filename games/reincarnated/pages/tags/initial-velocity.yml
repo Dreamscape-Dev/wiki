@@ -11,4 +11,4 @@ sections:
     text: |
       Aim the dropper at a belt or an upgrader farther away, and the ore flies there instead of dropping straight down.
 column: { label: Studs/s, param: 1 }
-related: [Set Item Directional Velocity, Tailwind]
+related: [Tailwind]

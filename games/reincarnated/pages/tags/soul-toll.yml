@@ -20,4 +20,4 @@ sections:
     text: |
       [[item:597]] has no beam. When you place it, every ore on your main base gets its bonus once, and so does every ore that drops there after. A second Leviathan adds nothing more, but [[item:491]] still pays its own bonus on top.
 column: { label: Full at, param: 2, suffix: " destroyed" }
-related: [Static Specials, Rekindled, Tag Death Chance]
+related: [Rekindled, Tag Death Chance]

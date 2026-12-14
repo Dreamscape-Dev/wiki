@@ -15,4 +15,4 @@ lists:
     items:
       - { item: 181, note: "Up to x3, more for denser ores" }
       - { item: 221, note: "Up to x3, more for denser ores" }
-related: [Density Reaction, Density Change, Set Item Directional Velocity]
+related: [Density Reaction, Density Change]

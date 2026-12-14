@@ -15,4 +15,4 @@ sections:
       A gate pauses part of your line without withdrawing anything. Close it to keep ores away from the items past it, and open it when you're ready.
 
       Ores resting behind a closed gate still count toward your ore limit.
-related: [Ore Stopper, Lap Counter, Ore Filter]
+related: [Ore Filter, Directional]
