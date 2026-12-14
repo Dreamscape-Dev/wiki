@@ -73,12 +73,13 @@ function gameFooter(r) {
     [SITE.repo, "GitHub repository"],
     [m.url.contribute, "How editing works"],
     s.community ? [s.community, "Community server"] : null,
+    [`${SITE.portfolio}/#games`, "More Dreamscape games"],
   ].filter(Boolean);
   return footer(links);
 }
 
 export function footer(links) {
-  return `<footer class="ftr"><div class="wrap"><div class="ftr-brand"><img src="/assets/dreamscape.png" alt="Dreamscape" width="36" height="36"><p>Made by Dreamscape. Written by players.</p></div><nav aria-label="Footer">${links.map(([href, text]) => `<a class="nl" href="${esc(href)}">${esc(text)}</a>`).join("")}</nav></div></footer>`;
+  return `<footer class="ftr"><div class="wrap"><div class="ftr-brand"><a href="${esc(SITE.portfolio)}" tabindex="-1" aria-hidden="true"><img src="/assets/dreamscape.png" alt="" width="36" height="36"></a><p>Made by <a class="ftr-org" href="${esc(SITE.portfolio)}">Dreamscape</a>. Written by players.</p></div><nav aria-label="Footer">${links.map(([href, text]) => `<a class="nl" href="${esc(href)}">${esc(text)}</a>`).join("")}</nav></div></footer>`;
 }
 
 /** A full page for a game. */

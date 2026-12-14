@@ -69,6 +69,9 @@ input:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 .ftr-brand { display: flex; align-items: center; gap: 14px; }
 .ftr-brand img { width: 36px; height: 36px; border-radius: 10px; }
 .ftr-brand p { margin: 0; font-size: 15px; color: rgba(255, 255, 255, 0.7); }
+.ftr-brand > a { display: block; border-radius: 10px; }
+.ftr-org { color: #fff; font-weight: 600; }
+.ftr-org:hover { color: var(--cyan); }
 .ftr nav { display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 15px; }
 .ftr nav a { display: flex; align-items: center; min-height: 44px; }
 
