@@ -1,7 +1,7 @@
 // Item pages: the stats box and effects from the game, then the page file's writing.
 import { esc, fmtNumber, joinWords } from "../lib/util.mjs";
 import { gamePage } from "./layout.mjs";
-import { aboutBox, callout, chip, crumbs, dotChip, editLinks, editPill, historyLink, miniCard, rowCard, valueText } from "./kit.mjs";
+import { aboutBox, callout, chip, crumbs, dotChip, editLinks, editPill, historyLink, itemGrid, valueText } from "./kit.mjs";
 
 export function priceText(price) {
   if (!price?.text) return "";
@@ -172,14 +172,11 @@ export function renderItem(r, id) {
   if (item) {
     const recipeIds = (item.recipe ?? []).filter((c) => m.items.has(c.item));
     if (recipeIds.length) {
-      more.push(`<section class="section" aria-labelledby="recipe"><h2 class="h2" id="recipe">Recipe</h2><ul class="grid fill" style="list-style:none;margin:18px 0 0;padding:0">${recipeIds.map((c) => rowCard(r, m.items.get(c.item), esc(`${fmtNumber(c.amount)} needed`), "r-52")).join("")}</ul></section>`);
+      more.push(`<section class="section" aria-labelledby="recipe"><h2 class="h2" id="recipe">Recipe</h2>${itemGrid(r, recipeIds.map((c) => ({ item: m.items.get(c.item), sub: `${fmtNumber(c.amount)} needed` })), { label: "Recipe" })}</section>`);
     }
     const usedIn = [...m.items.values()].filter((other) => (other.recipe ?? []).some((c) => c.item === id));
     if (usedIn.length) {
-      more.push(`<section class="section" aria-labelledby="used-in"><h2 class="h2" id="used-in">Used to make</h2><ul class="grid fill" style="list-style:none;margin:18px 0 0;padding:0">${usedIn.map((other) => {
-        const need = other.recipe.find((c) => c.item === id);
-        return rowCard(r, other, esc(`${m.tierName(other.tier)} · needs ${fmtNumber(need.amount)}`), "r-52");
-      }).join("")}</ul></section>`);
+      more.push(`<section class="section" aria-labelledby="used-in"><h2 class="h2" id="used-in">Used to make</h2>${itemGrid(r, usedIn.map((other) => ({ item: other, sub: `Needs ${fmtNumber(other.recipe.find((c) => c.item === id).amount)}` })), { label: "Used to make" })}</section>`);
     }
     const boxes = [...m.boxes.values()].filter((b) => b.contents.some((c) => c.item === id));
     if (boxes.length) {
@@ -192,7 +189,7 @@ export function renderItem(r, id) {
       const life = item.rolls.fromLife;
       const same = [...m.items.values()].filter((o) => o.id !== id && o.rolls?.fromLife === life && o.shinyOf == null && o.id !== item.shinyOf).slice(0, 12);
       if (same.length) {
-        more.push(`<section class="section" aria-labelledby="same-life"><h2 class="h2 small" id="same-life">Also from life ${esc(fmtNumber(life))}</h2><ul class="grid tiny" style="list-style:none;margin:18px 0 0;padding:0">${same.map((o) => miniCard(r, o)).join("")}</ul></section>`);
+        more.push(`<section class="section" aria-labelledby="same-life"><h2 class="h2 small" id="same-life">Also from life ${esc(fmtNumber(life))}</h2>${itemGrid(r, same, { label: `Also from life ${fmtNumber(life)}` })}</section>`);
       }
     }
   }

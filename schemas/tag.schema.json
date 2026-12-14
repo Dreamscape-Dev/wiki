@@ -10,7 +10,7 @@
     "summary": { "$ref": "parts.schema.json#/$defs/marks" },
     "sections": { "$ref": "parts.schema.json#/$defs/sections" },
     "column": {
-      "description": "Shows params[param] of each item in the table, counting from 1.",
+      "description": "Shows the label and params[param] under each item in the list, counting from 1.",
       "type": "object",
       "additionalProperties": false,
       "required": ["label", "param"],

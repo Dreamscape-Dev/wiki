@@ -2,7 +2,7 @@
 import { esc, fmtDate, fmtNumber } from "../lib/util.mjs";
 import { eventDates, eventStatus, eventTitle, guideCard, updateSummary, updateTitle } from "./docs.mjs";
 import { gamePage } from "./layout.mjs";
-import { boxRing, crumbs, eventItems, guideColor, pluralType, sortItems } from "./kit.mjs";
+import { boxRing, crumbs, eventItems, guideColor, itemGrid, pluralType, sortItems } from "./kit.mjs";
 import { priceText } from "./item.mjs";
 
 function intro(eyebrow, title, lede) {
@@ -20,20 +20,20 @@ export function renderItemsIndex(r) {
   const items = sortItems(m, [...m.items.values()]);
   const tierOptions = [...m.tiers.values()].filter((t) => items.some((i) => i.tier === t.id));
   const types = [...new Set(items.map((i) => i.type).filter(Boolean))].sort();
-  const rows = items.map((it) => {
-    const norm = it.name.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
-    return `<tr data-tier="${esc(m.tierSlug.get(it.tier) ?? "")}" data-type="${esc(it.type ?? "")}" data-name="${esc(norm)}"><th scope="row"><a class="cell" href="${esc(m.url.item(it.id))}">${r.itemIcon(it, "r-sm")}<span>${esc(it.name)}</span></a></th><td class="soft">${esc(m.tierName(it.tier))}</td><td class="soft">${esc(it.type ?? "")}</td>${it.value?.text ? `<td class="num">${esc(it.value.text)}</td>` : '<td class="r none">–</td>'}${it.rolls ? `<td class="r">${esc(fmtNumber(it.rolls.fromLife))}</td>` : '<td class="r none">–</td>'}</tr>`;
-  }).join("");
+  const entries = items.map((it) => {
+    const norm = it.name.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    return { item: it, attrs: ` data-tier="${esc(m.tierSlug.get(it.tier) ?? "")}" data-type="${esc(it.type ?? "")}" data-name="${esc(norm)}"` };
+  });
   const filters = `<form class="filters" data-items-filter role="search" aria-label="Filter items" onsubmit="return false">
 <label class="field"><span>Name</span><input type="search" name="q" placeholder="Filter by name" autocomplete="off"></label>
 <label class="field"><span>Tier</span><select name="tier"><option value="">Every tier</option>${tierOptions.map((t) => `<option value="${esc(m.tierSlug.get(t.id))}">${esc(t.name)}</option>`).join("")}</select></label>
 <label class="field"><span>Type</span><select name="type"><option value="">Every type</option>${types.map((t) => `<option value="${esc(t)}">${esc(pluralType(t))}</option>`).join("")}</select></label>
 </form><p class="count" data-items-count aria-live="polite">${esc(fmtNumber(items.length))} items</p>`;
   const table = items.length
-    ? `${filters}<div class="tbl"><table class="t w700" id="all-items"><caption class="sr-only">Every item</caption><thead><tr><th scope="col">Item</th><th scope="col">Tier</th><th scope="col">Type</th><th scope="col" class="r">Value</th><th scope="col" class="r">From life</th></tr></thead><tbody>${rows}</tbody></table></div><p class="empty-note" data-items-none hidden style="margin-top:16px">No item matches. Try another name, tier or type.</p>`
+    ? `${filters}${itemGrid(r, entries, { id: "all-items", label: "Every item" })}<p class="empty-note" data-items-none hidden style="margin-top:16px">No item matches. Try another name, tier or type.</p>`
     : emptyNote("The item list appears once the game's data is published.");
   const body = `<div class="wrap page">${crumbs([{ text: m.name, href: m.url.home }, { text: "Items" }])}${intro("Items", "Every item", items.length ? `All ${fmtNumber(items.length)} items in ${m.name}. Filter by tier and type, or type part of a name.` : "")}<p style="margin:18px 0 0"><a class="arrow" href="${esc(m.url.index("tiers"))}">Browse by tier</a></p>${table}</div>`;
-  return gamePage(r, { title: "Items", description: `Every item in ${m.name}${items.length ? `, all ${items.length} of them,` : ""} with its tier, type and value.`, path: m.url.index("items"), body, current: "items" });
+  return gamePage(r, { title: "Items", description: `Every item in ${m.name}${items.length ? `, all ${items.length} of them` : ""}, with filters for tier and type.`, path: m.url.index("items"), body, current: "items" });
 }
 
 // ---------------------------------------------------------------- tags

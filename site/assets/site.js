@@ -186,7 +186,11 @@
     }
   }
 
-  // ------------------------------------------------------------ table type filters and "show all"
+  // ------------------------------------------------------------ type filters and "show all"
+  // A list is a table's body rows or a grid's items.
+  function listRows(list) {
+    return list.tBodies && list.tBodies.length ? list.tBodies[0].rows : list.children;
+  }
   function setupTypeFilter(group) {
     var table = document.getElementById(group.getAttribute("data-filter"));
     if (!table) return;
@@ -195,7 +199,7 @@
       buttons[i].addEventListener("click", function () {
         var type = this.getAttribute("data-type");
         for (var k = 0; k < buttons.length; k++) buttons[k].setAttribute("aria-pressed", buttons[k] === this ? "true" : "false");
-        var rows = table.tBodies[0].rows;
+        var rows = listRows(table);
         for (var j = 0; j < rows.length; j++) rows[j].classList.toggle("out", !!type && rows[j].getAttribute("data-type") !== type);
         if (type) {
           table.classList.add("all");
@@ -222,7 +226,7 @@
     var type = form.elements.type;
     var count = document.querySelector("[data-items-count]");
     var none = document.querySelector("[data-items-none]");
-    var rows = table.tBodies[0].rows;
+    var rows = listRows(table);
     var params = new URLSearchParams(location.search);
     if (params.get("q")) q.value = params.get("q");
     if (params.get("tier")) tier.value = params.get("tier");

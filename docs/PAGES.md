@@ -64,7 +64,7 @@ The slug is the tag key in lower case with spaces as hyphens.
 tag: Fire
 summary: ...               # what it does, in a sentence or two
 sections: [...]            # how it works, how to use it
-column: { label: Burns, param: 1, suffix: s }   # optional: show params[1] of each item in the table
+column: { label: Burns, param: 1, suffix: s }   # optional: show "Burns 3s" (params[1]) under each item in the list
 lists:                     # optional: items that work with or against this tag
   - title: Putting fires out
     text: ...

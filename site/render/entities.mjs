@@ -3,7 +3,7 @@ import { esc, fmtNumber } from "../lib/util.mjs";
 import { gamePage } from "./layout.mjs";
 import { priceText } from "./item.mjs";
 import {
-  aboutBox, boxRing, crumbs, editLinks, editPill, historyLink, ICON, itemsTable, pluralType,
+  aboutBox, boxRing, crumbs, editLinks, editPill, historyLink, ICON, itemGrid, pluralType,
   rowCard, sectionHtml, sectionId, sortItems, stats, typeFilter,
 } from "./kit.mjs";
 
@@ -89,7 +89,7 @@ export function renderTag(r, key) {
   ]) : "";
 
   const table = rows.length
-    ? `<section class="section" aria-labelledby="tag-items"><h2 class="h2" id="tag-items">Every item with ${esc(name)}</h2><p class="sub">${numeric ? `Sorted by ${esc(column.label.toLowerCase())}, lowest first. ` : ""}This table is built from the game, so it is always current.</p>${itemsTable(r, rows, { id: "tag-items-table", columns: column ? ["item", "tier", "type", "value", "extra"] : ["item", "tier", "type", "value"], extra: column, width: "w780", caption: `Items with ${name}` })}</section>`
+    ? `<section class="section" aria-labelledby="tag-items"><h2 class="h2" id="tag-items">Every item with ${esc(name)}</h2><p class="sub">${numeric ? `Sorted by ${esc(column.label.toLowerCase())}, lowest first. ` : ""}This list is built from the game, so it is always current.</p>${itemGrid(r, rows.map((x) => ({ item: x.item, sub: column && x.extra ? `${column.label} ${x.extra}` : null })), { label: `Items with ${name}` })}</section>`
     : "";
 
   const lists = (page.lists ?? []).map((list, i) => {
@@ -169,7 +169,7 @@ export function renderTier(r, id) {
 
   const columns = ["item", "type", "value", "limit", ...(lives.length ? ["life"] : []), "tags"];
   const table = items.length
-    ? `<section class="section" aria-labelledby="tier-items"><div class="letter-head"><div><h2 class="h2" id="tier-items">${lives.length ? "Items, in the order they unlock" : "Items in this tier"}</h2><p class="sub">This table is built from the game, so it is always current.</p></div>${typeFilter(items, "tier-table")}</div>${itemsTable(r, items, { id: "tier-table", columns, filter: true, limit: 20, width: "w780", caption: `${name} items` })}</section>`
+    ? `<section class="section" aria-labelledby="tier-items"><div class="letter-head"><div><h2 class="h2" id="tier-items">${lives.length ? "Items, in the order they unlock" : "Items in this tier"}</h2><p class="sub">This list is built from the game, so it is always current.</p></div>${typeFilter(items, "tier-grid")}</div>${itemGrid(r, items.map((it) => ({ item: it, attrs: ` data-type="${esc(it.type ?? "")}"` })), { id: "tier-grid", label: `${name} items`, limit: 42 })}</section>`
     : "";
 
   const relatedIds = page.related ?? relatedTierIds(m, id, items);
@@ -231,7 +231,7 @@ export function renderBox(r, id) {
   const howHtml = how.length ? `<section class="section" aria-labelledby="how-to-get"><h2 class="h2" id="how-to-get">How to get</h2><div style="margin-top:14px">${how.join("")}</div></section>` : "";
 
   const table = rows.length
-    ? `<section class="section" aria-labelledby="contents"><h2 class="h2" id="contents">What's inside</h2><p class="sub">Most likely first. Box contents change with the seasons; this is what the game holds right now.</p>${itemsTable(r, rows, { id: "box-table", columns: ["item", "tier", "type", "value", "chance"], width: "w700", caption: `${name} contents` })}</section>`
+    ? `<section class="section" aria-labelledby="contents"><h2 class="h2" id="contents">What's inside</h2><p class="sub">Most likely first. Box contents change with the seasons; this is what the game holds right now.</p>${itemGrid(r, rows.map((x) => ({ item: x.item, sub: x.text })), { label: `${name} contents` })}</section>`
     : "";
 
   const tile = box ? boxRing(r, box, "r-lg") : `<span class="tile line" aria-hidden="true">${ICON.box}</span>`;

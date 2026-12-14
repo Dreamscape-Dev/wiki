@@ -2,7 +2,7 @@
 import { esc, fmtDate, fmtNumber, joinWords, parseDate } from "../lib/util.mjs";
 import { gamePage } from "./layout.mjs";
 import {
-  aboutBox, crumbs, editLinks, editPill, eventItems, guideColor, ICON, itemMeta, rowCard,
+  aboutBox, crumbs, editLinks, editPill, eventItems, guideColor, ICON, itemGrid,
   sectionHtml, sectionId, sortItems, stats, toc,
 } from "./kit.mjs";
 
@@ -134,7 +134,7 @@ export function renderEvent(r, slug) {
     : "";
   const itemsHtml = items.length
     ? (tocEntries.push({ id: "event-items", title: "Event items" }),
-      `<section class="section" aria-labelledby="event-items"><h2 class="h2" id="event-items">Event items</h2><p class="sub">From the game data, so the list is always current.</p><ul class="grid fill" style="list-style:none;margin:18px 0 0;padding:0">${items.map((it) => rowCard(r, it, esc(itemMeta(r, it)), "r-52")).join("")}</ul></section>`)
+      `<section class="section" aria-labelledby="event-items"><h2 class="h2" id="event-items">Event items</h2><p class="sub">From the game data, so the list is always current.</p>${itemGrid(r, items, { label: "Event items" })}</section>`)
     : "";
 
   const hero = `<section class="hero-panel" aria-labelledby="title"><div class="in"><div><p class="eyebrow split"><span>Event</span>${st.text ? statusHtml(ev) : ""}</p><h1 class="title${title.length > 26 ? " long" : ""}" id="title">${esc(title)}</h1>${page.summary ? `<div class="prose lead" style="margin-top:20px;max-width:560px">${r.block(page.summary)}</div>` : ""}<div style="margin-top:24px">${editPill(links)}</div></div>${featuredItems(r, items)}</div></section>`;
@@ -213,7 +213,7 @@ export function renderUpdate(r, slug) {
   const used = new Set(["notes"]);
   const tocEntries = [];
   const grid = items.length
-    ? `<ul class="grid fill" style="list-style:none;margin:18px 0 0;padding:0">${items.map((it) => rowCard(r, it, esc(itemMeta(r, it)), "r-52")).join("")}</ul>`
+    ? itemGrid(r, items, { label: "Items in this update" })
     : "";
   let gridPlaced = false;
   const changelog = (u.data?.sections ?? []).map((s) => {

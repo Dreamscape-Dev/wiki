@@ -115,73 +115,34 @@ export function valueText(item) {
   return item?.value?.text ?? "";
 }
 
-export function itemMeta(r, item) {
-  return [r.m.tierName(item.tier), item.type, valueText(item)].filter(Boolean).join(" · ");
-}
-
-/** A compact card: square ring, name and one line under it. */
-export function miniCard(r, item, meta) {
-  const href = r.m.url.item(item.id);
-  return `<li><a class="mini lift" href="${esc(href)}">${r.itemIcon(item, "r-sq r-14")}<span class="name">${esc(item.name)}</span><span class="meta">${esc(meta ?? [item.type, valueText(item)].filter(Boolean).join(" · "))}</span></a></li>`;
-}
-
 /** A row card: ring, name and a line of text that may hold marks. */
 export function rowCard(r, item, noteHtml, size = "r-md") {
   const href = r.m.url.item(item.id);
   return `<li><a class="row-link lift" href="${esc(href)}">${r.itemIcon(item, size)}<span><span class="name">${esc(item.name)}</span>${noteHtml ? `<span class="meta">${noteHtml}</span>` : ""}</span></a></li>`;
 }
 
-/** The standard items table. columns: item, tier, type, value, limit, life, tags, extra */
-export function itemsTable(r, items, { id = "items", columns = ["item", "tier", "type", "value"], extra = null, filter = false, limit = 0, width = "w700", caption = "" } = {}) {
-  const head = {
-    item: '<th scope="col">Item</th>',
-    tier: '<th scope="col">Tier</th>',
-    type: '<th scope="col">Type</th>',
-    value: '<th scope="col" class="r">Value</th>',
-    limit: '<th scope="col" class="r">Limit</th>',
-    life: '<th scope="col" class="r">Life</th>',
-    tags: '<th scope="col">Item tags</th>',
-    extra: extra ? `<th scope="col" class="r">${esc(extra.label)}</th>` : "",
-    chance: '<th scope="col" class="r">Chance</th>',
-  };
-  const rows = items.map((entry, i) => {
-    const item = entry.item ?? entry;
-    const cells = columns.map((col) => {
-      switch (col) {
-        case "item":
-          return `<th scope="row"><a class="cell" href="${esc(r.m.url.item(item.id))}">${r.itemIcon(item, "r-sm")}<span>${esc(item.name)}</span></a></th>`;
-        case "tier":
-          return `<td class="soft">${esc(r.m.tierName(item.tier))}</td>`;
-        case "type":
-          return `<td class="soft">${esc(item.type ?? "")}</td>`;
-        case "value":
-          return item.value?.text ? `<td class="num">${esc(item.value.text)}</td>` : '<td class="r none">–</td>';
-        case "limit":
-          return item.limit !== null && item.limit !== undefined ? `<td class="r">${esc(typeof item.limit === "number" ? fmtNumber(item.limit) : String(item.limit))}</td>` : '<td class="r none">–</td>';
-        case "life":
-          return item.rolls ? `<td class="r">${esc(fmtNumber(item.rolls.fromLife))}</td>` : '<td class="r none">–</td>';
-        case "tags": {
-          const keys = [...new Set(item.effects.map((e) => e.tag))];
-          return keys.length ? `<td class="soft">${keys.map((k) => esc(r.m.tags.get(k)?.name ?? k)).join(", ")}</td>` : '<td class="none">–</td>';
-        }
-        case "extra":
-          return entry.extra !== undefined && entry.extra !== null && entry.extra !== "" ? `<td class="num hot">${esc(entry.extra)}</td>` : '<td class="r none">–</td>';
-        case "chance":
-          return `<td class="num">${esc(entry.text ?? "")}${entry.bar ? `<span class="bar" style="width:${entry.bar}%"></span>` : ""}</td>`;
-        default:
-          return "";
-      }
-    });
-    const attrs = [filter ? ` data-type="${esc(item.type ?? "")}"` : "", limit && i >= limit ? " data-more" : ""].join("");
-    return `<tr${attrs}>${cells.join("")}</tr>`;
+/**
+ * The item grid (design A, picked Dec 14, 2026): each item's icon in its tier border, with its
+ * name under it. Entries are items, or { item, sub, attrs }: sub is one short line under the
+ * name, kept for numbers a page is about (a box's chance, a tag's strength, a recipe's amount);
+ * attrs are extra attributes for the <li>. Past `limit` items, the rest wait for "Show all".
+ */
+export function itemGrid(r, entries, { id = "", label = "", limit = 0 } = {}) {
+  const tiles = entries.map((entry, i) => {
+    const wrapped = entry && entry.item !== undefined;
+    const item = wrapped ? entry.item : entry;
+    const sub = wrapped && entry.sub ? `<span class="sub">${esc(entry.sub)}</span>` : "";
+    const attrs = `${wrapped && entry.attrs ? entry.attrs : ""}${limit && i >= limit ? " data-more" : ""}`;
+    const title = item.name.length > 30 ? ` title="${esc(item.name)}"` : "";
+    return `<li${attrs}><a class="gtile" href="${esc(r.m.url.item(item.id))}"${title}>${r.itemIcon(item, "r-tile")}<span class="nm">${esc(item.name)}</span>${sub}</a></li>`;
   });
-  const more = limit && items.length > limit
-    ? `<div class="center"><button type="button" class="pill lg" data-show-all="${id}">Show all ${fmtNumber(items.length)} items</button></div>`
+  const more = limit && entries.length > limit
+    ? `<div class="center"><button type="button" class="pill lg" data-show-all="${esc(id)}">Show all ${fmtNumber(entries.length)} items</button></div>`
     : "";
-  return `<div class="tbl"><table class="t ${width}" id="${id}">${caption ? `<caption class="sr-only">${esc(caption)}</caption>` : ""}<thead><tr>${columns.map((c) => head[c]).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div>${more}`;
+  return `<ul class="igrid"${id ? ` id="${esc(id)}"` : ""}${label ? ` aria-label="${esc(label)}"` : ""}>${tiles.join("")}</ul>${more}`;
 }
 
-/** Type filter buttons for an items table. */
+/** Type filter buttons for an item grid. */
 export function typeFilter(items, tableId) {
   const counts = new Map();
   for (const it of items) counts.set(it.type, (counts.get(it.type) ?? 0) + 1);
@@ -233,7 +194,7 @@ export function showList(r, show) {
   }
   if (!items.length) return "";
   if (!show.items) items = sortItems(m, items);
-  return `<ul class="grid fill" style="list-style:none;margin:18px 0 0;padding:0">${items.map((it) => rowCard(r, it, esc(itemMeta(r, it)), "r-52")).join("")}</ul>`;
+  return itemGrid(r, items);
 }
 
 export function eventItems(m, ev) {
