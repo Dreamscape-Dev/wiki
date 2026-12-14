@@ -132,7 +132,7 @@ export function renderUpdatesIndex(r) {
   const m = r.m;
   const list = [...m.updates.values()].sort((a, b) => String(b.data?.date ?? "").localeCompare(String(a.data?.date ?? "")));
   const rows = list.map((u) => {
-    const summary = updateSummary(u);
+    const summary = r.excerpt(updateSummary(u), 200);
     const items = u.data?.items?.length ?? 0;
     return `<li><a class="row-link lift" href="${esc(m.url.update(u.slug))}" style="background:var(--panel);border-color:var(--line);padding:18px 20px"><span><span class="cat" style="display:block;color:var(--salmon)">${esc(u.data?.date ? fmtDate(u.data.date) : "Update")}</span><span class="name" style="font-family:var(--display);font-size:22px;font-weight:700;margin-top:4px">${esc(updateTitle(u))}</span>${summary || items ? `<span class="meta" style="margin-top:4px">${esc([summary, items ? `${fmtNumber(items)} new item${items === 1 ? "" : "s"}` : ""].filter(Boolean).join(" "))}</span>` : ""}</span></a></li>`;
   }).join("");

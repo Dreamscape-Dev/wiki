@@ -167,8 +167,9 @@ export function renderEventPage(r, key) {
 
 // ---------------------------------------------------------------- updates
 
-export function updateSummary(u) {
-  if (u.data?.summary) return u.data.summary;
+/** A line about an update, as marked-up text: the game's own summary, else its section titles. */
+export function updateSummary(u, { fromGame = true } = {}) {
+  if (fromGame && u.data?.summary) return u.data.summary;
   const titles = (u.data?.sections ?? []).map((s) => s.title).filter(Boolean);
   if (!titles.length) return "";
   const shown = titles.slice(0, 4);
@@ -241,7 +242,7 @@ export function renderUpdate(r, slug) {
     u.data ? { label: "New items", value: fmtNumber(items.length) } : null,
     u.data ? { label: "Changes listed", value: fmtNumber(lines) } : null,
   ]);
-  const summary = updateSummary(u);
+  const summary = r.excerpt(updateSummary(u, { fromGame: false }), 240);
   const hero = `<section class="hero-panel" aria-labelledby="title"><div class="in"><div><p class="eyebrow">Update${date ? ` · ${esc(fmtDate(date, { weekday: true }))}` : ""}</p><h1 class="title${title.length > 26 ? " long" : ""}" id="title">${esc(title)}</h1>${summary ? `<p class="lede" style="margin-top:20px;max-width:560px">${esc(summary)}</p>` : ""}<div style="margin-top:24px"><a class="pill" href="${esc(links.edit)}" rel="nofollow">${ICON.pencil}${links.exists ? "Edit the notes" : "Add notes to this page"}</a></div></div>${featuredItems(r, items)}</div></section>`;
   const body = `<div class="wrap page">${crumbs([{ text: "Updates", href: m.url.index("updates") }, { text: title }])}${hero}${tiles}<div class="cols" style="margin-top:48px"><div class="side">${toc(tocEntries, "In this update")}</div><article class="main">${changelog}${itemsHtml}${notesHtml}${!changelog && !notesHtml ? '<p class="empty-note">The notes for this update aren\'t here yet.</p>' : ""}${aboutBox(r, links, { what: "Players' notes for this update" })}</article></div></div>`;
   const description = r.excerpt(page.notes ?? (summary ? `${title}${date ? `, ${fmtDate(date)}` : ""}: ${summary}` : `${title} in ${m.name}.`), 160);

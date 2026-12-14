@@ -56,7 +56,7 @@ function latestUpdate(r) {
   if (!u) return "";
   const title = updateTitle(u);
   const items = (newest.items ?? []).map((id) => m.items.get(id)).filter(Boolean).slice(0, 6);
-  const summary = u.page?.data.notes ? r.excerpt(u.page.data.notes, 200) : updateSummary(u);
+  const summary = r.excerpt(u.page?.data.notes ?? updateSummary(u), 200);
   return `<section class="wrap home-sec" aria-labelledby="latest-title"><div class="latest-head"><div><p class="eyebrow salmon">Latest update${newest.date ? ` · ${esc(fmtDate(newest.date))}` : ""}</p><h2 class="h2 big" id="latest-title" style="margin-top:12px">${esc(title)}</h2>${summary ? `<p class="lede" style="margin-top:14px;max-width:640px;font-size:18px;color:rgba(255,255,255,.7)">${esc(summary)}</p>` : ""}</div><a class="arrow" href="${esc(m.url.update(u.slug))}">Read the update notes${ICON.arrow}</a></div>${items.length ? `<ul class="grid small plain-list" style="margin-top:28px">${items.map((it) => `<li><a class="mini lift" href="${esc(m.url.item(it.id))}" style="padding:0;background:none;border:0">${r.itemIcon(it, "r-sq")}<span class="name" style="margin-top:4px">${esc(it.name)}</span><span class="meta">${esc(m.tierName(it.tier))}</span></a></li>`).join("")}</ul>` : ""}</section>`;
 }
 

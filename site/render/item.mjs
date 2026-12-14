@@ -31,7 +31,9 @@ function facts(r, item) {
   const tier = m.tiers.get(item.tier);
   const rows = [factRow("Type", esc(item.type ?? ""))];
   if (item.value?.text) rows.push(factRow(item.value.kind === "ore" ? "Ore value" : "Upgrade", esc(item.value.text)));
-  if (item.shinyOf !== null && item.shinyOf !== undefined && tier?.shinyBonus) rows.push(factRow("Shiny Bonus", esc(`×${tier.shinyBonus}`)));
+  // The game's own Shiny Bonus stat wins: it includes type bonuses (a shiny dropper on a x1.1 tier is x2.2).
+  const gameShinyBonus = item.stats.some((s) => s.label === "Shiny Bonus");
+  if (item.shinyOf !== null && item.shinyOf !== undefined && tier?.shinyBonus && !gameShinyBonus) rows.push(factRow("Shiny Bonus", esc(`×${tier.shinyBonus}`)));
   if (item.limit !== null && item.limit !== undefined) rows.push(factRow(limitLabel(item), esc(typeof item.limit === "number" ? fmtNumber(item.limit) : String(item.limit))));
   // The Index card's second row: items with the same Tag Name share one count on the ore.
   if (item.limitGroup) rows.push(factRow("Tag Name", esc(item.limitGroup)));
@@ -40,7 +42,8 @@ function facts(r, item) {
     rows.push(factRow("Rolls from", esc(`Life ${fmtNumber(item.rolls.fromLife)}`)));
     if (item.rolls.weight !== undefined && item.rolls.weight !== null) rows.push(factRow("Roll weight", esc(fmtNumber(item.rolls.weight))));
   }
-  for (const s of item.stats) rows.push(factRow(String(s.label ?? ""), esc(String(s.value ?? ""))));
+  // Stat values carry the game's own marks (bold names, x2.2), so they go through the same marks as page text.
+  for (const s of item.stats) rows.push(factRow(String(s.label ?? ""), r.inline(String(s.value ?? ""))));
   if (item.recipe?.length) {
     rows.push(factRow("Recipe", item.recipe.map((c) => `${esc(fmtNumber(c.amount))} × ${itemLink(r, c.item)}`).join("<br>")));
   }
@@ -73,7 +76,7 @@ function effectCard(r, effect) {
     return rgb ? `<span class="swatch" style="background:rgb(${+rgb[1]},${+rgb[2]},${+rgb[3]})" aria-hidden="true"></span>` : "";
   };
   const [first = "", ...rest] = lines;
-  return `<article class="fx"><div class="fx-head"><h3>${esc(title)}</h3>${chip(label, href, "chip tag")}</div>${first ? `<p class="main-line">${swatch(first)}${r.inline(first)}</p>` : ""}${rest.map((l) => `<p class="sub-line">${swatch(l)}${r.inline(l)}</p>`).join("")}</article>`;
+  return `<article class="fx"><div class="fx-head"><h3>${r.inline(title)}</h3>${chip(label, href, "chip tag")}</div>${first ? `<p class="main-line">${swatch(first)}${r.inline(first)}</p>` : ""}${rest.map((l) => `<p class="sub-line">${swatch(l)}${r.inline(l)}</p>`).join("")}</article>`;
 }
 
 function effectsBlock(r, item, variant, hidden) {
