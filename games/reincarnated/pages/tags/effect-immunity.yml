@@ -8,7 +8,7 @@ sections:
 
       Some shields have no limit and turn the effect away every time.
 
-      A shield only stops new attempts. It doesn't remove the effect if the ore already has it.
+      A shield only stops new attempts. It doesn't remove the effect if the ore already has it, even though the item's text in the game says it does.
   - title: Destroy immunity
     text: |
       A Destroy immunity saves the ore from anything that would destroy it, one charge at a time:
