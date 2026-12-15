@@ -1,0 +1,477 @@
+[
+  {
+    "id": "Basic",
+    "icon": 101730665500467,
+    "name": "Basic Box",
+    "event": null,
+    "price": {
+      "text": "25 Cosmite",
+      "amount": 25,
+      "currency": "Cosmite"
+    },
+    "sources": [
+      "Bought with Cosmite in the **Boxes** menu"
+    ],
+    "contents": [
+      {
+        "item": 52,
+        "text": "3.59%",
+        "chance": 0.035909090909091
+      },
+      {
+        "item": 115,
+        "text": "3.59%",
+        "chance": 0.035909090909091
+      },
+      {
+        "item": 142,
+        "text": "3.59%",
+        "chance": 0.035909090909091
+      },
+      {
+        "item": 152,
+        "text": "3.59%",
+        "chance": 0.035909090909091
+      },
+      {
+        "item": 153,
+        "text": "3.59%",
+        "chance": 0.035909090909091
+      },
+      {
+        "item": 154,
+        "text": "3.59%",
+        "chance": 0.035909090909091
+      },
+      {
+        "item": 155,
+        "text": "3.59%",
+        "chance": 0.035909090909091
+      },
+      {
+        "item": 183,
+        "text": "3.59%",
+        "chance": 0.035909090909091
+      },
+      {
+        "item": 189,
+        "text": "3.59%",
+        "chance": 0.035909090909091
+      },
+      {
+        "item": 201,
+        "text": "3.59%",
+        "chance": 0.035909090909091
+      },
+      {
+        "item": 202,
+        "text": "3.59%",
+        "chance": 0.035909090909091
+      },
+      {
+        "item": 150,
+        "text": "0.125% while offered",
+        "chance": 0.00125
+      },
+      {
+        "item": 151,
+        "text": "0.125% while offered",
+        "chance": 0.00125
+      },
+      {
+        "item": 435,
+        "text": "0.125% while offered",
+        "chance": 0.00125
+      },
+      {
+        "item": 436,
+        "text": "0.25% while offered",
+        "chance": 0.0025
+      },
+      {
+        "item": 490,
+        "text": "0.125% while offered",
+        "chance": 0.00125
+      },
+      {
+        "item": 493,
+        "text": "0.125% while offered",
+        "chance": 0.00125
+      },
+      {
+        "item": 518,
+        "text": "0.125% while offered",
+        "chance": 0.00125
+      },
+      {
+        "item": 210,
+        "text": "0.25%",
+        "chance": 0.0025
+      }
+    ]
+  },
+  {
+    "id": "Cosmic",
+    "icon": 70496901033552,
+    "name": "Cosmic Box",
+    "event": null,
+    "price": {
+      "text": "50 Cosmite",
+      "amount": 50,
+      "currency": "Cosmite"
+    },
+    "sources": [
+      "Bought with Cosmite in the **Boxes** menu"
+    ],
+    "contents": [
+      {
+        "item": 52,
+        "text": "3.56%",
+        "chance": 0.035636363636364
+      },
+      {
+        "item": 115,
+        "text": "3.56%",
+        "chance": 0.035636363636364
+      },
+      {
+        "item": 142,
+        "text": "3.56%",
+        "chance": 0.035636363636364
+      },
+      {
+        "item": 152,
+        "text": "3.56%",
+        "chance": 0.035636363636364
+      },
+      {
+        "item": 153,
+        "text": "3.56%",
+        "chance": 0.035636363636364
+      },
+      {
+        "item": 154,
+        "text": "3.56%",
+        "chance": 0.035636363636364
+      },
+      {
+        "item": 155,
+        "text": "3.56%",
+        "chance": 0.035636363636364
+      },
+      {
+        "item": 183,
+        "text": "3.56%",
+        "chance": 0.035636363636364
+      },
+      {
+        "item": 189,
+        "text": "3.56%",
+        "chance": 0.035636363636364
+      },
+      {
+        "item": 201,
+        "text": "3.56%",
+        "chance": 0.035636363636364
+      },
+      {
+        "item": 202,
+        "text": "3.56%",
+        "chance": 0.035636363636364
+      },
+      {
+        "item": 212,
+        "text": "3.33%",
+        "chance": 0.033333333333333
+      },
+      {
+        "item": 223,
+        "text": "3.33%",
+        "chance": 0.033333333333333
+      },
+      {
+        "item": 224,
+        "text": "3.33%",
+        "chance": 0.033333333333333
+      },
+      {
+        "item": 150,
+        "text": "0.2% while offered",
+        "chance": 0.002
+      },
+      {
+        "item": 151,
+        "text": "0.2% while offered",
+        "chance": 0.002
+      },
+      {
+        "item": 435,
+        "text": "0.2% while offered",
+        "chance": 0.002
+      },
+      {
+        "item": 436,
+        "text": "0.4% while offered",
+        "chance": 0.004
+      },
+      {
+        "item": 490,
+        "text": "0.2% while offered",
+        "chance": 0.002
+      },
+      {
+        "item": 493,
+        "text": "0.2% while offered",
+        "chance": 0.002
+      },
+      {
+        "item": 518,
+        "text": "0.2% while offered",
+        "chance": 0.002
+      },
+      {
+        "item": 210,
+        "text": "0.4%",
+        "chance": 0.004
+      }
+    ]
+  },
+  {
+    "id": "Solar",
+    "icon": 96343334761487,
+    "name": "Solar Box",
+    "event": null,
+    "price": null,
+    "sources": [
+      "Found in crates",
+      "Earned by reincarnating"
+    ],
+    "contents": [
+      {
+        "item": 52,
+        "text": "6.36%",
+        "chance": 0.063636363636364
+      },
+      {
+        "item": 115,
+        "text": "6.36%",
+        "chance": 0.063636363636364
+      },
+      {
+        "item": 142,
+        "text": "6.36%",
+        "chance": 0.063636363636364
+      },
+      {
+        "item": 152,
+        "text": "6.36%",
+        "chance": 0.063636363636364
+      },
+      {
+        "item": 153,
+        "text": "6.36%",
+        "chance": 0.063636363636364
+      },
+      {
+        "item": 154,
+        "text": "6.36%",
+        "chance": 0.063636363636364
+      },
+      {
+        "item": 155,
+        "text": "6.36%",
+        "chance": 0.063636363636364
+      },
+      {
+        "item": 183,
+        "text": "6.36%",
+        "chance": 0.063636363636364
+      },
+      {
+        "item": 189,
+        "text": "6.36%",
+        "chance": 0.063636363636364
+      },
+      {
+        "item": 201,
+        "text": "6.36%",
+        "chance": 0.063636363636364
+      },
+      {
+        "item": 202,
+        "text": "6.36%",
+        "chance": 0.063636363636364
+      },
+      {
+        "item": 212,
+        "text": "9.5%",
+        "chance": 0.095
+      },
+      {
+        "item": 223,
+        "text": "9.5%",
+        "chance": 0.095
+      },
+      {
+        "item": 224,
+        "text": "9.5%",
+        "chance": 0.095
+      },
+      {
+        "item": 150,
+        "text": "0.375% while offered",
+        "chance": 0.00375
+      },
+      {
+        "item": 151,
+        "text": "0.375% while offered",
+        "chance": 0.00375
+      },
+      {
+        "item": 435,
+        "text": "0.375% while offered",
+        "chance": 0.00375
+      },
+      {
+        "item": 436,
+        "text": "0.75% while offered",
+        "chance": 0.0075
+      },
+      {
+        "item": 490,
+        "text": "0.375% while offered",
+        "chance": 0.00375
+      },
+      {
+        "item": 493,
+        "text": "0.375% while offered",
+        "chance": 0.00375
+      },
+      {
+        "item": 518,
+        "text": "0.375% while offered",
+        "chance": 0.00375
+      },
+      {
+        "item": 210,
+        "text": "0.75%",
+        "chance": 0.0075
+      }
+    ]
+  },
+  {
+    "id": "Sacred",
+    "icon": 71903124729015,
+    "name": "Sacred Box",
+    "event": null,
+    "price": null,
+    "sources": [],
+    "contents": [
+      {
+        "item": 127,
+        "text": "8.33%",
+        "chance": 0.083333333333333
+      },
+      {
+        "item": 164,
+        "text": "8.33%",
+        "chance": 0.083333333333333
+      },
+      {
+        "item": 203,
+        "text": "8.33%",
+        "chance": 0.083333333333333
+      },
+      {
+        "item": 210,
+        "text": "8.33%",
+        "chance": 0.083333333333333
+      },
+      {
+        "item": 233,
+        "text": "8.33%",
+        "chance": 0.083333333333333
+      },
+      {
+        "item": 275,
+        "text": "8.33%",
+        "chance": 0.083333333333333
+      },
+      {
+        "item": 328,
+        "text": "8.33%",
+        "chance": 0.083333333333333
+      },
+      {
+        "item": 334,
+        "text": "8.33%",
+        "chance": 0.083333333333333
+      },
+      {
+        "item": 422,
+        "text": "8.33%",
+        "chance": 0.083333333333333
+      },
+      {
+        "item": 432,
+        "text": "8.33%",
+        "chance": 0.083333333333333
+      },
+      {
+        "item": 551,
+        "text": "8.33%",
+        "chance": 0.083333333333333
+      },
+      {
+        "item": 583,
+        "text": "8.33%",
+        "chance": 0.083333333333333
+      }
+    ]
+  },
+  {
+    "id": "Trick",
+    "icon": 140666381884485,
+    "name": "Trick Box",
+    "event": "halloween-2026",
+    "price": null,
+    "sources": [],
+    "contents": [
+      {
+        "item": 546,
+        "text": "16.3%",
+        "chance": 0.16333333333333
+      },
+      {
+        "item": 547,
+        "text": "16.3%",
+        "chance": 0.16333333333333
+      },
+      {
+        "item": 548,
+        "text": "16.3%",
+        "chance": 0.16333333333333
+      },
+      {
+        "item": 549,
+        "text": "16.3%",
+        "chance": 0.16333333333333
+      },
+      {
+        "item": 550,
+        "text": "16.3%",
+        "chance": 0.16333333333333
+      },
+      {
+        "item": 580,
+        "text": "16.3%",
+        "chance": 0.16333333333333
+      },
+      {
+        "item": 551,
+        "text": "2%",
+        "chance": 0.02
+      }
+    ]
+  }
+]

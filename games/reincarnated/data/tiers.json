@@ -1,0 +1,271 @@
+[
+  {
+    "id": 1,
+    "name": "Shop Dropper",
+    "colors": [
+      "#8eb0ff",
+      "#c1d9ff"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 2,
+    "name": "Shop Furnace",
+    "colors": [
+      "#a4dbff",
+      "#c0b3ff"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 3,
+    "name": "Shop Upgrader",
+    "colors": [
+      "#707aff",
+      "#9cc7ff"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 4,
+    "name": "Shop Machine",
+    "colors": [
+      "#a6caff",
+      "#b3a0ff"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 5,
+    "name": "Cosmite",
+    "colors": [
+      "#cc74ff",
+      "#906eff"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 6,
+    "name": "Reincarnation",
+    "colors": [
+      "#ffb45d",
+      "#ff8af0"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 7,
+    "name": "Shiny Reincarnation",
+    "colors": [
+      "#ad77ff",
+      "#ff8af0"
+    ],
+    "shinyBonus": 1.1
+  },
+  {
+    "id": 106,
+    "name": "Event Reincarnation",
+    "colors": [
+      "#ffd166",
+      "#c6ffcd"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 107,
+    "name": "Event Shiny",
+    "colors": [
+      "#c8ff80",
+      "#79e6ff"
+    ],
+    "shinyBonus": 1.1
+  },
+  {
+    "id": 108,
+    "name": "Secret Reincarnation",
+    "colors": [
+      "#9d0003",
+      "#2f0001"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 14,
+    "name": "Collectible",
+    "colors": [
+      "#83d4ff",
+      "#6fa1ff"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 109,
+    "name": "Shiny Secret",
+    "colors": [
+      "#47009d",
+      "#180035"
+    ],
+    "shinyBonus": 1.1
+  },
+  {
+    "id": 21,
+    "name": "Quest",
+    "colors": [
+      "#ffe682",
+      "#ff9a57"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 26,
+    "name": "Gift",
+    "colors": [
+      "#ff5c7a",
+      "#ffc85c"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 15,
+    "name": "Sacred",
+    "colors": [
+      "#ad87e7",
+      "#9084e7"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 16,
+    "name": "Exalted",
+    "colors": [
+      "#00ffff"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 8,
+    "name": "Evolution",
+    "colors": [
+      "#ff5242",
+      "#ff823a"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 9,
+    "name": "Shiny Evolution",
+    "colors": [
+      "#ff77ed",
+      "#38c6ff"
+    ],
+    "shinyBonus": 1.2
+  },
+  {
+    "id": 110,
+    "name": "Event Evolution",
+    "colors": [
+      "#ff7842",
+      "#ffd166"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 111,
+    "name": "Event Shiny Evolution",
+    "colors": [
+      "#79e6ff",
+      "#ff77ed"
+    ],
+    "shinyBonus": 1.2
+  },
+  {
+    "id": 10,
+    "name": "Fusion",
+    "colors": [
+      "#4c67ff",
+      "#29ff89"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 11,
+    "name": "Shiny Fusion",
+    "colors": [
+      "#38c6ff",
+      "#fcff41"
+    ],
+    "shinyBonus": 1.2
+  },
+  {
+    "id": 12,
+    "name": "Ascension",
+    "colors": [
+      "#fff0b3",
+      "#ffa4a4"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 13,
+    "name": "Shiny Ascension",
+    "colors": [
+      "#ffa070",
+      "#af2eff"
+    ],
+    "shinyBonus": 1.2
+  },
+  {
+    "id": 19,
+    "name": "Reignited",
+    "colors": [
+      "#6a0000",
+      "#ff8800"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 20,
+    "name": "Shiny Reignited",
+    "colors": [
+      "#2c006a",
+      "#00d2ff"
+    ],
+    "shinyBonus": 1.2
+  },
+  {
+    "id": 18,
+    "name": "Conglomeration",
+    "colors": [
+      "#ff00c1",
+      "#5252ff"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 25,
+    "name": "Challenge",
+    "colors": [
+      "#ff1521",
+      "#ff2e70"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 23,
+    "name": "Divine",
+    "colors": [
+      "#45df57",
+      "#a9ff6f"
+    ],
+    "shinyBonus": null
+  },
+  {
+    "id": 99,
+    "name": "Exclusive",
+    "colors": [
+      "#b459ff",
+      "#ff6cff"
+    ],
+    "shinyBonus": null
+  }
+]

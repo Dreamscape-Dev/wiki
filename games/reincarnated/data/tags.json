@@ -1,0 +1,668 @@
+[
+  {
+    "key": "Amalgamate",
+    "name": "Amalgamate",
+    "text": null,
+    "label": "Amalgamate tag"
+  },
+  {
+    "key": "Anvils",
+    "name": "Anvils",
+    "text": null,
+    "label": "Anvils tag"
+  },
+  {
+    "key": "Attribute Process Reaction",
+    "name": "Attribute Process Reaction",
+    "text": null,
+    "label": "Attribute Process Reaction tag"
+  },
+  {
+    "key": "Axis of Time",
+    "name": "Axis of Time",
+    "text": null,
+    "label": "Axis of Time tag"
+  },
+  {
+    "key": "Base Upgrade",
+    "name": "Base Upgrade",
+    "text": "Base upgrades are used to passively upgrade all ores on your base. It usually takes a processor being fed ores.\n\nLike, for example: Whenever an ore marked **Luminium** is processed in the **Luminium Pillar**, every ore on your base is upgraded by **x5**. Each ore only gets this once.",
+    "label": "Base Upgrade tag"
+  },
+  {
+    "key": "Blood Consumption",
+    "name": "Blood Consumption",
+    "text": "Ores with a harmful effect (**Poison**, **Fire**, **Weaken** or **Overload**) have it **consumed**, and gain an extra **multiplier**.",
+    "label": "Blood Consumption tag"
+  },
+  {
+    "key": "Button",
+    "name": "Button",
+    "text": "A **button** on this item can be **pressed** and/or **stood upon**, increasing the **power** of the item the **longer it is pressed**.\nThis power boost decreases when the button is not pressed.\n\nMaximum Power: **x2.5**\nIncrease Rate: **+0.025** every second\nDecrease Rate: **-0.006** every second",
+    "label": "Button tag"
+  },
+  {
+    "key": "Candy Mine",
+    "name": "Candy Mine",
+    "text": "Candy mines only give candy ore, which cannot be processed for money.\n\nThese mines are from the **Halloween 2026 Event**.",
+    "label": "Candy Mine tag"
+  },
+  {
+    "key": "Candy Processor",
+    "name": "Candy Processor",
+    "text": "Candy Processors are from the **Halloween 2026 Event**, and can only process candy ores.\n\nThey do not have a **multiplier.**",
+    "label": "Candy Processor tag"
+  },
+  {
+    "key": "Candy Step",
+    "name": "Candy Step",
+    "text": "These upgraders only work on **candy ores**, and **cannot** upgrade **regular ores**, the upgraders have to be placed in **specific order** depending on the candy order given.",
+    "label": "Candy Step tag"
+  },
+  {
+    "key": "Cauldron Brew",
+    "name": "Cauldron Brew",
+    "text": "Ingredients spawn around this upgrader every **30s**, up to **3** at a time. Collecting each one adds **20%** to its multiplier, up to **10** of them (**x3** on top of its own).\n\nThe brew loses an ingredient every **1m** after the most recent ingredient has been collected",
+    "label": "Cauldron Brew tag"
+  },
+  {
+    "key": "Chance",
+    "name": "Chance",
+    "text": null,
+    "label": "Chance tag"
+  },
+  {
+    "key": "Cheaty Roulette",
+    "name": "Cheaty Roulette",
+    "text": null,
+    "label": "Cheaty Roulette tag"
+  },
+  {
+    "key": "Cleanse",
+    "name": "Cleanse",
+    "text": null,
+    "label": "Cleanse tag"
+  },
+  {
+    "key": "Collection Reaction",
+    "name": "Collection Reaction",
+    "text": "Ores are multiplied by a certain amount depending on your current item collection.",
+    "label": "Collection Reaction tag"
+  },
+  {
+    "key": "Color",
+    "name": "Color",
+    "text": "Changes the color of your ore when it passes through these upgraders.\n\nThe colors differ from item to item: each item's Index card shows its own.",
+    "label": "Color tag"
+  },
+  {
+    "key": "Compression",
+    "name": "Compression",
+    "text": "Ores have their sizes changed, while keeping the same weight they had beforehand.",
+    "label": "Compression tag"
+  },
+  {
+    "key": "Cornered",
+    "name": "Cornered",
+    "text": null,
+    "label": "Cornered tag"
+  },
+  {
+    "key": "Dedicated",
+    "name": "Dedicated",
+    "text": "Ores gain more multi the **longer you've played** when passing through these upgraders.",
+    "label": "Dedicated tag"
+  },
+  {
+    "key": "Delay",
+    "name": "Delay",
+    "text": null,
+    "label": "Delay tag"
+  },
+  {
+    "key": "Delayed Multiply",
+    "name": "Delayed Multiply",
+    "text": "Delayed multiply makes ores be upgraded **only after** the specified amount of time has been reached.",
+    "label": "Delayed Multiply tag"
+  },
+  {
+    "key": "Density Change",
+    "name": "Density Change",
+    "text": "When ores go through these upgraders, their density can either be **increased**, or **decreased**.",
+    "label": "Density Change tag"
+  },
+  {
+    "key": "Density Reaction",
+    "name": "Density Reaction",
+    "text": "Ores gain **multiplier** depending on the ore's density.\n\nOres usually need **increased** **density** for these upgraders max multiplier.",
+    "label": "Density Reaction tag"
+  },
+  {
+    "key": "Destroy Chance",
+    "name": "Destroy Chance",
+    "text": "When ores pass through these upgraders, they have a chance to be destroyed.\n\nFor Example, on [[item:470]], and [[item:482]]:\n\nHas a **10%** chance to **destroy** your ores.",
+    "label": "Destroy Chance tag"
+  },
+  {
+    "key": "Directional",
+    "name": "Directional",
+    "text": null,
+    "label": "Directional tag"
+  },
+  {
+    "key": "Duplicate Ore",
+    "name": "Duplicate Ore",
+    "text": null,
+    "label": "Duplicate Ore tag"
+  },
+  {
+    "key": "Effect Affinity",
+    "name": "Effect Affinity",
+    "text": "This tag effect reacts to ores having a status effect it is seeking.",
+    "label": "Effect Affinity tag"
+  },
+  {
+    "key": "Effect Applications",
+    "name": "Effect Applications",
+    "text": null,
+    "label": "Effect Applications tag"
+  },
+  {
+    "key": "Effect Immunity",
+    "name": "Effect Immunity",
+    "text": "Effect Immunity is an ore tag effect that allows for immunities to either certain ore destroying effects, or a general immunity to one being given to an ore.",
+    "label": "Effect Immunity tag"
+  },
+  {
+    "key": "Effect Reaction",
+    "name": "Effect Reaction",
+    "text": "Effect Reactions cause ores to be upgraded more depending on if **status** **effects** are currently on the ore.",
+    "label": "Effect Reaction tag"
+  },
+  {
+    "key": "Effect Tag Count Reaction",
+    "name": "Effect Tag Count Reaction",
+    "text": "This tag effect feeds on how many times an ore has been upgraded so far, before being passed through these upgraders.",
+    "label": "Effect Tag Count Reaction tag"
+  },
+  {
+    "key": "Empower",
+    "name": "Empower",
+    "text": "When ores are empowered, they will slowly gain their multi over a period of time.",
+    "label": "Empower tag"
+  },
+  {
+    "key": "Fire",
+    "name": "Fire",
+    "text": "Items with **Fire** set ores alight. A burning ore is **destroyed** after a few seconds, so it has to reach a processor first. Each item's Index card says how long.\n\nFires can be put out in time: the [[item:11]] does it with its [[tag:Cleanse]].\n\nBurning ores also gain **Fired** effect tags, which some items react to. See [[tag:Effect Reaction]].",
+    "label": "Fire tag"
+  },
+  {
+    "key": "Fish Scaling",
+    "name": "Fish Scaling",
+    "text": null,
+    "label": "Fish Scaling tag"
+  },
+  {
+    "key": "Flawless Scaling",
+    "name": "Flawless Scaling",
+    "text": "Ores gain an extra 10% for every **flawless** ticketed run of the **Halloween 2026 Minigames**. Up to 1.5 times.\n\nEach Flawless collectible item has it's own needed **flawless** win, for example, all **Maze Escape** flawless wins go towards **Corn Maze Turn**.",
+    "label": "Flawless Scaling tag"
+  },
+  {
+    "key": "Freeze",
+    "name": "Freeze",
+    "text": "**Frozen** ores become **immune** to **fire** for a short period of time, being able to protect themselves a certain amount of times.",
+    "label": "Freeze tag"
+  },
+  {
+    "key": "Fright",
+    "name": "Fright",
+    "text": null,
+    "label": "Fright tag"
+  },
+  {
+    "key": "Gate",
+    "name": "Gate",
+    "text": null,
+    "label": "Gate tag"
+  },
+  {
+    "key": "Gift",
+    "name": "Gift",
+    "text": "Place it on your base and **open** it to get the items associated. You keep the present after opening.\n\nEach individual gift you own only opens once.",
+    "label": "Gift tag"
+  },
+  {
+    "key": "Gift Scaling",
+    "name": "Gift Scaling",
+    "text": null,
+    "label": "Gift Scaling tag"
+  },
+  {
+    "key": "Glitch",
+    "name": "Glitch",
+    "text": null,
+    "label": "Glitch tag"
+  },
+  {
+    "key": "Growth",
+    "name": "Growth",
+    "text": null,
+    "label": "Growth tag"
+  },
+  {
+    "key": "Hungry Pyre",
+    "name": "Hungry Pyre",
+    "text": null,
+    "label": "Hungry Pyre tag"
+  },
+  {
+    "key": "Initial Velocity",
+    "name": "Initial Velocity",
+    "text": "Initial Velocity **affects mines** that boost out ores when dropping them.",
+    "label": "Initial Velocity tag"
+  },
+  {
+    "key": "Item Age Reaction",
+    "name": "Item Age Reaction",
+    "text": "The **longer** these items are placed, the **better** the multiplier will be for ores that pass through.",
+    "label": "Item Age Reaction tag"
+  },
+  {
+    "key": "Item Grant",
+    "name": "Item Grant",
+    "text": null,
+    "label": "Item Grant tag"
+  },
+  {
+    "key": "Knock Scaling",
+    "name": "Knock Scaling",
+    "text": null,
+    "label": "Knock Scaling tag"
+  },
+  {
+    "key": "Lap Counter",
+    "name": "Lap Counter",
+    "text": null,
+    "label": "Lap Counter tag"
+  },
+  {
+    "key": "Life Link",
+    "name": "Life Link",
+    "text": null,
+    "label": "Life Link tag"
+  },
+  {
+    "key": "Luminium",
+    "name": "Luminium",
+    "text": "Applies the **Luminium** attribute to ores. This does nothing on its own: only items that look for **Luminium** ores react to it.",
+    "label": "Luminium tag"
+  },
+  {
+    "key": "Marked for Death",
+    "name": "Marked for Death",
+    "text": null,
+    "label": "Marked for Death tag"
+  },
+  {
+    "key": "Mass Force",
+    "name": "Mass Force",
+    "text": null,
+    "label": "Mass Force tag"
+  },
+  {
+    "key": "Material",
+    "name": "Material",
+    "text": "Changes the **material** of your ore.\n\nOn [[item:445]]:\n\nTurns your ores to **Neon**.\n\nOn [[item:501]]:\n\nTurns your ores to **Foil**.",
+    "label": "Material tag"
+  },
+  {
+    "key": "Multiple Effect Affinities",
+    "name": "Multiple Effect Affinities",
+    "text": null,
+    "label": "Multiple Effect Affinities tag"
+  },
+  {
+    "key": "Multiple Effect Reactions",
+    "name": "Multiple Effect Reactions",
+    "text": null,
+    "label": "Multiple Effect Reactions tag"
+  },
+  {
+    "key": "Multiple Tag Reactions",
+    "name": "Multiple Tag Reactions",
+    "text": null,
+    "label": "Multiple Tag Reactions tag"
+  },
+  {
+    "key": "Mysterious Collisions",
+    "name": "Mysterious Collisions",
+    "text": null,
+    "label": "Mysterious Collisions tag"
+  },
+  {
+    "key": "Noodle Bites",
+    "name": "Noodle Bites",
+    "text": null,
+    "label": "Noodle Bites tag"
+  },
+  {
+    "key": "Ore Filter",
+    "name": "Ore Filter",
+    "text": null,
+    "label": "Ore Filter tag"
+  },
+  {
+    "key": "Ore Stopper",
+    "name": "Ore Stopper",
+    "text": null,
+    "label": "Ore Stopper tag"
+  },
+  {
+    "key": "Overflow",
+    "name": "Overflow",
+    "text": null,
+    "label": "Overflow tag"
+  },
+  {
+    "key": "Overload",
+    "name": "Overload",
+    "text": "Ores gain value over a period of time, but will be destroyed at the end of that specified time.\n\nIt's best to use these upgraders somewhere near the end of your setup, so they don't accidentally die.",
+    "label": "Overload tag"
+  },
+  {
+    "key": "Pass Scaling",
+    "name": "Pass Scaling",
+    "text": null,
+    "label": "Pass Scaling tag"
+  },
+  {
+    "key": "Phoenix Flame",
+    "name": "Phoenix Flame",
+    "text": null,
+    "label": "Phoenix Flame tag"
+  },
+  {
+    "key": "Placement Roll",
+    "name": "Placement Roll",
+    "text": null,
+    "label": "Placement Roll tag"
+  },
+  {
+    "key": "Plasma",
+    "name": "Plasma",
+    "text": null,
+    "label": "Plasma tag"
+  },
+  {
+    "key": "Poison",
+    "name": "Poison",
+    "text": "When ores are **poisoned**, they will start to lose a percentage of their value after a grace period has been reached.",
+    "label": "Poison tag"
+  },
+  {
+    "key": "Pretty Pink Princess",
+    "name": "Pretty Pink Princess",
+    "text": null,
+    "label": "Pretty Pink Princess tag"
+  },
+  {
+    "key": "Ramp",
+    "name": "Ramp",
+    "text": null,
+    "label": "Ramp tag"
+  },
+  {
+    "key": "Ramping Multiplier",
+    "name": "Ramping Multiplier",
+    "text": null,
+    "label": "Ramping Multiplier tag"
+  },
+  {
+    "key": "Ramping Multiplier Until Upgrade",
+    "name": "Ramping Multiplier Until Upgrade",
+    "text": null,
+    "label": "Ramping Multiplier Until Upgrade tag"
+  },
+  {
+    "key": "Random Application",
+    "name": "Random Application",
+    "text": "Randomly gives a specified array of effects to the ore after passing through.\n\nOn [[item:449]]:\n\nEach ore is randomly given one of: **Fire**, **Freeze**, **Empower**.",
+    "label": "Random Application tag"
+  },
+  {
+    "key": "Random Base Upgrade",
+    "name": "Random Base Upgrade",
+    "text": "This effect multiplies the value of a random active ore on your base.",
+    "label": "Random Base Upgrade tag"
+  },
+  {
+    "key": "Random Conveyor Speed",
+    "name": "Random Conveyor Speed",
+    "text": null,
+    "label": "Random Conveyor Speed tag"
+  },
+  {
+    "key": "Random Multiplier",
+    "name": "Random Multiplier",
+    "text": "This effect assigns a **randomized number multiplier** to a random ore active on your base.",
+    "label": "Random Multiplier tag"
+  },
+  {
+    "key": "Receiver",
+    "name": "Receiver",
+    "text": null,
+    "label": "Receiver tag"
+  },
+  {
+    "key": "Rekindled",
+    "name": "Rekindled",
+    "text": null,
+    "label": "Rekindled tag"
+  },
+  {
+    "key": "Resize",
+    "name": "Resize",
+    "text": null,
+    "label": "Resize tag"
+  },
+  {
+    "key": "Ring of Swords",
+    "name": "Ring of Swords",
+    "text": null,
+    "label": "Ring of Swords tag"
+  },
+  {
+    "key": "Robux Scaling",
+    "name": "Robux Scaling",
+    "text": null,
+    "label": "Robux Scaling tag"
+  },
+  {
+    "key": "Rollback",
+    "name": "Rollback",
+    "text": null,
+    "label": "Rollback tag"
+  },
+  {
+    "key": "Rougher Times",
+    "name": "Rougher Times",
+    "text": null,
+    "label": "Rougher Times tag"
+  },
+  {
+    "key": "Sacrifice",
+    "name": "Sacrifice",
+    "text": "Sacrifice makes ores have a chance to be **destroyed** after a **certain amount of time**, but if they **survive**, their value is **multiplied**.\n\nOn [[item:252]]:\n\nOres have a **50%** chance of being **destroyed** after 10s.\n\nBut, if they survive, their value will be multiplied by **x20**.",
+    "label": "Sacrifice tag"
+  },
+  {
+    "key": "Scale",
+    "name": "Scale",
+    "text": "Increases an ore's **size**.",
+    "label": "Scale tag"
+  },
+  {
+    "key": "Sender",
+    "name": "Sender",
+    "text": null,
+    "label": "Sender tag"
+  },
+  {
+    "key": "Set Item Directional Velocity",
+    "name": "Set Item Directional Velocity",
+    "text": null,
+    "label": "Set Item Directional Velocity tag"
+  },
+  {
+    "key": "Shadowflame",
+    "name": "Shadowflame",
+    "text": "Ores affected by shadowflame will simply gain value over a period of time, shadowflame **does not kill ores**.",
+    "label": "Shadowflame tag"
+  },
+  {
+    "key": "Shape",
+    "name": "Shape",
+    "text": "Changes the shape of ores.",
+    "label": "Shape tag"
+  },
+  {
+    "key": "Skeletal Imbuement",
+    "name": "Skeletal Imbuement",
+    "text": null,
+    "label": "Skeletal Imbuement tag"
+  },
+  {
+    "key": "Skill Scaling",
+    "name": "Skill Scaling",
+    "text": null,
+    "label": "Skill Scaling tag"
+  },
+  {
+    "key": "Smartypants",
+    "name": "Smartypants",
+    "text": "The ore's next **10** multiplying upgrades are each boosted by **+0.25%** for every **Fusion**, **Conglomeration**, **Evolution** and **Reignited** on your base.\n\nNo cap, and shinies count too!",
+    "label": "Smartypants tag"
+  },
+  {
+    "key": "Soul Toll",
+    "name": "Soul Toll",
+    "text": null,
+    "label": "Soul Toll tag"
+  },
+  {
+    "key": "Sparkling",
+    "name": "Sparkling",
+    "text": null,
+    "label": "Sparkling tag"
+  },
+  {
+    "key": "Spider Spires",
+    "name": "Spider Spires",
+    "text": null,
+    "label": "Spider Spires tag"
+  },
+  {
+    "key": "Starburst",
+    "name": "Starburst",
+    "text": null,
+    "label": "Starburst tag"
+  },
+  {
+    "key": "Static Shock",
+    "name": "Static Shock",
+    "text": null,
+    "label": "Static Shock tag"
+  },
+  {
+    "key": "Stepped Upgrades",
+    "name": "Stepped Upgrades",
+    "text": "This tag effect makes ores that pass through them, have an extra multiplier, but only for a certain amount of upgraders.\n\nIt's also important to note that the upgrades vary; usually having a numerical pattern, hence the name 'Stepped Upgrades'.\n\nOn [[item:468]]:\n\nThe ore's next **5** upgrades are each boosted: **x1.5**, **x1.4**, **x1.3**, **x1.2**, **x1.1**.\n\nOn [[item:500]]:\n\nThe ore's next **20** multiplying upgrades are each boosted, from **x1.05** up to **x2**.",
+    "label": "Stepped Upgrades tag"
+  },
+  {
+    "key": "Stuffing Scaling",
+    "name": "Stuffing Scaling",
+    "text": null,
+    "label": "Stuffing Scaling tag"
+  },
+  {
+    "key": "Tag Count Reaction",
+    "name": "Tag Count Reaction",
+    "text": "This effect **multiplies** ore depending on that ore's **current upgrade count**.\n\nYou should place these upgrades **near the end** of your setup for the **best maximum multiplier**.",
+    "label": "Tag Count Reaction tag"
+  },
+  {
+    "key": "Tag Death Chance",
+    "name": "Tag Death Chance",
+    "text": null,
+    "label": "Tag Death Chance tag"
+  },
+  {
+    "key": "Tag Reaction",
+    "name": "Tag Reaction",
+    "text": null,
+    "label": "Tag Reaction tag"
+  },
+  {
+    "key": "Tailwind",
+    "name": "Tailwind",
+    "text": null,
+    "label": "Tailwind tag"
+  },
+  {
+    "key": "Time Reaction",
+    "name": "Time Reaction",
+    "text": null,
+    "label": "Time Reaction tag"
+  },
+  {
+    "key": "Transparency",
+    "name": "Transparency",
+    "text": null,
+    "label": "Transparency tag"
+  },
+  {
+    "key": "Turn",
+    "name": "Turn",
+    "text": null,
+    "label": "Turn tag"
+  },
+  {
+    "key": "Unique Fish Scaling",
+    "name": "Unique Fish Scaling",
+    "text": null,
+    "label": "Unique Fish Scaling tag"
+  },
+  {
+    "key": "Value Scanner",
+    "name": "Value Scanner",
+    "text": null,
+    "label": "Value Scanner tag"
+  },
+  {
+    "key": "Vehicle",
+    "name": "Vehicle",
+    "text": null,
+    "label": "Vehicle tag"
+  },
+  {
+    "key": "Weaken",
+    "name": "Weaken",
+    "text": "Weaken affects ores by making them **lose a percentage of their value over time**.",
+    "label": "Weaken tag"
+  },
+  {
+    "key": "Windless Boost",
+    "name": "Windless Boost",
+    "text": null,
+    "label": "Windless Boost tag"
+  },
+  {
+    "key": "Wish Scaling",
+    "name": "Wish Scaling",
+    "text": null,
+    "label": "Wish Scaling tag"
+  }
+]
