@@ -28,6 +28,7 @@ jobs:
         run: node scripts/sync-data.mjs
         env:
           WIKI_FEED_URL: ${{ secrets.WIKI_FEED_URL }}
+          WIKI_FEED_SECRET: ${{ secrets.WIKI_FEED_SECRET }}
       - name: Commit it as Dreamscape
         if: steps.sync.outputs.changed == 'true'
         run: |

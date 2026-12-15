@@ -5,13 +5,15 @@
 //
 // The feed is private: Dreamscape keeps the newest copy of what each live game
 // published (see docs/DATA.md), and only this repository's scheduled sync can
-// read it. Its address comes from the WIKI_FEED_URL repository secret.
+// read it. Its address and key come from the WIKI_FEED_URL and
+// WIKI_FEED_SECRET repository secrets.
 // Nothing is written unless the feed holds a newer game version than the repo,
 // so running it often is harmless.
 import { appendFile, mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const FEED_URL = (process.env.WIKI_FEED_URL ?? "").replace(/\/+$/, "");
+const FEED_SECRET = (process.env.WIKI_FEED_SECRET ?? "").trim();
 const LISTS = ["tiers", "items", "tags", "boxes", "events", "updates"];
 const SLUG = /^[a-z0-9-]+$/;
 
@@ -40,9 +42,12 @@ function validate(game, doc) {
 }
 
 async function sync(game) {
-  const res = await fetch(`${FEED_URL}/${game}`, { headers: { accept: "application/json" } });
+  const res = await fetch(`${FEED_URL}/${game}`, {
+    headers: { accept: "application/json", authorization: `Bearer ${FEED_SECRET}` },
+  });
   if (res.status === 404) return { game, status: "none", note: "nothing published yet" };
-  if (!res.ok) throw new Error(`${game}: the feed answered ${res.status}`);
+  if (res.status === 401) throw new Error(`the feed refused the key (401). WIKI_FEED_SECRET must match the server's.`);
+  if (!res.ok) throw new Error(`the feed answered ${res.status}`);
   const doc = await res.json();
   validate(game, doc);
 
@@ -58,8 +63,9 @@ async function sync(game) {
   return { game, status: "updated", version, note: `version ${have || "none"} to ${version}` };
 }
 
-if (!FEED_URL) {
-  console.error("WIKI_FEED_URL is not set. Only the scheduled sync can fetch game data; docs/DATA.md says how to build without it.");
+if (!FEED_URL || !FEED_SECRET) {
+  const missing = FEED_URL ? "WIKI_FEED_SECRET" : "WIKI_FEED_URL";
+  console.error(`${missing} is not set. Only the scheduled sync can fetch game data; docs/DATA.md says how to build without it.`);
   process.exit(1);
 }
 
