@@ -16,7 +16,7 @@ sections:
       Under the **ORE LIMIT** bar at the top of your screen is your income: money per second over the last 10 seconds. Watch it as you change your line to see what helped.
   - title: Starting money
     text: |
-      Every life starts with **$250**, and reincarnating sets your money back to it. The **Starting Money** upgrade in the Upgrade tree raises it. Each level sets a new amount:
+      You start with **$250**, and reincarnating sets your money back to it. The **Starting Money** upgrade in the Upgrade tree raises it. Each level sets a new amount:
     table:
       columns: [Level, Each life starts with]
       rows:
@@ -60,7 +60,7 @@ sections:
         - ["[[item:313]]", "$7.5De", "$500K"]
     callout:
       title: Other prices that grow
-      text: The reincarnation price goes up every life. The Upgrade tree's doors cost money too, starting with **Unlock Upgrades** at $1QN.
+      text: The reincarnation price goes up each time you reincarnate. The Upgrade tree's doors cost money too, starting with **Unlock Upgrades** at $1QN.
   - title: Reading big numbers
     text: |
       The game shortens big numbers with suffixes. To see numbers of a million or more as 1.50e+21 instead, turn on **Scientific Notation** in **Settings** > **Graphics**.
@@ -84,5 +84,5 @@ sections:
       Money isn't your only currency:
 
       - **Cosmite** buys Cosmite items, which you keep when you reincarnate. It comes from the Premium menu and from events.
-      - **Reincarnites** come from reincarnating, one every life. They buy most of the permanent upgrades in the Upgrade tree. See [[guide:reincarnating]].
+      - **Reincarnites** come from reincarnating, one each time. They buy most of the permanent upgrades in the Upgrade tree. See [[guide:reincarnating]].
 related: [getting-started, placing-items, droppers, upgraders, processors]

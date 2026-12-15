@@ -10,7 +10,7 @@ sections:
     show: { items: [40, 41] }
   - title: Where shinies come from
     text: |
-      - **Reincarnating**: a 1 in 1,000 chance every life, better with a streak. See [[guide:reincarnating]].
+      - **Reincarnating**: a 1 in 1,000 chance each time, better with a streak. See [[guide:reincarnating]].
       - **Ascending**: a 1 in 20 chance of a <tier>13</tier> item, or 1 in 16 with **Shiny Asc. Chance**. See [[guide:ascension]].
       - **Reignition**: a reignited item you win can come out shiny. See [[guide:reignition]].
       - **Crafting**: shiny recipes at Carl's Garage. See [[guide:crafting]].
@@ -36,7 +36,7 @@ sections:
         - ["Reincarnation Streaks", "Starts your reincarnation streak."]
   - title: Streaks
     text: |
-      With **Reincarnation Streaks**, every life adds 1 to your streak, and each skipped life adds 1 more. Each point gives +0.25% Shiny Luck, up to +30% at a streak of 120. Hover the streak counter on the Reincarnate card to see your bonus.
+      With **Reincarnation Streaks**, each reincarnation adds 1 to your streak, and each skipped life adds 1 more. Each point gives +0.25% Shiny Luck, up to +30% at a streak of 120. Hover the streak counter on the Reincarnate card to see your bonus.
 
       A streak survives up to 10 minutes away. When you come back, reincarnate before the time on its hover runs out. Your best streak is saved in your stats.
   - title: Shiny Luck boosts

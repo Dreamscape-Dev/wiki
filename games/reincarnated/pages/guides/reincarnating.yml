@@ -2,7 +2,7 @@ title: Reincarnating
 category: Progression
 order: 1
 intro: |
-  Once you have enough money, open **Progression** (**C**) and press **Reincarnate**. You start a new life with a fresh base and a new item. The price goes up every life.
+  Once you have enough money, open **Progression** (**C**) and press **Reincarnate**. You start a new life with a fresh base and a new item. The price goes up each time.
 sections:
   - title: What resets
     text: |
@@ -15,11 +15,11 @@ sections:
         - ["Your base", "Everything else, back in your inventory"]
         - ["Money, back to $250, or more with the Starting Money upgrade", "Cosmite and crafted items"]
         - ["Shop items you bought", "Your blueprints"]
-  - title: What every life pays
+  - title: What reincarnating gives you
     text: |
-      Every life pays a Reincarnation item, **1 Reincarnite** and often a **Solar Box**. Reincarnites and Solar Boxes stop at your caps, 5,000 and 100 to start. The **Reincarnite Cap** and **Solar Box Cap** upgrades raise them. Nothing you hold over a cap is taken.
+      Each reincarnation gives you a Reincarnation item, **1 Reincarnite** and often a **Solar Box**. Reincarnites and Solar Boxes stop at your caps, 5,000 and 100 to start. The **Reincarnite Cap** and **Solar Box Cap** upgrades raise them. Nothing you hold over a cap is taken.
 
-      Solar Boxes come every life before your first ascension. Each ascension spaces them 3 lives further apart, up to every 15 lives.
+      Before your first ascension, every reincarnation gives a Solar Box. Each ascension spaces them 3 lives further apart, up to every 15 lives.
     table:
       columns: [Ascensions, A Solar Box every]
       rows:
@@ -40,7 +40,7 @@ sections:
     text: |
       Once you buy **Unlock Shinies** in Upgrades, every reincarnation has a 1 in 1,000 chance to give a shiny: a rarer version of the item, with its own name and look. Your odds right now are on the Stats menu under **Shiny Chance**.
 
-      The **Reincarnation Streaks** upgrade adds 1 to your streak every life. Each point gives +0.25% Shiny Luck, up to +30%. A streak survives up to 10 minutes away. More in [[guide:shinies]].
+      The **Reincarnation Streaks** upgrade adds 1 to your streak each time you reincarnate. Each point gives +0.25% Shiny Luck, up to +30%. A streak survives up to 10 minutes away. More in [[guide:shinies]].
     show: { items: [40, 41] }
   - title: Skipping lives
     text: |

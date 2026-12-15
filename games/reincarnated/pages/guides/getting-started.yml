@@ -18,7 +18,7 @@ sections:
       items: [4, 1, 2, 3]
   - title: Your first line
     text: |
-      Every life starts with **$250**. Press **E** to open your inventory. In your first life it lists the whole shop, and each item's price comes out of your money as you place it.
+      You start with **$250**. Press **E** to open your inventory. In your first life it lists the whole shop, and each item's price comes out of your money as you place it.
 
       - Place a [[item:4]] for $50. It drops a $2 ore every second.
       - Lay [[item:1]]s where its ore lands. Turn on **Direction Guide** on the placement bar to see where that is. Conveyors are free.
@@ -41,9 +41,9 @@ sections:
       The bar itself counts the ores on your base. While it's full, your droppers stop.
   - title: Reincarnate
     text: |
-      Once you have enough money, open **Progression** (**C**) and press **Reincarnate**. The price goes up every life.
+      Once you have enough money, open **Progression** (**C**) and press **Reincarnate**. The price goes up each time.
 
-      Your base is cleared, your money goes back to $250 and the shop items you bought are taken away. Everything else goes back to your inventory. Every life also pays a new Reincarnation item and a **Reincarnite**. See [[guide:reincarnating]].
+      Your base is cleared, your money goes back to $250 and the shop items you bought are taken away. Everything else goes back to your inventory. Each reincarnation also gives you a new Reincarnation item and a **Reincarnite**. See [[guide:reincarnating]].
   - title: Upgrades
     text: |
       Reincarnites buy permanent upgrades in the **Upgrades** menu (**T**). Reincarnating and ascending never take them away. Buy **Unlock Upgrades** for $1QN to start.
