@@ -1,0 +1,16 @@
+tag: Lap Counter
+summary: |
+  A conveyor that counts how many times each ore passes it. Once an ore has made its laps, the counter teleports it out of its side.
+sections:
+  - title: How it works
+    text: |
+      Set **Passes** and **Mode** from the counter's prompt. Passes goes from 0 to 1,000, and a new counter is set to 1.
+
+      - **Normal**: ores carry on until they've passed the counter that many times. On their next pass, they're teleported out of the side. At 2, an ore leaves on its third pass.
+      - **Inverted**: the opposite. Ores are teleported out of the side until they've passed that many times, then carry on.
+
+      Each counter keeps its own count for every ore. The (Right) counter sends ores out to the right, and the (Left) one to the left.
+  - title: Using it
+    text: |
+      A Lap Counter is a way out of a loop. Set Passes to the Use Limit of the upgraders in the loop, so each ore leaves once they're done with it. Put the sender to your main line at the counter's side.
+related: [Ore Filter, Ore Stopper, Gate, Sender, Receiver]

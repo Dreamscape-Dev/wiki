@@ -1,0 +1,10 @@
+tag: Resize
+summary: |
+  Sets the size of the ores an item makes.
+sections:
+  - title: How it works
+    text: |
+      [[item:95]] drops ores **0.5** studs on each side. Right after they drop, they grow to **1.25** studs on each side over 1 second.
+
+      Size doesn't change an ore's value.
+related: [Scale, Compression]

@@ -1,0 +1,10 @@
+tag: Ramp
+summary: |
+  Carries ores smoothly up a slope, so they can't be flung off it.
+sections:
+  - title: How it works
+    text: |
+      [[item:489]] has a slope up to a short flat. An ore that rides onto it is carried up at the speed it came in, with no friction or bouncing.
+
+      At the top, the ore is handed to the belt there and moves as that belt moves it, so a fast ore can't be thrown off the end.
+related: [Turn]

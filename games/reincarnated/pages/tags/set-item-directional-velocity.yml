@@ -1,0 +1,10 @@
+tag: Set Item Directional Velocity
+summary: |
+  Jump pads: they launch each ore up into the air and forward along the belt.
+sections:
+  - title: How it works
+    text: |
+      [[item:273]], its shiny [[item:451]] and [[item:370]] launch each ore that crosses them **50** studs per second upward and **20** studs per second forward.
+
+      The same pads have [[tag:Mass Force]], which sets the ore's weight while it flies.
+related: [Mass Force, Initial Velocity]

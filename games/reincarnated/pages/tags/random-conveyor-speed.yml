@@ -1,0 +1,10 @@
+tag: Random Conveyor Speed
+summary: |
+  A conveyor whose speed is rolled when you place it: anywhere from 8 to 20 studs per second.
+sections:
+  - title: How it works
+    text: |
+      Each [[item:428]] you place runs at its own random speed, from **8** to **20** studs per second, in place of the speed on its Index card. Two of them side by side can run at different speeds.
+
+      The speed stays with that conveyor, and rebuilding your base keeps it. Speed from Upgrades still applies on top.
+related: [Random Multiplier]
