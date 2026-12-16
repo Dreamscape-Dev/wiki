@@ -28,7 +28,7 @@ function guideCard(r, slug) {
   const g = r.m.guides.get(slug);
   if (!g) return "";
   const d = g.data;
-  return `<a class="card lift" href="${esc(r.m.url.guide(slug))}" style="padding:24px"><span class="cat" style="color:${guideColor(d.category)}">${esc(d.category)}</span><span class="card-title">${esc(d.title)}</span>${d.intro ? `<span class="card-text">${esc(r.excerpt(d.intro, 120))}</span>` : ""}</a>`;
+  return `<a class="card" href="${esc(r.m.url.guide(slug))}"><span class="cat" style="color:${guideColor(d.category)}">${esc(d.category)}</span><span class="card-title">${esc(d.title)}</span>${d.intro ? `<span class="card-text">${esc(r.excerpt(d.intro, 120))}</span>` : ""}</a>`;
 }
 
 export { guideCard };

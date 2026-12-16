@@ -8,7 +8,6 @@ const WIKI_ICONS = `<link rel="icon" type="image/png" sizes="32x32" href="/asset
 <link rel="icon" type="image/svg+xml" href="/assets/wiki-icon.svg">
 <link rel="apple-touch-icon" href="/assets/wiki-icon-180.png">`;
 
-const FONTS = "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;600&display=swap";
 
 export function absolute(pathname) {
   return /^https?:\/\//.test(pathname) ? pathname : `${SITE.url}${pathname}`;
@@ -32,9 +31,6 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ""}<link rel="canonical
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#07111f">
 ${favicon ? `<link rel="icon" type="image/png" href="${esc(favicon)}">` : WIKI_ICONS}
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="${FONTS}">
 <link rel="stylesheet" href="${esc(assets.css)}">
 <script>document.documentElement.classList.add("js")</script>
 <script src="${esc(assets.js)}" defer></script>
