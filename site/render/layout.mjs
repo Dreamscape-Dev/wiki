@@ -3,6 +3,11 @@ import { SITE } from "../lib/model.mjs";
 import { esc } from "../lib/util.mjs";
 import { ICON } from "./kit.mjs";
 
+/** The wiki's own tab icon (site/assets/wiki-icon*), on pages outside any game. A game's pages show its logo. */
+const WIKI_ICONS = `<link rel="icon" type="image/png" sizes="32x32" href="/assets/wiki-icon-32.png">
+<link rel="icon" type="image/svg+xml" href="/assets/wiki-icon.svg">
+<link rel="apple-touch-icon" href="/assets/wiki-icon-180.png">`;
+
 const FONTS = "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;600&display=swap";
 
 export function absolute(pathname) {
@@ -26,7 +31,7 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ""}<link rel="canonical
 <meta property="og:image" content="${esc(absolute(image))}">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#07111f">
-<link rel="icon" type="image/png" href="${esc(favicon)}">
+${favicon ? `<link rel="icon" type="image/png" href="${esc(favicon)}">` : WIKI_ICONS}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="${FONTS}">
@@ -101,7 +106,7 @@ ${gameFooter(r)}
 
 /** A page outside any game: the hub and the root 404. */
 export function sitePage({ title, description, path, body, assets, noindex = false, links }) {
-  return `${head({ title, description, path, image: "/assets/dreamscape.png", type: "website", noindex, assets, favicon: "/assets/dreamscape.png" })}
+  return `${head({ title, description, path, image: "/assets/dreamscape.png", type: "website", noindex, assets })}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="hdr"><div class="wrap"><a class="brand" href="/"><img src="/assets/dreamscape.png" alt="" width="36" height="36"><span>${esc(SITE.name)}</span></a></div></header>

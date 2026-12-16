@@ -58,6 +58,9 @@ const js = await readFile(path.join(assetsDir, "site.js"), "utf8");
 await write(path.join(WIKI, "assets", "site.css"), css);
 await write(path.join(WIKI, "assets", "site.js"), js);
 await copyFile(path.join(assetsDir, "dreamscape.png"), path.join(WIKI, "assets", "dreamscape.png"));
+for (const icon of ["wiki-icon.svg", "wiki-icon-32.png", "wiki-icon-180.png"]) {
+  await copyFile(path.join(assetsDir, icon), path.join(WIKI, "assets", icon));
+}
 const assets = {
   css: `/assets/site.css?v=${await shortHash(css)}`,
   js: `/assets/site.js?v=${await shortHash(js)}`,
