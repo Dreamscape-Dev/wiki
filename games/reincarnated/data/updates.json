@@ -1,5 +1,80 @@
 [
   {
+    "date": "2026-12-16",
+    "slug": "ice-fishing-patch",
+    "items": [
+      263,
+      265,
+      160,
+      585,
+      566,
+      568,
+      564,
+      578,
+      601,
+      576,
+      603
+    ],
+    "title": "Ice Fishing Patch",
+    "summary": "New and optional: buy **Auto Fishing** once for **50,000 Ice Chips** with the button above **Release**, shown while your rod is in hand. While it's on, it casts, hooks every bite and lands every fish it hooks, with no bars to press.",
+    "sections": [
+      {
+        "lines": [
+          "New and optional: buy **Auto Fishing** once for **50,000 Ice Chips** with the button above **Release**, shown while your rod is in hand. While it's on, it casts, hooks every bite and lands every fish it hooks, with no bars to press.",
+          "- Every catch counts the same as one by hand: Double Hook, Cookie Tins, the fishing items and Wishing Stars\n- It uses the bait on your hook, and a better rod and **Heavy Reel** make it reel faster\n- It stops when you put the rod away or walk off, and starts off each time you join\n- On a controller, **D-pad Up** switches it on and off\n- Rejoined after going idle or losing connection? If it was on at the hole, you're put back at your spot, fishing"
+        ],
+        "title": "Auto Fishing"
+      },
+      {
+        "lines": [
+          "A bait bite never lands more than **one tier under the bait's own**, and its luck goes into the tiers above that, so bait pays off far more often:",
+          "- **Rare Bait**: Uncommon or better\n- **Epic Bait**: Rare or better\n- **Legendary Bait**: Epic or better\n- **Mythic Bait**: Legendary or better",
+          "When the bait on your hook runs out, a new switch on the **Bait** page puts on the best bait you hold below it."
+        ],
+        "title": "Bait"
+      },
+      {
+        "lines": [
+          "Turn on the new **Ore Diagnosis** quick action, then click one of your ores to see what's on it: every effect, the item that put it there, and how long it has left.",
+          "- It also shows the ore's **value**, how long it has been alive, and the **dropper** it came from\n- When the ore goes, it says how: destroyed (and by what), processed (and where), or fell off\n- Burned, poisoned or overloaded to death? It names the effect and the item that applied it\n- While it's on, clicking picks an ore before the item behind it. Turn it off to select items as usual\n- Add the button under **Settings > Gameplay > Quick Actions**"
+        ],
+        "title": "Ore Diagnosis"
+      },
+      {
+        "lines": [
+          "A new quick action: one press stops every dropper, another starts them again. It's the **Droppers Enabled** setting, so the two always match."
+        ],
+        "title": "Pause Droppers"
+      },
+      {
+        "lines": [
+          "Event reincarnations you can no longer get can now be **rerolled**, into another one from the same holiday. Every year counts together.",
+          "- Each comes up at its old odds, once your **lifetime reincarnations** reach the requirement it used to have, so ascending never locks them\n- A reroll costs **25 Reincarnites**, or **125** for a shiny, which rerolls into the shiny of another\n- The Index marks them **Unobtainable**. Search **unobtainable** to find them\n- The **Reroll** menu is now split into tiers, and says what you still need when something can't be rerolled"
+        ],
+        "title": "Rerolling Event Reincarnations"
+      },
+      {
+        "lines": [
+          "**Salvage All** now keeps every copy your blueprints use, on top of anything placed, so a blueprint never comes up short after it. Blueprints add up: two that each use 5 of an item keep 10."
+        ],
+        "title": "Salvage All"
+      },
+      {
+        "lines": [
+          "New settings under **Chat Messages**:",
+          "- **Global Announcements**: pick which globals from other servers show in your chat. Everything starts ticked\n- **Only My Announcements**: hides other players' finds, ascensions, challenges and reincarnations. Yours always show"
+        ],
+        "title": "Global Announcements"
+      },
+      {
+        "lines": [
+          "- **Time Reaction** items now peak at the time their Index names: Grandfather Clock at noon, Aurora Borealis at 6 PM\n- **Pizzanini Noobini** now gives its extra x2 to ores from Fresh Out of the Oven\n- **Ring of Swords**: only Venomshank's turn poisons ores now\n- A **Value Filter** applies a new setting right away, ores no longer slip through a closed **Ore Gate**, and **Diamond Dropper** ores no longer vanish on looped belts\n- Jumping just as a **Gift Storm** drops no longer skips your gift"
+        ],
+        "title": "Fixes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "slug": "ice-fishing-update",
     "items": [
